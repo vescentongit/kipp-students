@@ -1153,66 +1153,55 @@
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#konteks-performance",
-    "href": "portfolio/week-14.html#konteks-performance",
+    "objectID": "portfolio/week-14.html#situasi-komunikasi",
+    "href": "portfolio/week-14.html#situasi-komunikasi",
     "title": "AI-Mediated Communication Design",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Situasi komunikasi",
+    "text": "Situasi komunikasi\nSaya ingin meminta Asdos meninjau contoh workbook untuk bedah jurnal. Ia berhak memilih kapan bisa mengulas dan seberapa banyak waktu yang dapat disediakan. Saya bertanggung jawab menjelaskan konteks dan menyesuaikan cakupan. Usulan workbook berawal dari wawancara Week 5. Kondisi awal calon penerima perlu ditanyakan. Target saya adalah memperoleh jawaban yang jelas tentang kesediaan, batas waktu, dan satu hal yang perlu diperbaiki.\n\n\n\n\n\n\n\nTahap TAIDA\nPerubahan yang ingin saya lihat\n\n\n\n\nTarget\nAsdos yang mendampingi tugas bacaan relevan\n\n\nAttention\nMengakui bahwa menelusuri klaim ke artikel sumber layak dibahas\n\n\nInterest\nIngin melihat contoh satu halaman atau mempertanyakan cara pakainya\n\n\nDesire\nMenjelaskan hasil yang diharapkan dan batas waktu yang bisa disediakan\n\n\nAction\nMenyetujui atau menolak satu langkah secara eksplisit",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#evidence",
-    "href": "portfolio/week-14.html#evidence",
+    "objectID": "portfolio/week-14.html#spesifikasi-kopilot",
+    "href": "portfolio/week-14.html#spesifikasi-kopilot",
     "title": "AI-Mediated Communication Design",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Spesifikasi kopilot",
+    "text": "Spesifikasi kopilot\nSaya memakai Codex sebagai kopilot penyusun draf pesan. Data untuk draf pesan hanya konteks generik, peran penerima, satu contoh fiktif, dan tujuan meminta ulasan sukarela. AI berwenang menyusun kalimat. Pilihan penerima, nada akhir, izin, waktu, dan pengiriman saya tentukan sendiri. Saya akan memeriksa apakah bahasa draf sesuai dengan kedekatan relasi setelah memilih orang yang akan dihubungi.\n\n\n\n\n\n\n\nRisiko\nContoh dan batas penggunaan\n\n\n\n\nHijau\nMeringkas tiga langkah workbook atau mengecek kejelasan kalimat. Saya periksa hasilnya sebelum dipakai.\n\n\nKuning\nMenyusun pesan bagi Asdos. Saya cek beban yang ditawarkan, nada, fakta, dan ruang untuk menolak.\n\n\nMerah\nMenangani konflik penilaian atau memasukkan percakapan pribadi ke alat AI. Saya tangani langsung melalui kanal manusia yang tepat.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#analisis-komunikasi",
-    "href": "portfolio/week-14.html#analisis-komunikasi",
+    "objectID": "portfolio/week-14.html#prompt-output-dan-revisi-pesan",
+    "href": "portfolio/week-14.html#prompt-output-dan-revisi-pesan",
     "title": "AI-Mediated Communication Design",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Prompt, output, dan revisi pesan",
+    "text": "Prompt, output, dan revisi pesan\nPrompt latihan untuk Codex\n\nSusun pesan singkat kepada Asdos untuk menawarkan ulasan sukarela atas contoh workbook bedah jurnal satu halaman. Contohnya fiktif. Minta satu catatan tentang kejelasan instruksi atau waktu yang dibutuhkan. Beri pilihan menolak. Jangan menambahkan identitas, persetujuan dosen, tenggat, atau janji yang belum disepakati.\n\nOutput awal Codex\n\nHalo, Kak. Saya sedang menyiapkan workbook bedah jurnal satu halaman dan ingin minta bantuan Kakak untuk mengulas satu contoh fiktif. Kalau berkenan, boleh beri satu catatan tentang kejelasan instruksi atau waktu yang diperlukan? Kalau sedang sibuk, tidak apa-apa.\n\nUsulan revisi untuk saya periksa sebelum dikirim\n\nHalo, Kak. Aku lagi nyiapin latihan baca jurnal. Di satu lembar ini, peserta pilih satu klaim dan cari paragraf yang mendukungnya. Kalau Kakak berkenan, boleh aku kirim satu contoh fiktif? Cukup satu catatan di bagian instruksi yang masih membingungkan. Kalau waktunya lagi penuh, bilang saja ya, Kak.\n\n\n\n\n\n\n\n\nKeputusan revisi draf\nAlasan\n\n\n\n\nTambah penjelasan tentang satu klaim dan paragraf\nPenerima bisa menimbang jenis pekerjaan yang diminta\n\n\nMinta izin sebelum mengirim contoh\nAsdos bisa memilih menerima bahan atau menunda\n\n\nMinta satu catatan spesifik tentang instruksi\nPermintaan menjadi lebih ringan dan hasilnya bisa dipakai\n\n\nBiarkan waktu terbuka\nTenggat ditentukan bersama jika Asdos bersedia",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#penggunaan-ai",
-    "href": "portfolio/week-14.html#penggunaan-ai",
+    "objectID": "portfolio/week-14.html#bukti-pengecekan-output-ai",
+    "href": "portfolio/week-14.html#bukti-pengecekan-output-ai",
     "title": "AI-Mediated Communication Design",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "Bukti pengecekan output AI",
+    "text": "Bukti pengecekan output AI\nCodex membandingkan prompt, output awal, dan usulan revisi. Hasil berikut adalah cek teks sebelum pengguna meninjau pesan.\n\n\n\n\n\n\n\nYang diperiksa\nHasil cek\n\n\n\n\nData minimum\nKedua pesan memakai sapaan generik dan bahan fiktif. Teks pesan bebas nama penerima, NIM, kontak, dan isi percakapan pribadi.\n\n\nWewenang\nKedua pesan meminta satu masukan. Tidak ada klaim persetujuan dosen, janji hasil, atau tenggat sepihak.\n\n\nBeban penerima\nOutput awal meminta catatan tentang kejelasan atau waktu. Revisi memberi konteks satu klaim, meminta izin mengirim contoh, dan membatasi permintaan pada satu catatan instruksi.\n\n\nPilihan menolak\nRevisi memberi ruang menolak, tetapi “bilang saja” masih bisa terasa seperti meminta balasan. Alternatif yang dapat dipilih setelah mengecek kedekatan relasi adalah “Kalau belum sempat, nggak apa-apa, Kak.”\n\n\n\nDraf pesan dengan gaya saya untuk ditinjau.\n\nHalo, Kak. Aku lagi nyiapin satu contoh latihan baca jurnal. Boleh aku kirim satu baris contohnya? Aku pengin tahu, kalau mahasiswa bawa jawaban kayak gini pas asistensi, bagian mana yang masih perlu Kakak tanyain lagi. Kalau belum sempat, gapapa, Kak.\n\nAlasan revisi yang saya pertimbangkan. Versi awal langsung minta bantuan review. Di versi ini saya minta izin kirim dulu dan saya jelaskan jenis feedback yang saya butuhkan. Dari masukan R.F., saya juga lebih hati-hati dengan tambahan beban buat Asdos. Sebelum dipakai, saya perlu memilih sapaan yang sesuai dengan penerima dan mencatat kalimat akhir yang benar-benar saya pilih.\nContoh balasan penerima (simulasi AI). “boleh kirim satu contohnya. paling gw bisa komen bagian instruksinya aja ya.” Cakupan izin dalam skenario ini adalah satu contoh dan satu komentar tentang instruksi.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-14.html#verifikasi-oleh-saya-dan-tindak-lanjut",
+    "href": "portfolio/week-14.html#verifikasi-oleh-saya-dan-tindak-lanjut",
     "title": "AI-Mediated Communication Design",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
-    "crumbs": [
-      "Beranda",
-      "AI-Mediated Communication Design"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-14.html#self-assessment",
-    "href": "portfolio/week-14.html#self-assessment",
-    "title": "AI-Mediated Communication Design",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "Verifikasi oleh saya dan tindak lanjut",
+    "text": "Verifikasi oleh saya dan tindak lanjut\nSebelum memakai pesan, saya perlu mengecek sapaan, ruang untuk menolak, dan klaim bahwa contoh dipersiapkan sebagai latihan. Saya akan memakai contoh fiktif dan memastikan draf pesan bebas nama, NIM, kontak, data kelas, serta log chat. Bila Asdos mengangkat kebijakan kelas, saya akan meminta izin yang diperlukan langsung kepada dosen. Saya memilih satu tahap bantuan AI karena keputusan tentang relasi, konteks, dan tindak lanjut membutuhkan pengetahuan tentang penerima.\nCatatan tindak lanjut. [Jika pesan dipakai, isi tanggal, cuplikan respons yang diizinkan, keputusan tindak lanjut, dan feedback.]\nPenilaian diri sementara. 20/20.\nPenggunaan AI. Codex menyusun output awal dan opsi revisi yang ditampilkan di atas. Saya perlu meninjau draf dan mencatat perubahan akhir sebelum menggunakannya.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1252,66 +1241,66 @@
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#konteks-performance",
-    "href": "portfolio/week-12.html#konteks-performance",
+    "objectID": "portfolio/week-12.html#isu-komunitas-belajar",
+    "href": "portfolio/week-12.html#isu-komunitas-belajar",
     "title": "Community Communication Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Isu komunitas belajar",
+    "text": "Isu komunitas belajar\nSaya ingin membahas bagaimana komunitas belajar satu mata kuliah bisa membantu mahasiswa membaca jurnal dengan tetap mengikuti aturan kelas. Wawancara Week 5 memberi gambaran dari satu GSA bahwa pembahasan bedah jurnal jarang terjadi di kegiatannya. Saya membawa informasi itu untuk membuka pembicaraan. Kebutuhan dan pilihan komunitas kelas perlu digali dari anggota yang terlibat.\n\n\n\n\n\n\n\n\n\n\nPihak\nFakta atau asumsi yang perlu dicek\nCerita atau tafsir yang mungkin muncul\nNilai\nPosisi yang perlu diuji\n\n\n\n\nMahasiswa yang baru membaca jurnal\nTugas dan ketersediaan bantuan perlu dicek pada konteks kelas\n“Saya bingung mulai dari mana dan sungkan bertanya.”\nAkses dan rasa aman\nMau contoh dan kanal pertanyaan\n\n\nMahasiswa dengan waktu terbatas\nJadwal atau akses perangkat perlu ditanyakan\n“Sesi tatap muka tambah bentrok dengan kegiatan saya.”\nFleksibilitas\nMemilih bahan asinkron\n\n\nAsdos\nKapasitas koreksi belum diukur\n“Format baru bisa menambah pekerjaan.”\nBeban yang bisa dijaga\nMemilih satu contoh pendek\n\n\nDosen\nKebijakan kelas dan bahan yang diizinkan perlu dikonfirmasi\n“Mahasiswa perlu menunjukkan asal klaimnya.”\nIntegritas dan mutu\nMeminta batas penggunaan AI\n\n\nPengurus komunitas belajar\nKanal komunikasi dan relawan perlu dikonfirmasi\n“Peserta yang aktif saja mungkin mendominasi diskusi.”\nPartisipasi yang merata\nMembuka masukan tertulis",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#evidence",
-    "href": "portfolio/week-12.html#evidence",
+    "objectID": "portfolio/week-12.html#tiga-cara-membingkai-isu",
+    "href": "portfolio/week-12.html#tiga-cara-membingkai-isu",
     "title": "Community Communication Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Tiga cara membingkai isu",
+    "text": "Tiga cara membingkai isu\n\nAkses belajar. Bagaimana anggota yang baru membaca jurnal bisa mulai tanpa takut salah?\nIntegritas akademik. Bagaimana mahasiswa bisa menelusuri asal klaim dan mengikuti aturan kelas ketika memakai AI?\nKapasitas pendampingan. Bagaimana komunitas bisa memberi bantuan dengan beban yang disanggupi pendamping?\n\nUntuk membuka musyawarah, saya akan mengusulkan pertanyaan bersama, “Bantuan kecil apa yang membuat mahasiswa bisa menelusuri klaim ke sumbernya dan tetap bisa dijalankan oleh pendamping?”",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#analisis-komunikasi",
-    "href": "portfolio/week-12.html#analisis-komunikasi",
+    "objectID": "portfolio/week-12.html#lima-opsi-tindakan",
+    "href": "portfolio/week-12.html#lima-opsi-tindakan",
     "title": "Community Communication Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Lima opsi tindakan",
+    "text": "Lima opsi tindakan\n\n\n\n\n\n\n\n\nOpsi\nManfaat\nPertukaran yang harus diperiksa\n\n\n\n\nContoh workbook satu halaman\nBisa dibaca kapan saja\nPeserta dapat terhenti tanpa tempat bertanya\n\n\nSesi bedah satu klaim selama 20 menit\nFeedback langsung\nJadwal dan slot terbatas\n\n\nKotak pertanyaan anonim dengan ringkasan berkala\nMembuka ruang bagi yang sungkan\nPerlu moderator dan penghapusan data pribadi yang terlanjur ditulis\n\n\nPasangan belajar sukarela\nMahasiswa bisa saling bantu\nKualitas feedback bisa berbeda dan perlu panduan singkat\n\n\nPerjelas instruksi tugas dengan dosen\nAturan penggunaan sumber dan AI lebih mudah dipahami\nPerlu waktu untuk bertemu dan mendapat persetujuan\n\n\n\nPertanyaan pembuka saya setelah membaca masukan R.F. “Kalau ada yang kesulitan baca jurnal minggu ini, bisa minta bantuan lewat jalur apa aja yang sudah ada di kelas? Dari pilihan tadi, yang mana paling gampang dicoba sama teman yang jadwalnya penuh?” R.F. menceritakan bahwa kegiatan GSA bisa memberi manfaat sekaligus menambah beban kuliah baginya. Untuk pilot workbook, saya menambahkan pertanyaan review “Waktu yang kamu pakai untuk latihan ini mengambil waktu dari kegiatan apa?” Jawaban sukarela peserta akan membantu kelompok memutuskan apakah durasi pilot perlu dipersingkat. Wawancara R.F.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#penggunaan-ai",
-    "href": "portfolio/week-12.html#penggunaan-ai",
+    "objectID": "portfolio/week-12.html#musyawarah-20-menit-dan-rancangan-pilot",
+    "href": "portfolio/week-12.html#musyawarah-20-menit-dan-rancangan-pilot",
     "title": "Community Communication Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "Musyawarah 20 menit dan rancangan pilot",
+    "text": "Musyawarah 20 menit dan rancangan pilot\nMenit 0–5, saya akan meminta tiap peserta menuliskan satu kebutuhan dan satu kekhawatiran. Menit 5–10, saya akan memberi giliran berbicara dan menyebut kembali pendapat minoritas. Menit 10–15, peserta membandingkan lima opsi dengan kriteria akses, beban, dan integritas. Menit 15–20, kelompok merumuskan kesepakatan yang cukup untuk uji coba, mencatat keberatan, dan menetapkan kapan evaluasi. Peserta boleh memberi masukan tertulis atau melewati giliran.\nSaya mengusulkan pilot dua minggu. Peran, kalender, dan angka berikut akan dimintakan persetujuan dalam musyawarah.\n\n\n\n\n\n\n\n\nPihak\nTindakan usulan\nTenggat dan definisi selesai\n\n\n\n\nSaya\nSiapkan contoh satu halaman dan satu latihan fiktif\nHari pertama, contoh terbuka dan instruksi bisa diikuti\n\n\nPengurus\nUndang secara sukarela dan rekap masukan tanpa identitas\nHari ketiga, undangan dan kanal masukan tersedia\n\n\nMahasiswa\nCoba satu baris dan beri komentar jika bersedia\nAkhir minggu pertama, jawaban diperiksa secara agregat\n\n\nAsdos\nTinjau satu contoh dan catat waktu ulasan\nAkhir minggu kedua, ada satu catatan waktu dan satu saran\n\n\nDosen\nKonfirmasi batas jika uji hendak dikaitkan dengan kelas\nSebelum ada bahan kelas atau pengumuman resmi\n\n\n\nSaat review minggu kedua, saya akan membandingkan jumlah peserta yang dapat menunjuk paragraf sumber dengan jumlah yang mencoba dan meminta Asdos melaporkan beban ulasannya. Kelompok bisa menetapkan ambang awal, misalnya tiga dari empat peserta dapat menunjuk paragraf dan Asdos perlu maksimal 15 menit. Kalau data pribadi masuk kanal atau peserta merasa tertekan, hentikan pengumpulan, hapus data tersebut sesuai akses yang tersedia, dan tinjau ulang cara partisipasi bersama.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-12.html#catatan-latihan-musyawarah-dan-uji-aturan-pilot",
+    "href": "portfolio/week-12.html#catatan-latihan-musyawarah-dan-uji-aturan-pilot",
     "title": "Community Communication Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "Catatan latihan musyawarah dan uji aturan pilot",
+    "text": "Catatan latihan musyawarah dan uji aturan pilot\nDalam skenario tertulis dengan Codex, mahasiswa yang tidak bisa hadir memilih bahan asinkron, sedangkan mahasiswa pemula meminta tempat bertanya bila buntu. Asdos meminta satu latihan saja dan pengurus mengusulkan masukan tertulis. Dari dua kebutuhan mahasiswa itu, opsi yang diajukan untuk uji adalah workbook satu halaman dengan satu kanal pertanyaan sukarela. Keberatan tentang jadwal dicatat dan pengurus menawarkan waktu ulasan yang disepakati bersama.\n\n\n\n\n\n\n\nUji keputusan dengan data contoh\nPembacaan berdasarkan ambang usulan\n\n\n\n\n3 dari 4 peserta menunjuk paragraf sumber dan ulasan Asdos 12 menit\nKedua ambang usulan tercapai. Bawa hasil ke review untuk memeriksa pengalaman peserta sebelum memutuskan kelanjutan.\n\n\n2 dari 4 peserta menunjuk paragraf sumber dan ulasan Asdos 18 menit\nJumlah peserta yang berhasil terlalu rendah dan ulasan melewati batas waktu. Sederhanakan instruksi dan kurangi yang harus diperiksa sebelum mencoba ulang.\n\n\nAda data pribadi masuk kanal masukan\nHentikan pengumpulan dan tangani data yang masuk. Tinjau pengaturan kanal bersama pengurus sebelum dibuka kembali.\n\n\n\nAngka di tabel hanya menguji cara mengambil keputusan. Saat ada hasil uji, catatan review akan memuat jumlah peserta yang mencoba, jumlah yang bisa menunjuk sumber, waktu ulasan, dan komentar sukarela yang boleh diringkas.\nEvidence setelah praktik. [Isi tanggal, komposisi peserta, catatan musyawarah, opsi yang dipilih, dan keberatan yang dicatat.] [Isi penanggung jawab, kalender, hasil review tugas dan relasi, serta perubahan yang disepakati.]\nContoh suara peserta musyawarah (simulasi AI). “kalau harus ikut sesi bareng gw suka bentrok sih. kalau contohnya bisa dibuka duluan, pas ketemu gw tinggal nanya bagian yg masih bingung.” Fasilitator bisa menawarkan akses awal dan meminta peserta lain menimbang kebutuhan pendampingan langsung.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#self-assessment",
-    "href": "portfolio/week-12.html#self-assessment",
+    "objectID": "portfolio/week-12.html#penggunaan-ai-dan-self-assessment",
+    "href": "portfolio/week-12.html#penggunaan-ai-dan-self-assessment",
     "title": "Community Communication Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "Penggunaan AI dan self-assessment",
+    "text": "Penggunaan AI dan self-assessment\nCodex membantu menyusun pilihan framing, format musyawarah, dan indikator usulan. Saya akan melengkapi bukti praktik dan tindak lanjut setelah musyawarah. Rubrik\nPenilaian diri sementara. 20/20.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1351,66 +1340,66 @@
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#konteks-performance",
-    "href": "portfolio/week-10.html#konteks-performance",
+    "objectID": "portfolio/week-10.html#kesenjangan-dari-minat-ke-tindakan",
+    "href": "portfolio/week-10.html#kesenjangan-dari-minat-ke-tindakan",
     "title": "Action & Agreement Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Kesenjangan dari minat ke tindakan",
+    "text": "Kesenjangan dari minat ke tindakan\nDraf Week 9 membantu saya merumuskan manfaat workbook bagi Asdos. Hambatan yang perlu diperiksa sebelum uji adalah waktu koreksi, izin menggunakan bahan, dan aturan AI di mata kuliah. Dalam latihan ini saya akan meminta pihak terkait menyebut bagian yang mereka berwenang putuskan.\n\n\n\n\n\n\n\n\nPihak\nKepentingan dan kendala\nWewenang yang perlu dikonfirmasi\n\n\n\n\nMahasiswa\nIngin instruksi jelas dan tugas tetap terjangkau\nMemilih ikut uji sukarela dan memberi feedback\n\n\nAsdos\nIngin bahan yang praktis tanpa tambahan koreksi yang berat\nMenentukan kapan ia bisa mengulas dan cara mencatat beban\n\n\nDosen pengampu\nMenjaga mutu bacaan, aturan tugas, dan penggunaan AI\nMenyetujui, membatasi, atau menolak uji dalam konteks kelas\n\n\nSaya, pengusul\nIngin menguji mekanisme dengan bukti yang bisa diperiksa\nMenyusun bahan latihan dan mengatur simulasi kecil",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#evidence",
-    "href": "portfolio/week-10.html#evidence",
+    "objectID": "portfolio/week-10.html#opsi-dan-pertukaran-yang-perlu-dibahas",
+    "href": "portfolio/week-10.html#opsi-dan-pertukaran-yang-perlu-dibahas",
     "title": "Action & Agreement Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Opsi dan pertukaran yang perlu dibahas",
+    "text": "Opsi dan pertukaran yang perlu dibahas\n\n\n\n\n\n\n\n\nOpsi\nManfaat\nKonsekuensi\n\n\n\n\nUji satu contoh fiktif dengan rekan dan Asdos\nBeban kecil dan bisa cepat menemukan instruksi yang membingungkan\nHasil terbatas pada latihan, belum mencerminkan kelas\n\n\nUji dengan bahan bacaan yang disetujui di satu sesi kelas\nMendekati situasi penggunaan yang sebenarnya\nMembutuhkan persetujuan dosen dan waktu dari Asdos\n\n\nTunda uji sambil mengumpulkan pertanyaan mahasiswa\nMemberi gambaran kebutuhan yang lebih baik\nBelum menghasilkan bukti kegunaan workbook\n\n\n\nSaya mengusulkan opsi pertama. Kepentingan bersama yang ingin saya cek adalah mendapatkan feedback yang bisa dipakai dari satu baris latihan dengan beban yang disepakati. Jika keberatan menyangkut waktu, saya akan menanyakan jumlah menit yang bisa disediakan dan mengurangi cakupan.\nKalimat negosiasi untuk latihan. “Kak, aku nangkep masukan bahwa Asdos sudah bisa pakai AI di pendampingan yang sekarang. Kalau aku kirim satu contoh buat dicek, boleh? Aku pengin tahu apakah ada bagian yang kepakai. Kalau Kakak bersedia, kapan enaknya aku follow up?” Pertanyaan ini membatasi permintaan pada ulasan bahan. Keputusan tentang bentuk program dapat dibahas setelah ada hasil uji. Masukan yang mendasari revisi",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#analisis-komunikasi",
-    "href": "portfolio/week-10.html#analisis-komunikasi",
+    "objectID": "portfolio/week-10.html#draf-dokumen-kesepakatan",
+    "href": "portfolio/week-10.html#draf-dokumen-kesepakatan",
     "title": "Action & Agreement Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Draf dokumen kesepakatan",
+    "text": "Draf dokumen kesepakatan\nPatokan di bawah memakai H0 sebagai hari persetujuan. Saat percakapan, saya akan meminta konfirmasi lalu mengisi tanggal dan jam kalender. Seluruh komitmen di tabel masih usulan.\n\n\n\n\n\n\n\n\n\n\n\nSiapa\nApa\nTenggat usulan\nPrasyarat\nDefinisi selesai\nTindak lanjut\n\n\n\n\nSaya\nKirim prototipe satu halaman dan satu contoh fiktif\nH+1 pukul 18.00 WIB\nPeran dan kanal komunikasi dikonfirmasi pada H0\nTautan terbuka dan memuat instruksi, contoh, serta satu baris latihan\nMinta konfirmasi akses di chat\n\n\nAsdos atau rekan yang menyetujui peran\nIsi satu baris dan beri satu catatan waktu atau instruksi\nH+3 pukul 18.00 WIB\nTautan bisa dibuka dan peserta bersedia\nSatu baris terisi dan satu catatan spesifik tercatat\nKembalikan catatan pada dokumen atau chat\n\n\nSaya\nRevisi satu bagian dan ajukan pilihan lanjut atau tutup latihan\nH+4 pukul 19.00 WIB\nFeedback tersedia\nPerubahan versi dan keputusan berikutnya tercatat\nAjukan review 10 menit. Minta izin dosen sebelum uji kelas",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#penggunaan-ai",
-    "href": "portfolio/week-10.html#penggunaan-ai",
+    "objectID": "portfolio/week-10.html#lingkar-komitmen-dan-evaluasi",
+    "href": "portfolio/week-10.html#lingkar-komitmen-dan-evaluasi",
     "title": "Action & Agreement Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "Lingkar komitmen dan evaluasi",
+    "text": "Lingkar komitmen dan evaluasi\nSaya akan membacakan ulang pemilik tugas, tenggat, dan kriteria selesai, lalu meminta pihak terkait mengoreksi atau menyatakan setuju. Jika prasyarat atau tenggat berubah, saya akan meminta konfirmasi waktu baru dan mencatatnya pada versi kesepakatan. Pada review, saya akan mengecek apakah satu baris terisi dan apakah rekan merasa leluasa mengubah atau menolak komitmen.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-10.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-10.html#bukti-pengecekan-draf-kesepakatan",
+    "href": "portfolio/week-10.html#bukti-pengecekan-draf-kesepakatan",
     "title": "Action & Agreement Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "Bukti pengecekan draf kesepakatan",
+    "text": "Bukti pengecekan draf kesepakatan\nDalam uji tertulis, prototipe yang dirujuk memuat instruksi, satu contoh terisi, dan satu baris latihan. Tiga komponen itu menyelesaikan bagian penyiapan bahan. Pengiriman ke rekan, persetujuan, dan hasil ulasan dicatat setelah ada konfirmasi.\n\n\n\n\n\n\n\nSkenario latihan\nKeputusan dan jejak yang perlu disimpan\n\n\n\n\nRekan bersedia mengulas satu baris\nCatat nama atau inisial, waktu yang ia pilih, kutipan persetujuan, dan tautan yang ia konfirmasi bisa dibuka.\n\n\nRekan bersedia, tetapi H+3 terlalu cepat\nAjukan pilihan tenggat baru. Ubah tabel setelah rekan menyetujuinya dan simpan versi kesepakatan dengan tanggal perubahan.\n\n\nRekan memilih melewati uji\nCatat bahwa ulasan belum dijadwalkan. Tutup permintaan dengan ucapan terima kasih dan catat prototipe sebagai bahan siap uji.\n\n\n\nPesan konfirmasi untuk latihan.\n\nAku mau cek apakah aku menangkap kesepakatannya dengan benar. Aku kirim satu contoh fiktif. Kamu boleh coba satu baris dan kasih satu catatan singkat pada waktu yang kamu pilih. Kalau jadwalnya belum cocok atau kamu mau lewat dulu, nggak apa-apa. Kabarin juga kalau tautannya susah dibuka.\n\nEvidence setelah praktik. [Isi tanggal, konfirmasi pihak terkait, tautan prototipe dan bukti tindakan atau keputusan review.] [Catat perubahan, dampak pada relasi, dan satu feedback untuk replay.]\nContoh balasan rekan (simulasi AI). “boleh liat contohnya dulu ga? satu baris kyknya bisa, tp gw cek jadwal dulu ya.” Dalam skenario ini rekan mengizinkan pengiriman contoh. Tenggat review masih menunggu konfirmasi.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#self-assessment",
-    "href": "portfolio/week-10.html#self-assessment",
+    "objectID": "portfolio/week-10.html#penggunaan-ai-dan-self-assessment",
+    "href": "portfolio/week-10.html#penggunaan-ai-dan-self-assessment",
     "title": "Action & Agreement Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "Penggunaan AI dan self-assessment",
+    "text": "Penggunaan AI dan self-assessment\nCodex membantu membuat perbandingan opsi dan draf tabel komitmen. Pihak yang terlibat menentukan izin serta tenggat. Saya akan melengkapi bukti kesepakatan dan tindak lanjut setelah praktik. Rubrik\nPenilaian diri sementara. 20/20.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
@@ -1505,66 +1494,66 @@
     ]
   },
   {
-    "objectID": "portfolio/week-06.html#konteks-performance",
-    "href": "portfolio/week-06.html#konteks-performance",
+    "objectID": "portfolio/week-06.html#konteks-dan-peta-sasaran",
+    "href": "portfolio/week-06.html#konteks-dan-peta-sasaran",
     "title": "Target–Attention Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Konteks dan peta sasaran",
+    "text": "Konteks dan peta sasaran\nSaya memakai usulan Gemini Academic Fellows dari wawancara Week 5. Dalam wawancara itu, S.N.K. menjelaskan bahwa GSA lebih sering membuat konten produk dan jarang membahas metodologi riset atau bedah jurnal. Itu menjadi alasan untuk menguji apakah ada kebutuhan pendampingan yang lebih spesifik. Peta berikut berisi dugaan awal yang perlu dicek ke masing-masing pihak.\n\n\n\n\n\n\n\n\n\nSasaran\nApa yang mungkin penting bagi mereka\nKendala atau wewenang\nYang ingin saya cek\n\n\n\n\nMahasiswa yang mendapat tugas membaca jurnal\nTahu dari mana mulai dan bisa menjelaskan isi artikel\nWaktu terbatas, kemampuan membaca artikel beragam\nBagian mana yang paling sering membuat mereka berhenti?\n\n\nAsdos yang mendampingi tugas bacaan\nBisa menjawab pertanyaan tanpa menambah banyak pekerjaan di luar kelas\nMengatur cara pendampingan dalam batas arahan dosen\nApakah pertanyaan yang berulang tentang bacaan menyita waktu?\n\n\nDosen pengampu mata kuliah dengan tugas bacaan\nMahasiswa memahami sumber dan mengikuti aturan kelas\nMenentukan apakah contoh boleh dipakai dan dalam batas apa\nApakah penggunaan panduan layak ditinjau untuk satu tugas?\n\n\n\nSaya memilih Asdos sebagai sasaran pertama. Ia bisa menjelaskan pola pertanyaan yang benar-benar muncul saat pendampingan dan memperkirakan tambahan beban. Saya ingin bergerak dari Target ke Attention dengan mencari pengakuan bahwa masalah ini relevan untuk kelasnya.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-06.html#evidence",
-    "href": "portfolio/week-06.html#evidence",
+    "objectID": "portfolio/week-06.html#respons-gsa",
+    "href": "portfolio/week-06.html#respons-gsa",
     "title": "Target–Attention Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Respons asli S.N.K. tentang kegiatan GSA",
+    "text": "Respons asli S.N.K. tentang kegiatan GSA\nBerikut tiga kutipan dari sembilan jawaban wawancara Week 5 yang saya pakai untuk menyiapkan pitch. Pertanyaan diringkas dan tulisan narasumber dipertahankan.\n\n\n\n\n\n\n\nPertanyaan\nJawaban S.N.K.\n\n\n\n\nNo. 3 · Seberapa sering GSA membahas metodologi riset atau bedah jurnal?\nsetau gw jarang sih, ga fokus ke bahas gituan\n\n\nNo. 6 · Bagaimana mahasiswa melihat peran GSA?\nambassador produk aja sih, jarang kyknya yg ngelihat sebagai tempat diskusi teknis\n\n\nNo. 9 · Bagaimana GSA dan Fellows bisa saling melengkapi?\nsaling melengkapi kok. paling sarannya emg ada dorongan/event yg melibatkan 2 peran ini secara langsung. kalau engga jg gpp karena fokusnya kan beda juga\n\n\n\nSaya memakai jawaban nomor 3 untuk membuka pitch dengan pengalaman satu GSA. Apakah pertanyaan tentang artikel juga menyita waktu Asdos masih perlu saya tanyakan saat simulasi.\nPenyesuaian pitch dari wawancara kedua. S.N.K. melihat peluang kerja sama, sedangkan R.F. mengingatkan bahwa Asdos sudah bisa memakai AI dan mahasiswa bisa bingung jika ada program tambahan. Saya perlu cek dulu apakah Asdos mengalami masalah yang cukup spesifik. Versi pembuka yang ingin saya coba adalah “Dari dua wawancara GSA, ada yang melihat peluang pendampingan dan ada yang khawatir perannya tumpang tindih. Di kelas yang kamu dampingi, waktu mahasiswa kesulitan baca jurnal, bantuan apa yang biasanya sudah kamu kasih?” Masukan rekan kelompok lain",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-06.html#analisis-komunikasi",
-    "href": "portfolio/week-06.html#analisis-komunikasi",
+    "objectID": "portfolio/week-06.html#tiga-pitch-perhatian",
+    "href": "portfolio/week-06.html#tiga-pitch-perhatian",
     "title": "Target–Attention Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Tiga pitch perhatian",
+    "text": "Tiga pitch perhatian\nMahasiswa\n\nDari wawancara saya, sesi GSA jarang membahas bedah jurnal. Saat dapat tugas baca artikel, kamu mungkin sudah punya akses ke alat AI tetapi belum tahu klaim mana yang harus diperiksa. Bagian mana yang paling bikin kamu berhenti?\n\nAsdos\n\nDalam wawancara saya, GSA bilang pembahasan bedah jurnal jarang muncul. Kalau pertanyaan cara membaca artikel tetap datang ke Asdos, waktu koreksi bisa ikut tersita. Apakah pertanyaan seperti itu sering muncul di kelas yang kamu dampingi?\n\nDosen\n\nSaya mendapati dari satu wawancara bahwa kegiatan GSA jarang membahas bedah jurnal. Di kelas, panduan membaca sumber mungkin perlu mengikuti aturan yang Bapak atau Ibu tetapkan. Apakah cara mahasiswa memeriksa klaim artikel jadi persoalan di mata kuliah ini?",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-06.html#penggunaan-ai",
-    "href": "portfolio/week-06.html#penggunaan-ai",
+    "objectID": "portfolio/week-06.html#naskah-simulasi-90-detik",
+    "href": "portfolio/week-06.html#naskah-simulasi-90-detik",
     "title": "Target–Attention Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "Naskah simulasi 90 detik",
+    "text": "Naskah simulasi 90 detik\nSaya akan meminta teman berperan sebagai Asdos yang mendampingi tugas bacaan jurnal. Teman saya bebas menjawab berdasarkan perannya. Dialog Asdos di bawah hanya contoh latihan.\n\n\n\n\n\n\n\nWaktu\nNaskah dan tindakan\n\n\n\n\n0–10 detik\nSaya: “Boleh aku tanya sebentar soal tugas baca jurnal di kelas yang kamu dampingi?”\n\n\n10–30 detik\nSaya: “Dalam wawancara saya, GSA bilang pembahasan bedah jurnal jarang muncul. Kalau pertanyaan cara membaca artikel tetap datang ke Asdos, waktu koreksi bisa ikut tersita. Apakah pertanyaan seperti itu sering muncul di kelas yang kamu dampingi?”\n\n\n30–65 detik\nAsdos (simulasi AI): “kalau ngerangkum sih bisa. pas gw tanya itu ada di paragraf mana, baru suka bingung nyarinya.” Saya: “Biasanya bagian itu muncul saat diskusi atau baru kelihatan waktu kamu koreksi?” Beri waktu teman untuk menjawab.\n\n\n65–90 detik\nSaya: “Kalau aku tangkap, masalahnya muncul waktu mahasiswa diminta nunjukin bagian artikel yang mendukung ringkasannya. Aku nangkepnya benar?” Sesuaikan parafrase dengan jawaban teman.\n\n\n\nSetelah 90 detik, saya akan bertanya, “Kalimat mana yang bikin masalahnya terasa relevan buat kamu? Bagian mana yang perlu aku ubah?” Setelah mendapat masukan, saya akan mencoba lagi satu kalimat yang direvisi dan mencatat tanggapannya.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-06.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-06.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-06.html#catatan-bukti-teks",
+    "href": "portfolio/week-06.html#catatan-bukti-teks",
     "title": "Target–Attention Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "Catatan bukti teks",
+    "text": "Catatan bukti teks\n\n\n\n\n\n\n\nYang dicatat\nIsian setelah praktik\n\n\n\n\nTanggal, tempat, dan peran rekan\n[Isi tanggal, tempat, dan inisial rekan yang berperan sebagai Asdos.]\n\n\nRespons terhadap pitch\n[Catat jawaban asli rekan atau parafrase yang akurat. Tambahkan respons nonverbal jika teramati.]\n\n\nTahap TAIDA setelah pitch\n[Tulis apakah masalah mulai dianggap relevan dan sebutkan kalimat atau perilaku yang mendukung penilaian itu.]\n\n\nFeedback rekan\n[Catat kalimat pitch yang ia komentari dan saran spesifiknya.]\n\n\nKalimat revisi dan respons saat dicoba lagi\n[Tulis kalimat sebelum dan sesudah revisi, lalu catat tanggapan rekan.]\n\n\n\nBukti yang tersedia. Wawancara Week 5 mendukung pembuka pitch. Catatan simulasi di atas diisi berdasarkan percakapan Week 6.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-06.html#self-assessment",
-    "href": "portfolio/week-06.html#self-assessment",
+    "objectID": "portfolio/week-06.html#penggunaan-ai-dan-self-assessment",
+    "href": "portfolio/week-06.html#penggunaan-ai-dan-self-assessment",
     "title": "Target–Attention Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "Penggunaan AI dan self-assessment",
+    "text": "Penggunaan AI dan self-assessment\nCodex membantu menyusun peta, variasi pitch, naskah latihan, dan format observasi dari portofolio Week 5. Bukti pitch, perubahan respons, dan feedback rekan akan saya tautkan setelah simulasi. Rubrik\nPenilaian diri sementara. 20/20.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -6821,66 +6810,66 @@
     ]
   },
   {
-    "objectID": "portfolio/week-07.html#konteks-performance",
-    "href": "portfolio/week-07.html#konteks-performance",
+    "objectID": "portfolio/week-07.html#masalah-yang-akan-diuji",
+    "href": "portfolio/week-07.html#masalah-yang-akan-diuji",
     "title": "Problem–Solution Interest Pitch",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Masalah yang akan diuji",
+    "text": "Masalah yang akan diuji\nDi Week 5, saya dan narasumber GSA membahas pembagian peran antara pengenalan produk dan pendampingan akademik yang lebih spesifik. Untuk uji ini saya mengambil satu situasi yang lebih sempit. Mahasiswa yang baru mulai membaca artikel butuh cara menelusuri klaim ke paragraf sumber, sedangkan Asdos perlu cara memberi bantuan dengan beban yang masuk akal. Bagian pertama baru didukung oleh wawancara dengan GSA. Kebutuhan mahasiswa dan beban Asdos saya jadikan pertanyaan uji untuk percakapan berikutnya.\n\n\n\n\n\n\n\n\n\n\nFitur\nManfaat langsung\nNilai bagi sasaran\nBukti yang dibutuhkan\nKeputusan draf\n\n\n\n\nPrompt Workbook satu halaman\nMemecah proses baca menjadi langkah yang bisa diikuti\nMahasiswa punya pegangan untuk mulai sendiri\nMahasiswa bisa menunjuk paragraf sumber setelah mencoba\nPertahankan\n\n\nSatu contoh bedah klaim terisi\nMemperlihatkan cara mencari bagian sumber dan batas klaim\nAsdos punya contoh yang bisa dipakai saat menjawab pertanyaan\nAsdos bisa menjelaskan contoh tanpa menambah instruksi panjang\nPertahankan\n\n\nKlinik rutin setiap minggu\nMemberi ruang untuk pertanyaan lanjutan\nBisa membantu kasus sulit, dengan tambahan jadwal dan beban Asdos\nJumlah pertanyaan yang benar-benar perlu dibahas langsung\nTunda sampai ada kebutuhan\n\n\nDashboard penggunaan AI\nMenampilkan frekuensi penggunaan\nBelum terlihat manfaat langsung untuk membaca artikel\nAlasan konkret dari calon pengguna\nPangkas",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
     ]
   },
   {
-    "objectID": "portfolio/week-07.html#evidence",
-    "href": "portfolio/week-07.html#evidence",
+    "objectID": "portfolio/week-07.html#pitch-minat-60-detik",
+    "href": "portfolio/week-07.html#pitch-minat-60-detik",
     "title": "Problem–Solution Interest Pitch",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Pitch minat 60 detik",
+    "text": "Pitch minat 60 detik\n\nDari obrolan dengan GSA, pembahasan cara membaca jurnal jarang menjadi bagian dari sesi mereka. Saya mau menguji satu workbook untuk tugas bacaan. Mahasiswa memilih klaim, mencari paragraf pendukung, lalu menulis batas klaim itu dengan bahasanya sendiri. Kalau pakai AI untuk mencari kata kunci, mereka tetap membuka artikel dan memeriksa hasilnya. Ini contoh cara kerjanya. Dalam satu tabel kita bisa lihat klaim, sumber, dan hal yang masih belum diketahui. Asdos bisa melihat langkah mana yang membuat mahasiswa bingung. Menurut kamu, bagian mana yang layak diuji pada satu tugas bacaan dan bagian mana yang justru menambah pekerjaan?",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
     ]
   },
   {
-    "objectID": "portfolio/week-07.html#analisis-komunikasi",
-    "href": "portfolio/week-07.html#analisis-komunikasi",
+    "objectID": "portfolio/week-07.html#demo-satu-baris",
+    "href": "portfolio/week-07.html#demo-satu-baris",
     "title": "Problem–Solution Interest Pitch",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Demo satu baris",
+    "text": "Demo satu baris\nBahan fiktif untuk demonstrasi. Sebuah laporan latihan menyatakan bahwa 7 dari 10 peserta menyelesaikan tugas dalam 15 menit saat memakai panduan. Laporan itu hanya mendeskripsikan satu kelompok.\n\n\n\n\n\n\n\n\nKlaim yang hendak ditulis\nCek terhadap teks sumber\nRevisi\n\n\n\n\nPanduan mempercepat semua mahasiswa.\nAngka 7 dari 10 berlaku pada peserta latihan. Teks tidak mencantumkan kelompok pembanding.\nDalam contoh ini, 7 dari 10 peserta yang memakai panduan selesai dalam 15 menit. Data pembanding masih diperlukan untuk menilai perubahan waktu.\n\n\n\nLembar latihan untuk dicoba rekan. Baca teks berikut, pilih klaim yang bisa didukung, lalu isi tiga kolom dengan bahasamu sendiri.\n\nParagraf 1, bahan fiktif. Enam peserta mencoba satu contoh sebelum mengisi tabel. Empat di antaranya berhasil menunjuk kalimat sumber. Laporan hanya mencatat percobaan itu.\n\n\n\n\n\n\n\n\n\nKlaim awal\nLokasi bukti dan kutipan pendek\nKalimat yang direvisi dan batas klaim\n\n\n\n\nContoh membuat semua peserta bisa menemukan kalimat sumber.\n…\n…",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
     ]
   },
   {
-    "objectID": "portfolio/week-07.html#penggunaan-ai",
-    "href": "portfolio/week-07.html#penggunaan-ai",
+    "objectID": "portfolio/week-07.html#bukti-uji-isi-workbook",
+    "href": "portfolio/week-07.html#bukti-uji-isi-workbook",
     "title": "Problem–Solution Interest Pitch",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "Bukti uji isi workbook",
+    "text": "Bukti uji isi workbook\nCodex mengisi dua baris berikut untuk mengecek apakah klaim dapat ditelusuri kembali ke paragraf. Teks dan angka berasal dari bahan latihan fiktif.\n\n\n\n\n\n\n\n\nUji\nIsi yang ditemukan\nKesimpulan yang didukung\n\n\n\n\nSemua peserta bisa menemukan sumber setelah mencoba contoh.\nParagraf 1 menyebut “Empat di antaranya berhasil menunjuk kalimat sumber” dari enam peserta.\nEmpat dari enam peserta latihan menunjuk kalimat sumber. Dua peserta lainnya belum tercatat berhasil.\n\n\nContoh membuat peserta lebih berhasil.\nParagraf 1 hanya melaporkan satu percobaan, dengan semua peserta mencoba contoh.\nHasil kelompok itu bisa dicatat. Untuk menilai pengaruh contoh, perlu data sebelum latihan atau kelompok pembanding yang sesuai.\n\n\n\nRevisi instruksi dari hasil cek. Pertanyaan awal “Apa batas klaimnya?” bisa dijawab terlalu umum. Versi untuk dicoba adalah “Lingkari kata yang terlalu kuat seperti semua atau membuat. Tunjukkan kalimat sumbernya, lalu tulis kembali apa yang benar-benar dicatat.” Versi ini memberi Asdos dua hal yang bisa diperiksa, yaitu ketepatan kutipan dan perubahan klaim.\nMasukan asli tentang rancangan program. S.N.K. menyarankan kegiatan yang melibatkan GSA dan Fellows. Saya memakai saran itu untuk mempertimbangkan siapa yang mengenalkan program dan siapa yang mendampingi latihan. Jawaban wawancara nomor 9\nContoh respons rekan (simulasi AI). “yg contoh pertama kebayang sih. pas disuruh isi sendiri gw bingung, mesti nyalin satu paragraf atau cukup kalimat yg ada angkanya?” Untuk mencoba ulang, saya bisa meminta rekan menandai satu kalimat yang cukup untuk mendukung klaim.\nRevisi pitch setelah masukan rekan kelompok lain. Bagian pitch yang perlu saya perjelas adalah alasan Asdos mau pakai workbook kalau sekarang pun dia sudah bisa mendampingi mahasiswa. Versi untuk dicoba adalah “Kak, biasanya kalau ada mahasiswa yang ngasih ringkasan tapi sumbernya belum jelas, Kakak ngeceknya gimana? Aku bawa satu contoh yang bisa dicoba di pendampingan yang sudah jalan. Menurut Kakak, ada langkah yang jadi lebih gampang, atau cara Kakak sekarang sudah cukup?” Jawaban R.F. mendasari perubahan pertanyaan ini. Respons pengguna terhadap workbook masih perlu dicatat saat uji. Wawancara R.F.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
     ]
   },
   {
-    "objectID": "portfolio/week-07.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-07.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-07.html#uji-respons-dan-adaptasi",
+    "href": "portfolio/week-07.html#uji-respons-dan-adaptasi",
     "title": "Problem–Solution Interest Pitch",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "Uji respons dan adaptasi",
+    "text": "Uji respons dan adaptasi\nSaya akan meminta rekan berperan sebagai Asdos untuk mengisi baris latihan di atas. Pertanyaan lanjutannya adalah “Langkah mana yang paling membebani kamu kalau workbook ini dipakai di kelas?” Saya akan mencatat tanda minat seperti permintaan mencoba pada bahan lain dan keberatan spesifik seperti waktu koreksi. Jika koreksi menjadi kendala, saya akan menguji versi dengan satu kotak centang untuk lokasi sumber dan satu catatan singkat hanya jika klaim perlu direvisi.\n\n\n\n\n\n\n\nEvidence yang perlu dicatat\nIsian\n\n\n\n\nTanggal, rekan, dan hasil demo yang benar-benar dibuat\n[Isi setelah uji]\n\n\nRespons, sinyal Interest, atau kekhawatiran\n[Isi kutipan atau tindakan rekan]\n\n\nPerubahan workbook, feedback, dan hasil replay\n[Isi setelah revisi dan uji ulang]",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
     ]
   },
   {
-    "objectID": "portfolio/week-07.html#self-assessment",
-    "href": "portfolio/week-07.html#self-assessment",
+    "objectID": "portfolio/week-07.html#penggunaan-ai-dan-self-assessment",
+    "href": "portfolio/week-07.html#penggunaan-ai-dan-self-assessment",
     "title": "Problem–Solution Interest Pitch",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "Penggunaan AI dan self-assessment",
+    "text": "Penggunaan AI dan self-assessment\nCodex membantu menyusun matriks fitur, pitch, dan contoh fiktif untuk demo. Angka di demo adalah bagian skenario. Saya akan melengkapi bukti respons dan adaptasi setelah uji. Rubrik\nPenilaian diri sementara. 20/20.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -6920,66 +6909,55 @@
     ]
   },
   {
-    "objectID": "portfolio/week-09.html#konteks-performance",
-    "href": "portfolio/week-09.html#konteks-performance",
+    "objectID": "portfolio/week-09.html#keadaan-awal-dan-hasil-yang-diinginkan",
+    "href": "portfolio/week-09.html#keadaan-awal-dan-hasil-yang-diinginkan",
     "title": "Desire-State Communication",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Keadaan awal dan hasil yang diinginkan",
+    "text": "Keadaan awal dan hasil yang diinginkan\nSaya ingin menguji apakah Asdos melihat nilai dari workbook Week 7 untuk satu tugas bacaan. Hipotesis awal saya adalah mahasiswa datang dengan pertanyaan seperti “bagian ini maksudnya apa?” tanpa menunjuk teks yang membingungkan. Asdos mungkin ingin mahasiswa datang dengan satu pertanyaan yang menyertakan kutipan sumber. Saya akan memeriksanya dengan bertanya, “Kalau ada satu hal yang bisa diperbaiki dari diskusi jurnal sekarang, apa yang paling membantu kamu?”\n\n\n\n\n\n\n\n\n\nFitur\nManfaat\nNilai bagi Asdos\nHasil yang dapat diamati\n\n\n\n\nKolom klaim, paragraf, dan batas klaim\nAsdos bisa melihat bagaimana mahasiswa sampai ke kesimpulan\nWaktu diskusi bisa dipakai untuk memberi feedback yang spesifik\nMahasiswa menunjuk paragraf dan menyebut satu keterbatasan sebelum meminta bantuan\n\n\nSatu contoh terisi dan satu baris latihan\nMahasiswa punya model awal yang bisa diikuti\nAsdos bisa menguji format dalam lingkup kecil\nRekan bisa mengisi baris latihan dengan instruksi yang tersedia",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
     ]
   },
   {
-    "objectID": "portfolio/week-09.html#evidence",
-    "href": "portfolio/week-09.html#evidence",
+    "objectID": "portfolio/week-09.html#tangga-bukti-dan-batasnya",
+    "href": "portfolio/week-09.html#tangga-bukti-dan-batasnya",
     "title": "Desire-State Communication",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Tangga bukti dan batasnya",
+    "text": "Tangga bukti dan batasnya\n\nTingkat 1, mekanisme. Meminta lokasi paragraf membuat asal klaim bisa diperiksa. Ini alasan logis untuk mencoba workbook. Pengaruh pada waktu pendampingan masih perlu diukur.\nTingkat 2, demonstrasi. Saya akan membuka workbook Week 7 dan menunjukkan cara mengisi contoh pertama. Rekan lalu mencoba latihan pada paragraf fiktif kedua. Ia mengisi lokasi bukti dan menilai klaim bahwa contoh membuat semua peserta dapat menemukan sumber. Demo menguji kejelasan langkah dalam simulasi.\nAmbang untuk uji kelas. Saya akan menawarkan uji kecil untuk dibahas jika Asdos bisa menyelesaikan demo, menemukan manfaatnya, dan menyepakati cara mencatat beban koreksi. Penggunaan di kelas tetap memerlukan izin dosen.\n\nRisiko yang saya siapkan adalah kutipan AI yang keliru, tambahan waktu koreksi, dan data tugas yang tidak boleh dibagikan. Untuk uji awal, saya akan menggunakan teks fiktif, satu baris, dan pengecekan manual. Jika Asdos menyebut kendala waktu, saya akan meminta contoh batas waktu yang realistis sebelum menyesuaikan format.\nTanggapan saya atas keberatan R.F. Dari wawancaranya, yang paling relevan buat demo ini justru kalimat “as asdos, lu bisa manfaatin ai tanpa program ini.” Kalau manfaat yang saya jelaskan cuma akses AI, Asdos sudah punya itu. Pertanyaan yang lebih tepat buat demo saya adalah “Setelah lihat satu contoh ini, bagian mana yang membantu Kakak membaca jawaban mahasiswa? Kalau langkahnya sama saja dengan cara Kakak sekarang, bagian mana yang bisa kita buang?” Dengan begitu, Asdos bisa menunjukkan manfaat yang dia rasakan sendiri. Sumber wawancara",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
     ]
   },
   {
-    "objectID": "portfolio/week-09.html#analisis-komunikasi",
-    "href": "portfolio/week-09.html#analisis-komunikasi",
+    "objectID": "portfolio/week-09.html#simulasi-berpasangan-5-menit",
+    "href": "portfolio/week-09.html#simulasi-berpasangan-5-menit",
     "title": "Desire-State Communication",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Simulasi berpasangan 5 menit",
+    "text": "Simulasi berpasangan 5 menit\n\n\n\n\n\n\n\nWaktu\nKegiatan\n\n\n\n\n0–1 menit\nTanyakan kondisi sekarang dan parafrase satu kesulitan target.\n\n\n1–2 menit\nTanyakan seperti apa diskusi jurnal yang ideal bagi target.\n\n\n2–3 menit\nHubungkan satu fitur dengan manfaat dan hasil yang diinginkan.\n\n\n3–4 menit\nJelaskan mekanisme lalu demonstrasikan langkah, risiko, dan batas buktinya.\n\n\n4–5 menit\nTanyakan “Hasil mana yang terasa penting? Bukti tambahan apa yang kamu butuhkan?” Beri ruang untuk menolak atau menunda.",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
     ]
   },
   {
-    "objectID": "portfolio/week-09.html#penggunaan-ai",
-    "href": "portfolio/week-09.html#penggunaan-ai",
+    "objectID": "portfolio/week-09.html#catatan-simulasi-teks-dengan-ai",
+    "href": "portfolio/week-09.html#catatan-simulasi-teks-dengan-ai",
     "title": "Desire-State Communication",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "Catatan simulasi teks dengan AI",
+    "text": "Catatan simulasi teks dengan AI\nCuplikan ini merupakan latihan tertulis yang dibuat bersama Codex. Peran Asdos di bawah bersifat fiktif.\n\n\n\n\n\n\n\nGiliran\nCuplikan\n\n\n\n\nCek keadaan awal\nSaya: “Kalau ada satu hal yang bisa diperbaiki dari diskusi jurnal sekarang, apa yang paling membantu?” Asdos: “Aku sering harus tanya ulang kalimat mana yang sebenarnya mereka maksud.”\n\n\nGali hasil yang diinginkan\nSaya: “Kalau mereka bawa satu kutipan dan satu pertanyaan, apakah itu membantu?” Asdos: “Iya, aku bisa langsung bahas bagian yang bikin mereka bingung.”\n\n\nTampilkan dua tingkat bukti\nSaya: “Lokasi sumber bikin klaim bisa dicek. Ini contoh kerja satu baris. Dari teks latihan, empat dari enam peserta menemukan sumber. Kita bisa lihat cara merevisi kata semua. Dampak ke waktu koreksi perlu kita ukur sendiri.”\n\n\nCek syarat dan kekhawatiran\nAsdos (simulasi AI): “kalau mereka bisa isi sendiri sih enak. yg gw belum kebayang itu ngecek satu jawaban bakal makan waktu berapa lama.” Saya: “Kalau begitu, kita bisa coba satu baris tanpa petunjuk lisan dan catat menit koreksinya.”\n\n\n\nPembacaan latihan. Peran Asdos menyebut manfaat untuk diskusi dan meminta bukti sebelum mempertimbangkan uji. Ini menjadi contoh tanda awal tahap Desire dalam skenario. Revisi dari percakapan ini adalah mengukur dua hal, yaitu kemandirian mahasiswa ketika mengisi dan waktu Asdos memeriksa.\nCatatan setelah praktik. [Tambahkan tanggal dan cuplikan simulasi.] [Isi kondisi target dari jawabannya, satu tanda tahap Desire atau keraguan, feedback rekan, dan perubahan setelah replay.] Refleksi pribadi saya akan menjawab bagian mana yang membantu target membayangkan hasil dan asumsi mana yang perlu diubah.",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
     ]
   },
   {
-    "objectID": "portfolio/week-09.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-09.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-09.html#penggunaan-ai-dan-self-assessment",
+    "href": "portfolio/week-09.html#penggunaan-ai-dan-self-assessment",
     "title": "Desire-State Communication",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
-    "crumbs": [
-      "Beranda",
-      "Desire-State Communication"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-09.html#self-assessment",
-    "href": "portfolio/week-09.html#self-assessment",
-    "title": "Desire-State Communication",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "Penggunaan AI dan self-assessment",
+    "text": "Penggunaan AI dan self-assessment\nCodex membantu menyiapkan skenario, tingkat bukti, dan pertanyaan latihan. Klaim serta angka pada bahan demo bersifat fiktif. Saya akan melengkapi respons dan refleksi setelah simulasi. Rubrik\nPenilaian diri sementara. 20/20.",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
@@ -7019,66 +6997,55 @@
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#konteks-performance",
-    "href": "portfolio/week-11.html#konteks-performance",
+    "objectID": "portfolio/week-11.html#peta-negosiasi-multipihak",
+    "href": "portfolio/week-11.html#peta-negosiasi-multipihak",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Peta negosiasi multipihak",
+    "text": "Peta negosiasi multipihak\nSaya memakai usulan workbook dari Week 7 dan draf tindakan dari Week 10. Tujuan simulasi adalah mencari ukuran uji coba yang bermanfaat untuk mahasiswa dan masih bisa ditinjau Asdos serta dosen. Posisi dan tahap awal berikut adalah kartu peran untuk latihan.\n\n\n\n\n\n\n\n\n\nPeran\nPosisi awal\nKepentingan dan batas\nTahap TAIDA dugaan\n\n\n\n\nMahasiswa yang baru belajar bedah jurnal\nIngin contoh tersedia sebelum diskusi\nButuh cara mulai yang jelas, waktu pengerjaan terbatas\nInterest pada contoh\n\n\nAsdos\nBersedia melihat satu lembar, khawatir koreksi bertambah\nButuh lingkup yang muat dalam jam pendampingan, dapat menyatakan kapasitas\nAttention pada beban\n\n\nDosen\nIngin melihat bahan dan aturan AI sebelum memberi izin\nMenjaga mutu dan integritas tugas, berwenang mengizinkan penggunaan di kelas\nTarget untuk bahasan izin\n\n\nGSA yang mungkin membantu penyebaran\nMau menjelaskan peran program jika informasi dan kanalnya jelas\nPembagian tanggung jawab harus jelas dan waktunya menyesuaikan brief\nInterest pada pembagian peran\n\n\nSaya sebagai pengusul dan fasilitator\nIngin menguji satu baris workbook\nButuh feedback yang bisa ditindaklanjuti, berwenang merevisi draf\nDesire untuk mendapatkan bukti",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#evidence",
-    "href": "portfolio/week-11.html#evidence",
+    "objectID": "portfolio/week-11.html#alur-deliberasi-dan-opsi",
+    "href": "portfolio/week-11.html#alur-deliberasi-dan-opsi",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Alur deliberasi dan opsi",
+    "text": "Alur deliberasi dan opsi\nPada 10 menit pertama, saya akan meminta tiap pihak menyampaikan kebutuhannya dan menahan usulan solusi. Saya akan bertanya “Jika uji ini jadi dilakukan, hal apa yang harus tetap bisa kamu jaga?” lalu memparafrase jawaban mereka. Saya juga akan memberi kesempatan untuk menjawab secara tertulis. Setelah masing-masing mengoreksi parafrase saya, saya akan merangkum titik temu yang perlu dicek, yaitu membuat satu contoh yang bisa diperiksa tanpa memberi janji tentang manfaat atau penggunaan di kelas.\n\n\n\n\n\n\n\n\nOpsi\nKepentingan yang dilayani\nBiaya atau syarat\n\n\n\n\nSatu demo dengan teks fiktif dan peserta sukarela\nKejelasan untuk mahasiswa dan beban kecil bagi Asdos\nData hanya menjelaskan pengalaman demo\n\n\nAsdos membaca draf pada jam yang dipilihnya\nMemberi ruang mengulas tanpa menambah sesi\nBelum ada respons dari calon pengguna\n\n\nMasukkan satu latihan sukarela setelah dosen mengizinkan\nUji lebih dekat dengan konteks kelas\nPerlu persetujuan, bahan yang diizinkan, dan batas waktu\n\n\nGSA membagikan ringkasan setelah tim mereview bahasa publik\nMemberi jalur informasi yang jelas\nPerlu keputusan tiap pihak tentang identitas dan kanal\n\n\n\n\nDraf refleksi saya dari dua wawancara\nWaktu menyiapkan pertanyaan, asumsi saya adalah pembagian peran akan cukup jelas kalau GSA fokus ke awareness dan Fellows fokus ke pendampingan. Jawaban S.N.K., “saling melengkapi kok”, mudah saya baca sebagai dukungan buat rancangan awal. Setelah baca jawaban R.F., ada bagian yang perlu saya koreksi. S.N.K. sedang bicara soal dua kegiatan yang bisa saling mendukung. R.F. justru mempertanyakan kenapa harus ada dua jalur rekrutmen kalau Asdos sudah bisa pakai AI. Mereka menjawab dua sisi dari usulan yang sama.\nKalau saya jadi fasilitator, saya akan membuka dengan satu kasus. Misalnya, mahasiswa sudah dapat artikel dari dosen dan bingung memastikan sumber untuk satu klaim. Saya mau tanya ke masing-masing pihak, “Kalau kasus ini muncul besok, sekarang mahasiswa biasanya minta bantuan ke siapa?” Dari situ saya bisa mencatat siapa yang sudah berperan, di bagian mana ada kebutuhan yang belum terpenuhi, dan siapa yang punya waktu untuk mencoba workbook. Dengan cara ini, pilihan menggabungkan atau memisahkan program punya dasar yang bisa dibahas. Jawaban S.N.K. · Jawaban R.F.\nSetelah simulasi kelompok, saya perlu menambahkan satu momen konkret ketika peserta mengoreksi rangkuman saya, respons saya saat itu, dan apa yang akhirnya disepakati. Bagian itu yang akan menunjukkan apakah cara saya memfasilitasi benar-benar memberi ruang untuk keberatan.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#analisis-komunikasi",
-    "href": "portfolio/week-11.html#analisis-komunikasi",
+    "objectID": "portfolio/week-11.html#kesepakatan-usulan-dan-catatan-relasi",
+    "href": "portfolio/week-11.html#kesepakatan-usulan-dan-catatan-relasi",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Kesepakatan usulan dan catatan relasi",
+    "text": "Kesepakatan usulan dan catatan relasi\nUsulan pertama adalah demo internal. Saya mengirim satu halaman pada H+1 setelah peran dikonfirmasi, mahasiswa sukarela mencoba satu baris pada H+3, dan Asdos memberi satu catatan beban sebelum review H+4. Dosen hanya diminta memberi keputusan jika kelompok ingin masuk ke kelas. Saat menutup simulasi, saya akan membaca ulang apa yang disetujui, siapa pemilik tindakan, dan apa yang masih diperdebatkan. Jika ada yang keberatan terhadap pencantuman GSA di materi publik, saya akan mencatat alasan dan menunda publikasi sampai persetujuan jelas.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#penggunaan-ai",
-    "href": "portfolio/week-11.html#penggunaan-ai",
+    "objectID": "portfolio/week-11.html#transkrip-latihan-negosiasi",
+    "href": "portfolio/week-11.html#transkrip-latihan-negosiasi",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "Transkrip latihan negosiasi",
+    "text": "Transkrip latihan negosiasi\nPeran dan ucapan di bagian ini adalah skenario AI untuk latihan fasilitasi.\n\n\n\n\n\n\n\nPeran\nUcapan dalam skenario\n\n\n\n\nMahasiswa\n“Aku maunya contoh tersedia sebelum diskusi, karena aku sering belum tahu harus mulai dari mana.”\n\n\nAsdos (simulasi AI)\n“satu contoh dulu sih bisa gw cek. kalau semua isian mesti dikoreksi satu-satu, kyknya ga keburu pas jam pendampingan.”\n\n\nFasilitator\n“Berarti yang perlu kita jaga adalah contoh tersedia lebih awal dan beban koreksi bisa dibatasi. Ada bagian yang aku salah tangkap?”\n\n\nDosen\n“Bahan fiktif boleh jadi pembahasan skenario. Untuk membawa uji ini ke kelas, saya perlu melihat bahan dan cara penggunaan AI-nya dulu.”\n\n\nGSA\n“Usulku, tahan penggunaan nama GSA di materi untuk publik sampai perannya jelas.”\n\n\nFasilitator\n“Usulan tahap awalnya satu demo internal. Saya siapkan bahan pada H+1, seorang peserta sukarela mencoba pada H+3, dan kita bahas satu catatan pada H+4. Izin kelas dan penggunaan nama GSA tetap menjadi dua keputusan terbuka. Apakah rangkuman ini tepat?”\n\n\n\nAnalisis transkrip. Permintaan mahasiswa agar contoh tersedia lebih awal mengarah ke kebutuhan punya titik mulai. Batas Asdos mengarah ke kebutuhan mengendalikan beban. Usulan demo internal mengakomodasi keduanya. Catatan dissent pada latihan adalah keberatan GSA terhadap pemakaian nama sebelum pembagian peran jelas. Pertanyaan konfirmasi memberi tiap pihak kesempatan memperbaiki rangkuman sebelum keputusan dicatat.\n\n\n\n\n\n\n\nBukti pascasimulasi\nIsian\n\n\n\n\nTanggal, anggota atau peran, dan tautan catatan\n[Isi setelah latihan]\n\n\nPosisi dan kepentingan yang muncul, termasuk koreksi parafrase\n[Isi satu atau dua kutipan dan tahap TAIDA yang terlihat]\n\n\nTitik temu, tindakan dengan tenggat, dan dissent\n[Isi hasil yang disepakati atau hal yang masih terbuka]\n\n\nDampak pada tugas dan relasi\n[Isi apakah tiap pihak bisa menyampaikan keberatan dan apa bukti responsnya]\n\n\n\nRefleksi fasilitator sekitar 300 kata setelah praktik. Saya akan membahas satu dugaan yang berubah ketika mendengar pihak lain, satu keputusan bahasa yang membuka ruang bagi mereka, konsekuensi pilihan kelompok pada tugas dan relasi, dan cara saya menguji perbaikan pada replay. [Isi menggunakan momen yang benar-benar terjadi.]",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-11.html#penggunaan-ai-dan-self-assessment",
+    "href": "portfolio/week-11.html#penggunaan-ai-dan-self-assessment",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
-    "crumbs": [
-      "Beranda",
-      "Multi-Person Negotiation Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-11.html#self-assessment",
-    "href": "portfolio/week-11.html#self-assessment",
-    "title": "Multi-Person Negotiation Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "Penggunaan AI dan self-assessment",
+    "text": "Penggunaan AI dan self-assessment\nCodex membantu menyiapkan kartu peran, pertanyaan, dan opsi. Saya akan melengkapi bukti deliberasi dan keputusan pihak yang terlibat setelah simulasi. Rubrik\nPenilaian diri sementara. 20/20.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -7118,66 +7085,99 @@
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#konteks-performance",
-    "href": "portfolio/week-13.html#konteks-performance",
+    "objectID": "portfolio/week-13.html#gagasan-inti-dan-sasaran-publik",
+    "href": "portfolio/week-13.html#gagasan-inti-dan-sasaran-publik",
     "title": "Public Contribution Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Gagasan inti dan sasaran publik",
+    "text": "Gagasan inti dan sasaran publik\nSaya berperan sebagai mahasiswa yang membagikan cara membaca jurnal kepada teman lintas jurusan. Sasaran pertama adalah mahasiswa yang baru mendapat tugas bacaan. Tujuannya agar mereka bisa mencoba satu langkah yang mudah diperiksa, yaitu memilih klaim, menunjuk bagian sumber, dan menuliskan batasnya. Week 5 memberi konteks mengapa saya memilih pendampingan akademik ini. Demo Week 7 menyediakan contoh fiktif untuk menjelaskan mekanismenya.\n\n\n\n\n\n\n\nJargon awal\nBahasa publik\n\n\n\n\nVerifikasi klaim\nCek apakah artikel benar-benar mendukung kalimat yang kamu tulis\n\n\nPenelusuran bukti primer\nBuka artikel asli dan tunjuk bagian yang menjadi bukti\n\n\nBatas generalisasi\nSebut siapa yang diteliti dan sejauh mana hasilnya berlaku\n\n\n\nPeta TAIDA yang saya rancang adalah Target mahasiswa pemula, Attention pada kebingungan saat membaca ringkasan, Interest lewat demo satu klaim, Desire berupa rasa mampu menjelaskan sumber, dan Action berupa satu isian yang mereka cek sendiri.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#evidence",
-    "href": "portfolio/week-13.html#evidence",
+    "objectID": "portfolio/week-13.html#format-a-pitch-30-detik",
+    "href": "portfolio/week-13.html#format-a-pitch-30-detik",
     "title": "Public Contribution Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Format A · Pitch 30 detik",
+    "text": "Format A · Pitch 30 detik\n\nPernah membaca ringkasan jurnal dan bingung bagian mana yang mendukungnya? Coba pilih satu klaim, tunjuk paragraf sumbernya, lalu tulis batas hasilnya. Dalam satu contoh singkat, kamu bisa melihat apakah kalimatmu sesuai dengan yang benar-benar diteliti.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#analisis-komunikasi",
-    "href": "portfolio/week-13.html#analisis-komunikasi",
+    "objectID": "portfolio/week-13.html#format-b-naskah-penjelasan-3-menit",
+    "href": "portfolio/week-13.html#format-b-naskah-penjelasan-3-menit",
     "title": "Public Contribution Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Format B · Naskah penjelasan 3 menit",
+    "text": "Format B · Naskah penjelasan 3 menit\n\nBayangkan kamu mendapat pesan “kelas pindah ruangan”, lalu diminta meneruskannya ke grup. Sebelum meneruskan, biasanya kamu ingin tahu pesan itu berasal dari siapa dan kelas mana yang dimaksud. Saat membaca jurnal, kita bisa memakai kebiasaan yang sama. Setiap klaim yang kita tulis harus bisa dilacak ke bagian artikel yang mendukungnya.\nSaya memakai tiga kolom sederhana. Di kolom pertama, tulis satu klaim yang ingin kamu pahami. Pilih satu kalimat saja agar mudah diperiksa. Di kolom kedua, buka artikel dan tulis lokasi buktinya. Cek bagian hasil, tabel, atau paragraf yang dirujuk. Di kolom ketiga, tulis sejauh mana bukti itu berlaku. Siapa yang diteliti, dalam kondisi apa, dan apa yang masih belum diketahui?\nKita coba memakai contoh fiktif. Sebuah laporan latihan menyebut tujuh dari sepuluh peserta yang memakai panduan selesai dalam lima belas menit. Dari sini, ada yang mungkin menulis “panduan membuat semua mahasiswa lebih cepat.” Kita cek dua hal. Pertama, teks menyebut tujuh dari sepuluh peserta latihan. Kedua, laporan itu tidak punya kelompok pembanding. Kalimat yang bisa kita pertahankan adalah “tujuh dari sepuluh peserta yang memakai panduan selesai dalam lima belas menit.” Untuk menilai apakah mereka lebih cepat, kita masih perlu pembanding.\nKalau kelas mengizinkan AI, gunakan hasilnya sebagai petunjuk untuk menemukan kata kunci atau bagian yang perlu dibaca. Sesudah itu buka artikel asli. Jika angka, kutipan, atau lokasi sumber berbeda, perbaiki tulisan berdasarkan artikel. Kalau belum menemukan bukti, catat pertanyaanmu dan bawa ke diskusi.\nCara ini punya batas. Satu baris membantu latihan membaca satu klaim. Untuk menilai kualitas seluruh penelitian, kita juga perlu melihat metode dan sumber lain. Saya belum punya hasil uji kelas tentang manfaat panduan ini. Kalau kamu ingin mencoba sekarang, ambil satu klaim dari bacaanmu, tunjuk lokasi buktinya, lalu jelaskan pada temanmu satu hal yang masih belum bisa disimpulkan. Kalau temanmu dapat menemukan bukti yang sama dari catatan itu, kamu punya pegangan untuk memperbaiki atau mempertahankan kalimatmu.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#penggunaan-ai",
-    "href": "portfolio/week-13.html#penggunaan-ai",
+    "objectID": "portfolio/week-13.html#format-c-ringkasan-tertulis",
+    "href": "portfolio/week-13.html#format-c-ringkasan-tertulis",
     "title": "Public Contribution Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "Format C · Ringkasan tertulis",
+    "text": "Format C · Ringkasan tertulis\nMembaca jurnal bisa dimulai dari satu klaim yang ingin diperiksa. Mahasiswa menulis klaim itu, mencari paragraf atau tabel yang mendukungnya, lalu menjelaskan batasnya. Dengan tiga langkah ini, mahasiswa bisa menunjukkan dari mana sebuah kalimat berasal dan bagian mana yang perlu ditanyakan saat diskusi.\nSebagai contoh fiktif, sebuah laporan latihan menyebut tujuh dari sepuluh peserta yang menggunakan panduan menyelesaikan tugas dalam lima belas menit. Kalimat yang sesuai dengan laporan menyebut kelompok, jumlah, dan waktu tersebut. Untuk menyatakan bahwa panduan mempercepat pekerjaan, pembaca masih membutuhkan data pembanding. Contoh ini memperlihatkan cara membedakan hasil yang tercatat dari dugaan tentang penyebabnya.\nMahasiswa dapat mencoba format satu baris pada bahan yang diizinkan pengampu. Kolom pertama berisi klaim, kolom kedua menunjukkan lokasi bukti, dan kolom ketiga menjelaskan batas kesimpulan. Jika dosen mengizinkan penggunaan AI, mahasiswa dapat memakainya untuk mencari kata kunci lalu memeriksa ulang setiap kutipan dan angka pada dokumen asli. Ketika rujukan belum ditemukan, tuliskan pertanyaannya supaya bisa dibahas bersama.\nPanduan ini masih berupa usulan latihan. Data uji kelas masih perlu dikumpulkan untuk menilai waktu pengerjaan dan manfaatnya bagi mahasiswa. Langkah pertama adalah memilih satu kalimat dari bacaan, mengisi tiga kolom, lalu meminta teman mengecek apakah ia bisa menemukan sumber yang sama tanpa bantuan tambahan.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-13.html#format-d-diagram-proses",
+    "href": "portfolio/week-13.html#format-d-diagram-proses",
     "title": "Public Contribution Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "Format D · Diagram proses",
+    "text": "Format D · Diagram proses\nJudul visual · Satu Klaim, Satu Jejak Bukti\nPilih satu klaim\n       |\n       v\nTemukan paragraf atau tabel sumber\n       |\n       v\nCocokkan angka, peserta, dan kondisi\n       |\n       v\nTulis klaim yang didukung dan batasnya\nTeks alternatif. Empat langkah berurutan menuntun pembaca memilih satu klaim, menemukan sumber asli, memeriksa detail, dan menulis kesimpulan beserta batasnya.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#self-assessment",
-    "href": "portfolio/week-13.html#self-assessment",
+    "objectID": "portfolio/week-13.html#masukan-rekan",
+    "href": "portfolio/week-13.html#masukan-rekan",
     "title": "Public Contribution Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "Masukan rekan kelompok lain tentang usulan Fellows",
+    "text": "Masukan rekan kelompok lain tentang usulan Fellows\nR.F., rekan dari kelompok lain, menjawab pertanyaan tentang pengalamannya sebagai GSA dan rancangan Gemini Academic Fellows. Dua kutipan di bawah berasal dari jawaban yang saya terima.\n\n\n\n\n\n\n\nBagian usulan yang ditanggapi\nKutipan jawaban R.F.\n\n\n\n\nRisiko tumpang tindih\n“bakal tumpang tindih, as asdos, lu bisa manfaatin ai tanpa program ini. Takutnya bakalan menimbulkan kebingungan di kalanagan mahasiswa, gsa aja belom efisien dan belom semua berprestasi.”\n\n\nPilihan struktur\n“Mending dicombine aja programnya daripada berdiri sendiri, misal setelah masuk gsa ada recruitment khusus untuk jadi gemini academic follow. Darpada kepisa mending disatuin aja.”\n\n\n\nDalam jawaban lainnya, R.F. menggambarkan kegiatan GSA berupa konten mingguan, kampanye produk, dan kegiatan kampus. Saat ditanya KPI, ia menyebut tantangan mingguan dan hadiah. Ia juga menceritakan keinginan melibatkan dosen sebagai validator dan mengatakan bahwa ia sendiri belum pernah diundang mengisi sesi kelas. Dua hal yang penting buat usulan saya adalah beban waktu yang ia rasakan selama kuliah dan kemungkinan memakai jalur pendampingan yang sudah dikenal mahasiswa.\nTanggapan saya untuk draf publik. Awalnya saya merasa pemisahan GSA dan Fellows sudah cukup jelas karena tugasnya beda. Dari jawaban R.F., saya nangkep bahwa mahasiswa masih bisa bingung harus datang ke siapa. Kalau yang mau saya uji sekarang cuma cara membaca satu klaim, saya bisa langsung tunjukkan latihannya. Pertanyaan soal perlu jalur baru atau cukup lewat pendampingan Asdos masih terbuka.\nKeterangan pendamping diagram yang sudah direvisi. “Dapat tugas baca jurnal dan bingung klaim ini asalnya dari mana? Coba isi satu baris dengan klaim, lokasi sumber, dan batas kesimpulannya. Kamu bisa bawa hasilnya ke sesi Asdos yang biasa kamu ikuti.” Keterangan ini bisa dipakai bersama Format D. Saat uji pembaca, saya akan meminta rekan menunjukkan sumber yang mereka pilih dan menjelaskan kesimpulannya.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#uji-publik-dan-pengecekan-konteks",
+    "href": "portfolio/week-13.html#uji-publik-dan-pengecekan-konteks",
+    "title": "Public Contribution Challenge",
+    "section": "Uji publik dan pengecekan konteks",
+    "text": "Uji publik dan pengecekan konteks\nSaya akan menguji draf kepada rekan dari kelompok lain. Setelah melihat salah satu format, rekan diminta menunjukkan contoh klaim yang didukung dan menjelaskan apa yang masih belum bisa disimpulkan. Untuk menjaga konteks jika materi dibagikan ulang, saya akan memberi label contoh fiktif pada angka, menyebut aturan kelas saat membahas AI, dan menulis nama program sebagai usulan. Jika rekan mengira angka contoh adalah hasil uji nyata, saya akan meletakkan label fiktif tepat di samping angka lalu menguji ulang.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#bukti-pemeriksaan-materi-publik",
+    "href": "portfolio/week-13.html#bukti-pemeriksaan-materi-publik",
+    "title": "Public Contribution Challenge",
+    "section": "Bukti pemeriksaan materi publik",
+    "text": "Bukti pemeriksaan materi publik\nCodex membandingkan naskah dan ringkasan dengan bahan demonstrasi Week 7. Angka tujuh dari sepuluh, durasi lima belas menit, dan konteks satu kelompok sesuai dengan bahan latihan. Naskah dan ringkasan sama-sama menyebut contoh fiktif sebelum menyajikan angka dan menjelaskan perlunya data pembanding.\n\n\n\n\n\n\n\nUji cuplikan yang mungkin dibagikan\nTemuan dan perbaikan\n\n\n\n\n“Panduan membuat semua mahasiswa lebih cepat.”\nKalimat ini mengubah angka peserta dan menyimpulkan sebab-akibat. Gunakan “Contoh fiktif. Tujuh dari sepuluh peserta yang memakai panduan selesai dalam lima belas menit. Laporan ini belum membandingkan waktu pengerjaan antarkelompok.”\n\n\n“Pakai AI untuk menemukan kata kunci.”\nSaat berdiri sendiri, cuplikan ini menghilangkan aturan kelas dan kewajiban mengecek sumber. Gunakan “Jika kelas mengizinkan AI, pakai hasilnya sebagai petunjuk lalu cek kutipan dan angka di artikel asli.”\n\n\n\nPertanyaan untuk uji pembaca. Setelah membaca satu format, rekan dari kelompok lain akan saya minta menjelaskan klaim yang didukung, menunjukkan alasan perlunya pembanding, dan menyebut satu langkah yang bisa ia coba. Jawabannya akan menentukan bagian mana yang perlu direvisi lagi.\nCatatan evidence. [Isi tanggal, format yang diuji, respons rekan, cek pemahaman, dan koreksi setelah uji.]\nContoh respons pembaca (simulasi AI). “oh yg 7 dari 10 itu cuma yg selesai dalam 15 menit ya. kalau mau bilang lebih cepet, emg sebelumnya mereka butuh berapa lama?” Pertanyaan ini menunjukkan cara memeriksa apakah pembaca menangkap alasan perlunya data pembanding.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#penggunaan-ai-dan-self-assessment",
+    "href": "portfolio/week-13.html#penggunaan-ai-dan-self-assessment",
+    "title": "Public Contribution Challenge",
+    "section": "Penggunaan AI dan self-assessment",
+    "text": "Penggunaan AI dan self-assessment\nCodex membantu membuat empat variasi penyajian dari draf proyek dan contoh latihan. Saya akan memeriksa klaim, menguji penjelasan dengan rekan, dan mencatat responsnya. Rubrik\nPenilaian diri sementara. 20/20.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
