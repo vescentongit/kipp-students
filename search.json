@@ -2186,25 +2186,205 @@
     "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\n100\n\n\nSesi 2a\n18%\nBT\n\n\nSesi 2b\n18%\nBT\n\n\nSesi 3a\n18%\nBT\n\n\nSesi 3b\n18%\nBT\n\n\nTotal\n100%\n\n\n\n\nNilai akhir UTS: Belum dihitung (menunggu nilai makalah pra-UTS serta penyelesaian Sesi 2a, 2b, 3a, dan 3b)."
   },
   {
+    "objectID": "portfolio/UAS/paper-p-l02.html",
+    "href": "portfolio/UAS/paper-p-l02.html",
+    "title": "Prompt penguji yang meminta alasan",
+    "section": "",
+    "text": "P-L02 · Prompt penguji pemahaman dan miskonsepsi Tim 02 · AI for Learning · Artefak oleh Daffa Ramadhan Elengi. Baca prompt P-L02"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-p-l02.html#abstrak",
+    "href": "portfolio/UAS/paper-p-l02.html#abstrak",
+    "title": "Prompt penguji yang meminta alasan",
+    "section": "Abstrak",
+    "text": "Abstrak\nChatbot bisa memberi umpan balik yang meyakinkan meski jawaban pelajar ambigu atau rujukannya belum cukup. P-L02 menyusun percakapan formatif yang meminta penjelasan, mengaitkan koreksi dengan potongan jawaban, dan mengecek kesesuaiannya dengan bahan ajar. Dugaan miskonsepsi diuji dengan pertanyaan pembeda. Mahasiswa lalu memperbaiki alasannya atau mencoba contoh baru. Dalam kasus Bayes bersama Tim 01–02, kemampuan mengenali kesalahan chatbot masih menjadi tantangan. Hasil kasus memberi alasan untuk menguji prompt, sementara contoh input–output P-L02 masih bersifat ilustratif dan bukti uji versi spesifiknya perlu dilengkapi.\nKata kunci · prompt formatif, miskonsepsi, rujukan, umpan balik, verifikasi AI"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-p-l02.html#attention-dan-target-apakah-satu-jawaban-cukup",
+    "href": "portfolio/UAS/paper-p-l02.html#attention-dan-target-apakah-satu-jawaban-cukup",
+    "title": "Prompt penguji yang meminta alasan",
+    "section": "Attention dan Target · Apakah satu jawaban cukup?",
+    "text": "Attention dan Target · Apakah satu jawaban cukup?\nMahasiswa menulis bahwa payung menyebabkan orang memakai jas hujan karena keduanya sering muncul bersamaan. Chatbot bisa langsung melabeli jawaban itu tanpa mengecek alasan atau konteksnya. Target P-L02 adalah menghasilkan percakapan yang memuat satu pertanyaan penerapan, bukti dari jawaban, pemeriksaan terhadap rujukan, dan satu pertanyaan lanjutan. Pelajar harus dapat menilai dasar koreksi dan menjelaskan ulang gagasannya. Contoh ilustratif P-L02"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-p-l02.html#interest-bedakan-dugaan-dari-bukti",
+    "href": "portfolio/UAS/paper-p-l02.html#interest-bedakan-dugaan-dari-bukti",
+    "title": "Prompt penguji yang meminta alasan",
+    "section": "Interest · Bedakan dugaan dari bukti",
+    "text": "Interest · Bedakan dugaan dari bukti\nJawaban singkat dapat menunjukkan konsep yang keliru, instruksi yang ambigu, atau penjelasan yang belum selesai. Prompt meminta kutipan singkat dari jawaban dan mengelompokkan pemeriksaan berdasarkan dukungan rujukan. Ketika rujukan belum cukup, percakapan berlanjut dengan klarifikasi. Prinsip umpan balik formatif di sini adalah memberi petunjuk yang bisa digunakan pelajar untuk memperbaiki pekerjaan berikutnya. Black dan Wiliam, 1998 · Hattie dan Timperley, 2007"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-p-l02.html#desire-periksa-mekanisme-dan-batas-klaim",
+    "href": "portfolio/UAS/paper-p-l02.html#desire-periksa-mekanisme-dan-batas-klaim",
+    "title": "Prompt penguji yang meminta alasan",
+    "section": "Desire · Periksa mekanisme dan batas klaim",
+    "text": "Desire · Periksa mekanisme dan batas klaim\nP-L02 memberi struktur bagi pelajar untuk menjawab dulu dan memeriksa sendiri satu koreksi. Contoh payung membuka pertanyaan tentang faktor lain yang dapat menjelaskan kedua kebiasaan sekaligus. AI mengusulkan pertanyaan serta umpan balik, pelajar memeriksa rujukan, dan tim atau pengajar menetapkan batas pemakaian serta penilaian.\nUji alur ringkas C-L01 pada empat pengguna luar tim mencatat rata-rata 3 → 7,5/10 serta dua peserta yang memenuhi seluruh kriteria. Tidak ada skor penuh pada soal mengenali kesalahan chatbot. Data kasus menyebut P-L01 v0.4 pada Gemini web. Protokol menyebut P-L02, sementara PR #54 masih perlu log yang mengonfirmasi versi, masukan, dan keluaran aktual. Kasus C-L01 · Status uji P-L02"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-p-l02.html#action-uji-satu-putaran-dalam-15-menit",
+    "href": "portfolio/UAS/paper-p-l02.html#action-uji-satu-putaran-dalam-15-menit",
+    "title": "Prompt penguji yang meminta alasan",
+    "section": "Action · Uji satu putaran dalam 15 menit",
+    "text": "Action · Uji satu putaran dalam 15 menit\n\nMenit 0–3. Pilih satu konsep, satu tujuan penerapan, dan kutipan rujukan yang boleh dibagikan. Hapus data pribadi.\nMenit 3–6. Jalankan prompt. Jawab pertanyaan awal dengan alasan sebelum meminta umpan balik.\nMenit 6–10. Cocokkan apakah kutipan berasal dari jawabanmu dan koreksi didukung rujukan. Tandai klaim yang perlu dicek.\nMenit 10–13. Jawab satu pertanyaan pembeda atau contoh baru. Periksa apakah bantuan AI memberi ruang untuk mencoba.\nMenit 13–15. Catat tanggal, model, versi prompt, input, output anonim, dan satu revisi yang diperlukan. Bahas temuan dengan mencantumkan ID P-L02. Forum Triune"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-p-l02.html#penutup-dan-integritas-ai",
+    "href": "portfolio/UAS/paper-p-l02.html#penutup-dan-integritas-ai",
+    "title": "Prompt penguji yang meminta alasan",
+    "section": "Penutup dan integritas AI",
+    "text": "Penutup dan integritas AI\nGunakan prompt pada latihan formatif berisiko rendah. Tingkat pemahaman perlu ditinjau dari alasan dan beberapa contoh. Penilaian akhir berada pada pengajar atau pengguna yang berwenang. Jika AI menambahkan fakta tanpa dukungan, kembali ke sumber dan catat kegagalan itu.\nAtribusi AI. P-L02 mendefinisikan AI sebagai penanya dan pemberi umpan balik sementara. Contoh yang dirujuk merupakan simulasi format. Codex membantu menyusun dan memeriksa draf paper serta deck terhadap sumber. Penulis artefak perlu mengesahkan materi sebelum diseminasi. Batas dan skenario uji P-L02"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-p-l02.html#pustaka-dan-bukti",
+    "href": "portfolio/UAS/paper-p-l02.html#pustaka-dan-bukti",
+    "title": "Prompt penguji yang meminta alasan",
+    "section": "Pustaka dan bukti",
+    "text": "Pustaka dan bukti\n\nBlack, P., & Wiliam, D. (1998). Assessment and classroom learning. DOI\nHattie, J., & Timperley, H. (2007). The power of feedback. DOI\nKIPP Triune Academic Commons. (2026). Prompt P-L02 · Kasus C-L01"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-p-l02.html#pemetaan-taida",
+    "href": "portfolio/UAS/paper-p-l02.html#pemetaan-taida",
+    "title": "Prompt penguji yang meminta alasan",
+    "section": "Pemetaan TAIDA",
+    "text": "Pemetaan TAIDA\n\n\n\n\n\n\n\nTahap\nIsi\n\n\n\n\nTarget\nPelajar bisa memeriksa dasar koreksi terhadap rujukan.\n\n\nAttention\nChatbot dapat terlalu cepat menyimpulkan miskonsepsi.\n\n\nInterest\nBedakan bukti, dugaan, dan bahan yang kurang.\n\n\nDesire\nSatu pertanyaan pembeda membuka kesempatan menjelaskan ulang.\n\n\nAction\nJalankan satu putaran, verifikasi keluaran, lalu catat revisi."
+  },
+  {
+    "objectID": "portfolio/UAS/index.html",
+    "href": "portfolio/UAS/index.html",
+    "title": "Portfolio UAS — Tim 02 · AI for Learning",
+    "section": "",
+    "text": "Tim 02 mengembangkan modul metakognisi, tutorial penilaian formatif, dan prompt penguji pemahaman. Bersama Tim 01, tim menyusun C-L01 dan alur belajar probabilitas bersyarat dan Teorema Bayes. Repositori resmi Triune · Register artefak\nAnggota yang terkonfirmasi. Muhammad Orkhan (18225091), Cecilia Maura Ciptami P (18225049), Daffa Ramadhan Elengi (18222009), Winda Naila Nur Aisyah (18225069), dan Virdhi Yastana Buma (18225005). Nama dan peran ditelusuri dari PR Triune, lalu NIM dicocokkan dengan daftar peserta KIPP. Roster Triune mencantumkan Tim 02 dan Tim 03 sebagai mitra review, dengan kolom nama anggota masih kosong. Konfirmasi apakah daftar lima anggota ini sudah final. Daftar peserta KIPP · Roster Triune\nPeriode terdokumentasi. Tim 01–02 menetapkan kriteria pada 5 Desember 2026. Wawancara, pilot instrumen, dan uji alur ringkas tercatat pada 6 Desember. Status PR diperiksa pada 7 Desember 2026. Tanggal mulai, showcase, dan pengumpulan mengikuti konfirmasi koordinator atau dosen. PR C-L01 #61\nKemajuan. K-L02 sudah masuk ke main Triune lewat PR #53, dengan status draft di register. Kasus bersama mencatat tiga wawancara dan uji alur ringkas pada empat pengguna luar Tim 01–02. Tindak lanjut review substantif, bukti showcase, dan sebagian refleksi masih perlu dilengkapi. PR #53 · Review dan uji",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — Tim 02 · AI for Learning"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#paper-taida-dan-deck",
+    "href": "portfolio/UAS/index.html#paper-taida-dan-deck",
+    "title": "Portfolio UAS — Tim 02 · AI for Learning",
+    "section": "Paper TAIDA dan deck",
+    "text": "Paper TAIDA dan deck\n\n\n\nArtefak\nPaper\nDeck RevealJS\n\n\n\n\nK-L02 · Metakognisi\nDari merasa paham ke mampu menjelaskan\nDeck K-L02\n\n\nS-L02 · Latihan formatif\nKuis yang menunjukkan letak salah paham\nDeck S-L02\n\n\nP-L02 · Prompt penguji\nPrompt penguji yang meminta alasan\nDeck P-L02\n\n\n\nKetiga pasangan merupakan bahan diseminasi untuk ditinjau penulis. C-L01 dan Learning Path merupakan pekerjaan bersama Tim 01–02. Koordinasikan paper dan deck bersama serta lokasi publikasi final dengan kedua tim. Bab 6 panduan resmi\n\nPenugasan dan Kontribusi\nReview, Uji Pengguna, dan Revisi\nShowcase dan Hasil\nRefleksi Individual",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — Tim 02 · AI for Learning"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#pemeriksaan-submisi",
+    "href": "portfolio/UAS/index.html#pemeriksaan-submisi",
+    "title": "Portfolio UAS — Tim 02 · AI for Learning",
+    "section": "Pemeriksaan submisi",
+    "text": "Pemeriksaan submisi\n\nID penugasan, PR dan kontribusi kelima anggota yang terkonfirmasi dapat ditelusuri.\nWawancara tiga calon pengguna dan uji alur ringkas pada empat pengguna luar tim terdokumentasi di kasus bersama. Konfirmasi apakah catatan wawancara bersama dihitung untuk syarat Tim 02.\nTautkan Issue artefak jika tersedia dan konfirmasi roster final serta periode tim.\nCatat review lintas tim yang diterima, tindak lanjut minimal satu masukan substantif, dan hasil validasi PR.\nDraf paper dan deck untuk K-L02, S-L02, dan P-L02 sudah tertaut.\nKonfirmasi paket diseminasi bersama Tim 01, tautkan aktivitas GitHub Discussions dan bukti showcase, serta lengkapi refleksi individual.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nUbah metadata status menjadi Siap dinilai dan kirim indeks melalui kanal kelas.\n\nPanduan UAS · Penilaian",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — Tim 02 · AI for Learning"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/deck-p-l02.html#chatbot-sudah-bilang-paham.-apa-buktinya",
+    "href": "portfolio/UAS/deck-p-l02.html#chatbot-sudah-bilang-paham.-apa-buktinya",
+    "title": "Portfolio KIPP-2",
+    "section": "Chatbot sudah bilang paham. Apa buktinya?",
+    "text": "Chatbot sudah bilang paham. Apa buktinya?\n\nP-L02 · Tim 02 · AI for Learning\nSatu jawaban pendek memberi bukti terbatas.\nTargetnya menguji alasan dan memeriksa rujukan.\n\n\n\n\n\n\n\n\n\n\n\n\n\nBuka dengan contoh payung dan jas hujan. Dua kebiasaan sering terlihat bersamaan. Minta audiens mempertimbangkan apakah kebiasaan membawa payung menyebabkan orang memakai jas hujan. Seorang pelajar bisa menjawab singkat karena ia salah memahami sebab akibat atau karena belum sempat menjelaskan pikirannya. P-L02 memberikan format tanya jawab untuk memperoleh bukti tambahan dan memeriksa koreksi. Target demo ini adalah melihat satu pertanyaan penerapan, bagaimana bukti diambil dari jawaban, dan bagaimana pelajar bisa memeriksa rujukan yang dipakai. Tekankan bahwa contoh dalam prompt menggambarkan keluaran yang diharapkan. Saat mendemonstrasikan, sediakan bahan rujukan yang boleh dibagikan dan minta peserta memberi alasan terlebih dahulu. Dengan begitu, kita punya sebuah jawaban untuk diperiksa, serta kesempatan melihat apakah tanggapan AI benar-benar terkait dengan kata-kata yang ditulis oleh peserta."
+  },
+  {
+    "objectID": "portfolio/UAS/deck-p-l02.html#uji-dugaan-sebelum-memberi-label",
+    "href": "portfolio/UAS/deck-p-l02.html#uji-dugaan-sebelum-memberi-label",
+    "title": "Portfolio KIPP-2",
+    "section": "Uji dugaan sebelum memberi label",
+    "text": "Uji dugaan sebelum memberi label\n\nKutip bagian jawaban yang relevan.\nPertimbangkan jawaban ambigu dan rujukan terbatas.\nAjukan satu pertanyaan pembeda.\n\n\n\n\n\n\n\n\n\n\n\n\n\nJelaskan bahwa prompt membedakan tiga kemungkinan saat memeriksa jawaban terhadap bahan: didukung, belum cukup bukti, atau bertentangan dengan rujukan. Sebelum mengambil kesimpulan, lihat apakah jawaban yang diberikan jelas dan dapat dikaitkan dengan kutipan yang tersedia. Pada contoh payung, ajukan satu pertanyaan tentang keadaan lain yang bisa menjelaskan kedua perilaku. Jawaban berikutnya memberi kesempatan menilai apakah pelajar mengenali faktor seperti cuaca. Jika bahan acuan kosong, prompt harus menyatakan keterbatasan pemeriksaan faktual. Ini memberi pengguna kesempatan menyediakan sumber atau menilai apakah percakapan perlu dihentikan. P-L02 memakai bahasa yang berfokus pada gagasan. Tunjukkan bedanya saat praktik: tanyakan alasan yang dapat diperbaiki, beri waktu menjawab, lalu periksa apakah tanggapan berikutnya menjadi lebih jelas dan dapat didukung oleh rujukan yang dipakai bersama. Tekankan peran alasan tertulis."
+  },
+  {
+    "objectID": "portfolio/UAS/deck-p-l02.html#satu-giliran-satu-jejak-bukti",
+    "href": "portfolio/UAS/deck-p-l02.html#satu-giliran-satu-jejak-bukti",
+    "title": "Portfolio KIPP-2",
+    "section": "Satu giliran, satu jejak bukti",
+    "text": "Satu giliran, satu jejak bukti\n\nPelajar mencoba sebelum melihat petunjuk.\nAI mengaitkan tanggapan dengan jawaban dan sumber.\nManusia memeriksa koreksi sebelum menerimanya.\n\n\n\n\n\n\n\n\n\n\n\n\n\nJalankan contoh dalam satu putaran. Isi topik, tujuan belajar, rujukan, batas materi, dan tingkat soal. Biarkan AI bertanya sekali dan beri kesempatan kepada pelajar untuk mencoba tanpa petunjuk. Setelah itu lihat tiga bagian keluaran yang paling berguna: bagian jawaban yang menjadi bukti, kesesuaian terhadap rujukan, dan pertanyaan berikutnya. Minta audiens menunjuk kalimat pada sumber yang mendukung koreksi. Bila model mengutip isi yang sebenarnya tidak ditulis oleh pengguna, tandai sebagai kegagalan dan minta perbaikan. Peran individu terlihat saat ia memberi alasan dan memeriksa sumber. Kontribusi tim terlihat ketika anggota lain memeriksa apakah petunjuk membocorkan kunci dan membantu memperjelas instruksi. AI menyarankan pertanyaan dan umpan balik sementara. Simpan kegiatan pada bahan yang boleh dibagikan dan hapus data yang dapat mengenali peserta. Simpan catatan versi bahan."
+  },
+  {
+    "objectID": "portfolio/UAS/deck-p-l02.html#bukti-uji-paket-dan-batas-prompt",
+    "href": "portfolio/UAS/deck-p-l02.html#bukti-uji-paket-dan-batas-prompt",
+    "title": "Portfolio KIPP-2",
+    "section": "Bukti uji paket dan batas prompt",
+    "text": "Bukti uji paket dan batas prompt\n\nData C-L01 mencatat P-L01 v0.4 pada Gemini web.\nEmpat peserta luar tim mengikuti uji alur ringkas.\nS4 belum mendapat skor penuh.\nLog khusus P-L02 masih diperlukan.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSampaikan apa yang dapat dipastikan dari data. Empat pengguna di luar Tim 01 dan Tim 02 menjalani uji alur ringkas. Rata-rata skor bergerak dari tiga ke tujuh koma lima dan dua peserta memenuhi seluruh kriteria. Belum ada skor penuh pada soal menemukan kesalahan chatbot. Catatan kasus menyebut P-L01 versi nol koma empat pada Gemini web. Protokol juga menyebut P-L02, sedangkan PR prompt menyatakan contoh keluarannya bersifat simulasi dan belum memuat log khusus. Karena itu gunakan hasil C-L01 untuk menunjukkan kebutuhan yang relevan. Untuk menilai P-L02, tim masih perlu versi prompt yang dipakai, nama model, masukan, respons aktual, dan catatan pemeriksaan. Peragakan contoh payung sebagai demonstrasi format. Bila ada hasil penggunaan yang belum ditautkan, tambahkan bukti anonim dan keputusan revisinya. Catat argumen sebelum menilai hasil."
+  },
+  {
+    "objectID": "portfolio/UAS/deck-p-l02.html#coba-dan-periksa-satu-putaran",
+    "href": "portfolio/UAS/deck-p-l02.html#coba-dan-periksa-satu-putaran",
+    "title": "Portfolio KIPP-2",
+    "section": "Coba dan periksa satu putaran",
+    "text": "Coba dan periksa satu putaran\n\nGunakan tujuan jelas dan rujukan yang diizinkan.\nJawab, lalu periksa dasar koreksi AI.\nCatat versi, keluaran anonim, dan revisi.\n\n\n\n\n\n\n\n\n\n\n\n\n\nUntuk latihan lima belas menit, pilih satu konsep dan satu teks rujukan yang boleh dibagikan. Tempel prompt P-L02 dari tautan artefak, lalu isi tujuan dengan satu tindakan yang bisa diamati, seperti menjelaskan perbedaan korelasi dan sebab akibat. Jawab satu pertanyaan, baca tanggapan AI, dan cocokkan kutipan dengan jawaban asli serta koreksinya dengan sumber. Jika tidak cukup bukti, tulis apa yang perlu diperiksa pada giliran berikutnya. Simpan model dan versi bila tersedia, konfigurasi prompt, masukan anonim, satu keluaran, dan catatan apakah harus direvisi. Pakai contoh yang aman untuk latihan dan hindari mengunggah data pribadi atau nilai. Ajak peserta membagikan temuan di diskusi Triune dengan menyebut P-L02, terutama ketika prompt terlalu dini membocorkan kunci atau belum bisa menunjukkan sumber yang mendukung sebuah koreksi."
+  },
+  {
     "objectID": "portfolio/UAS/04-refleksi-individual.html",
     "href": "portfolio/UAS/04-refleksi-individual.html",
     "title": "Refleksi Individual",
     "section": "",
-    "text": "Indeks · Contoh\nUlangi untuk setiap anggota atau tautkan halaman refleksi masing-masing."
+    "text": "Indeks · Contoh\nNama dan NIM mengikuti daftar anggota. Ringkasan refleksi di bawah menyebut sumber dan status konfirmasinya."
   },
   {
-    "objectID": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
-    "href": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#muhammad-orkhan-18225091",
+    "href": "portfolio/UAS/04-refleksi-individual.html#muhammad-orkhan-18225091",
     "title": "Refleksi Individual",
-    "section": "[Nama — NIM]",
-    "text": "[Nama — NIM]\n\nKontribusi: [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].\nKomunikasi dan kolaborasi: [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].\nIntegritas AI: [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].\nPembelajaran: [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa]."
+    "section": "Muhammad Orkhan · 18225091",
+    "text": "Muhammad Orkhan · 18225091\nKontribusi tercatat. Orkhan mengisi kerangka K-L02 dengan langkah menjawab, mencatat keyakinan, memeriksa alasan, dan mencoba soal baru. Contoh tabel 2×2 menunjukkan mengapa peluang komponen cacat setelah ditandai memakai penyebut 26. Dua latihan meminta mahasiswa membetulkan penyebut dan menjelaskan dampak perubahan prevalensi. PR #53 · Commit bef60c6\nBahan diseminasi K-L02. Paper TAIDA · 2 halaman · Deck RevealJS · 5 slide\nKeputusan penyusunan. Saya memilih contoh inspeksi komponen untuk menjelaskan Teorema Bayes. Saya meminta mahasiswa menuliskan alasan memilih penyebut supaya terlihat apakah mereka memahami peluang bersyarat.\nVerifikasi bantuan AI. Saya memeriksa contoh hitungan yang dibantu AI dengan dua cara. Dari tabel 2×2, 8 dari 26 komponen yang ditandai ternyata cacat. Saya menghitung ulang dengan rumus Bayes dan memperoleh hasil yang sama, sekitar 30,77%. Contoh dan kunci di K-L02\nPembelajaran dan langkah berikutnya. Saya belajar bahwa alasan memilih penyebut bisa mengungkap miskonsepsi yang luput jika saya hanya melihat angka akhir. Berikutnya, saya ingin menguji apakah mahasiswa masih bisa memilih penyebut yang tepat ketika proporsi awal komponen cacat diubah."
+  },
+  {
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#cecilia-maura-ciptami-p-18225049",
+    "href": "portfolio/UAS/04-refleksi-individual.html#cecilia-maura-ciptami-p-18225049",
+    "title": "Refleksi Individual",
+    "section": "Cecilia Maura Ciptami P · 18225049",
+    "text": "Cecilia Maura Ciptami P · 18225049\nKontribusi tercatat. Penulis set latihan formatif S-L02 dan pemberi masukan tentang keterlacakan sumber pada Learning Path. PR #52 · Review di PR #63\nPerlu dilengkapi oleh Cecilia. Tulis alasan memilih satu keputusan saat menyusun soal atau memberi review. Jelaskan cara mengecek kesejajaran soal, memverifikasi bantuan Claude, dan satu perubahan yang akan diuji."
+  },
+  {
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#daffa-ramadhan-elengi-18222009",
+    "href": "portfolio/UAS/04-refleksi-individual.html#daffa-ramadhan-elengi-18222009",
+    "title": "Refleksi Individual",
+    "section": "Daffa Ramadhan Elengi · 18222009",
+    "text": "Daffa Ramadhan Elengi · 18222009\nKontribusi tercatat. Penulis P-L02, termasuk format umpan balik, batas klaim, dan skenario uji prompt. PR #54\nPerlu dilengkapi oleh Daffa. Tulis satu keputusan desain prompt yang dipengaruhi masukan pengguna atau tim. Catat cara memeriksa keluaran terhadap rujukan, contoh yang diterima atau ditolak bila sudah diuji, dan tindak lanjutnya."
+  },
+  {
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#winda-naila-nur-aisyah-18225069",
+    "href": "portfolio/UAS/04-refleksi-individual.html#winda-naila-nur-aisyah-18225069",
+    "title": "Refleksi Individual",
+    "section": "Winda Naila Nur Aisyah · 18225069",
+    "text": "Winda Naila Nur Aisyah · 18225069\nKontribusi tercatat. Koordinator Tim 02 pada Learning Path, ikut menyepakati rute C-L01, dan menjadi penilai kedua. Kasus mencatat Winda ikut memeriksa kunci serta angka. PR #61 · PR #63\nRefleksi yang diteruskan di PR. Dalam komentar yang diatribusikan kepada Winda, kenaikan rata-rata skor belum cukup untuk menunjukkan bahwa pengguna bisa memeriksa jawaban AI dengan mandiri. Ia mengusulkan latihan mengkritik jawaban AI sebelum post-test karena belum ada peserta yang mendapat skor penuh pada soal tersebut. Komentar PR #61\nPerlu dilengkapi oleh Winda. Konfirmasi bahwa ringkasan ini sesuai atau tautkan refleksi final. Tambahkan keputusan koordinasi yang berubah karena masukan dan jelaskan pemeriksaan AI yang dilakukan sendiri."
+  },
+  {
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#virdhi-yastana-buma-18225005",
+    "href": "portfolio/UAS/04-refleksi-individual.html#virdhi-yastana-buma-18225005",
+    "title": "Refleksi Individual",
+    "section": "Virdhi Yastana Buma · 18225005",
+    "text": "Virdhi Yastana Buma · 18225005\nKontribusi dan refleksi tercatat. Virdhi membantu sesi uji dan menulis bagian TAIDA, nilai, serta dampak. Dalam refleksi yang ditambahkan melalui commit-nya, ia menjelaskan bahwa TAIDA membantunya merancang langkah pengguna dari perhatian sampai tindakan. Ia ingin memulai koordinasi lintas kelompok lebih awal agar pembagian tugas jelas sejak minggu pertama. Commit dan refleksi Virdhi\nPerlu dilengkapi oleh Virdhi. Catat contoh keputusan dari koordinasi atau umpan balik pengguna serta peran AI dan pemeriksaan yang ia lakukan sendiri saat uji atau penyusunan materi."
   },
   {
     "objectID": "portfolio/UAS/02-review-dan-uji.html",
     "href": "portfolio/UAS/02-review-dan-uji.html",
     "title": "Review, Uji Pengguna, dan Revisi",
     "section": "",
-    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: [Tautkan].\n\n\n\n\n\n\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim\n[Isi reviewer, tanggal, komentar substantif]\n[Isi]\n[Isi]\n\n\nUji pengguna di luar tim\n[Isi tugas, minimal 2 pengguna, hasil dan batas uji]\n[Isi]\n[Isi]\n\n\n\nCantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh"
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#review-lintas-tim",
+    "href": "portfolio/UAS/02-review-dan-uji.html#review-lintas-tim",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Review lintas tim",
+    "text": "Review lintas tim\n\n\n\nKarya\nBukti per 7 Desember 2026\nYang perlu dilengkapi\n\n\n\n\nK-L02, S-L02, P-L02\nKetiga PR meminta review Tim 03. Belum ada komentar review atau tanggapan yang tercatat di ketiganya saat pemeriksaan. #53 · #52 · #54\nTautkan masukan substantif dari reviewer tim lain, tanggapan penulis, commit revisi, dan pemeriksaan ulang.\n\n\nC-L01\nPR draft menunggu review. Komentar akun ambreluee meneruskan refleksi Winda dan meminta pembaruan tabel kontribusi. Komentar #61\nTautkan review substantif atas isi kasus dan bukti tindak lanjut.\n\n\nAlur belajar bersama\nPada 7 Desember, Maura (MOorrRRrr) meminta bagian sumber dengan nama, tahun, serta DOI atau tautan. Thread masih terbuka dan tindak lanjut belum terlihat pada revisi yang diperiksa. Ini bukti kontribusi review dari Tim 02 pada karya bersama. Komentar #63\nTautkan commit penambahan sumber dan tanggapan reviewer setelah diperiksa ulang.\n\n\n\nValidasi otomatis K-L02. PR #53 sudah masuk main. Riwayat workflow Validate source artifacts untuk PR tersebut selesai dengan kesimpulan failure. Riwayat CI #53\nTautan validasi artefak lain. Check #52 · Check #54 · Check #61\nCek lokal Triune. python scripts/check_artifacts.py dan python scripts/check_portal.py menghasilkan PASS pada checkout lokal. Cek pertama mencakup struktur 42 artefak dan 6 alur belajar, sedangkan cek kedua mencakup jalur dan binding portal. Untuk Learning Path, validasi PR #63 juga masih menunggu maintainer. Check #63 · SOP validasi"
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#wawancara-pilot-dan-uji-pengguna",
+    "href": "portfolio/UAS/02-review-dan-uji.html#wawancara-pilot-dan-uji-pengguna",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Wawancara, pilot, dan uji pengguna",
+    "text": "Wawancara, pilot, dan uji pengguna\n\n\n\n\n\n\n\n\nBukti\nCakupan dan hasil\nTindak lanjut\n\n\n\n\nWawancara · 6 Desember\nR01–R03 membutuhkan contoh konkret untuk memahami peluang bersyarat. Catatan kasus bersama memenuhi jumlah tiga responden.\nKonfirmasi apakah catatan bersama dapat dipakai untuk kuota Tim 02. Jika diperlukan, tautkan ringkasan kebutuhan yang dikumpulkan Tim 02.\n\n\nPilot Form A · 6 Desember\nLima orang di luar tim pembuat mencoba instrumen. S4, yaitu soal menemukan kesalahan penalaran chatbot, paling membingungkan.\nSoal dan waktu belum diubah sebelum uji utama karena keterbatasan waktu.\n\n\nUji alur ringkas · 6 Desember\nEmpat peserta dari luar Tim 01–02 mengerjakan pre-test, belajar Bayes melalui tabel 2×2 dan bantuan tutor saat buntu, lalu mengerjakan post-test tanpa AI. Rata-rata naik dari 3 menjadi 7,5/10. Normalized gain rata-rata 0,64 dan 2 dari 4 peserta mencapai seluruh kriteria yang ditetapkan.\nTidak ada peserta mencapai 2/2 pada S4. Tim mengusulkan waktu tambahan atau S4 yang lebih ringkas, lalu uji ulang pada 1–2 peserta baru. Bukti revisi dan uji ulang belum tersedia.\n\n\n\nSumber menyediakan kode anonim dan skor per peserta. Empat pengguna luar tim memenuhi ambang jumlah minimal dua untuk alur versi ringkas. Ukuran sampel kecil dan dua form paralel memiliki perbedaan konteks soal. Angka ini menggambarkan sesi tersebut. Data dan instrumen C-L01 · Cakupan Learning Path\nCakupan model. Data uji menyebut P-L01 v0.4 pada Gemini web. Protokol dan bagian etika C-L01 juga menyebut penggunaan P-L02, sementara PR #54 masih mencatat belum ada hasil uji khusus prompt tersebut. Lampirkan log anonim dan versi P-L02 untuk mengonfirmasi bagian yang benar-benar dijalankan. Uji alur lengkap tiga sesi dan prompt gabungan masih perlu dibuktikan. P-L02 · Agent Package"
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#penggunaan-ai-dan-verifikasi-manusia",
+    "href": "portfolio/UAS/02-review-dan-uji.html#penggunaan-ai-dan-verifikasi-manusia",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Penggunaan AI dan verifikasi manusia",
+    "text": "Penggunaan AI dan verifikasi manusia\n\nK-L02. Codex membantu menyiapkan draf, contoh sintetis, dan latihan. Verifikasi rujukan dan peninjauan penulis masih dalam proses menurut PR. #53\nS-L02. Claude membantu membuat draf soal dan distraktor. Penulis mencatat hitungan dan kunci diperiksa manual. #52\nP-L02. Contoh input–output menunjukkan bentuk umpan balik. Artefak meminta cek manusia terhadap rujukan, ketepatan koreksi, dan kemungkinan petunjuk membocorkan jawaban. #54\nC-L01. Claude membantu membuat draf instrumen dan rubrik serta memeriksa konsistensi. Kasus mencatat Rosianna dan Winda memeriksa ulang kunci dan angka pada 7 Desember. Data peserta dilaporkan secara anonim. #61\n\nLengkapi catatan pribadi tentang keluaran AI yang dipakai, diubah, atau ditolak dan cara memeriksanya di refleksi individual."
   },
   {
     "objectID": "lk/lk-UTS/soal-uts.html",
@@ -6193,36 +6373,245 @@
     "href": "portfolio/UAS/01-penugasan-kontribusi.html",
     "title": "Penugasan dan Kontribusi",
     "section": "",
-    "text": "Indeks · Contoh\nTim, tema, periode dan tautan repo resmi: [Isi].\n\n\n\n\n\n\n\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\n[Isi]\n[Ringkas temuan minimal 3 calon pengguna per tim]\n[Isi]\n[Tautkan]\n[Isi status dan kendala]\n\n\n\nCantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nTim 02 · AI for Learning. Penetapan kriteria kasus bersama tercatat 5 Desember dan sesi uji berlangsung 6 Desember 2026. Lengkapi tanggal mulai dan akhir penugasan Tim 02 dari koordinator. Roster · Register"
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#kebutuhan-pengguna",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#kebutuhan-pengguna",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Kebutuhan pengguna",
+    "text": "Kebutuhan pengguna\nKasus bersama menargetkan mahasiswa tahun pertama atau kedua yang belum belajar probabilitas dan statistika secara formal. Wawancara anonim dengan R01–R03 menunjukkan pengguna membutuhkan contoh konkret untuk menafsirkan peluang bersyarat. Tim memilih contoh Bayes, hitung manual dengan tabel 2×2, bantuan tutor saat buntu, dan pengecekan pemahaman. Wawancara dicatat oleh Tirta, Athaillah, dan Rosianna. Konfirmasi apakah bukti bersama ini memenuhi kuota Tim 02. Jika dosen meminta catatan tersendiri, tautkan tiga ringkasan calon pengguna yang ditangani Tim 02 beserta tanggal dan temuan. Wawancara dan keputusan C-L01"
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#penugasan-dan-status-per-7-desember-2026",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#penugasan-dan-status-per-7-desember-2026",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Penugasan dan status per 7 Desember 2026",
+    "text": "Penugasan dan status per 7 Desember 2026\n\n\n\nID / prioritas\nKarya di Triune\nKontribusi Tim 02 yang terlacak\nStatus\n\n\n\n\nK-L02 · P0\nModul metakognisi di main · PR #53 · Paper TAIDA · 2 halaman · Deck RevealJS · 5 slide\nMuhammad Orkhan (@vescentongit, 18225091) menulis sasaran belajar, siklus cek keyakinan, contoh inspeksi berbasis Bayes dengan tabel 2×2, serta dua latihan beserta kunci dan kriteria skor. Ia juga mencantumkan rujukan dan peran AI dalam draf. Commit bef60c6 · Riwayat commit PR\nPR masuk main pada 7 Desember 2026 pukul 10.27 WIB. Register masih draft. Review Tim 03 diminta, dan belum ada komentar review atau commit tindak lanjut yang tercatat. Riwayat CI PR berstatus failure. Verifikasi rujukan dan uji khusus modul belum ditandai selesai. Commit merge · Riwayat CI\n\n\nS-L02 · P1\nTutorial membuat latihan, kuis, dan umpan balik formatif · PR #52\nCecilia Maura Ciptami P menulis prosedur latihan Bayes, dua set soal paralel, dan pemeriksaan kunci manual. Commit b1d9249\nRegister draft. PR terbuka. Tutorial dirujuk di kasus bersama. Bukti uji khusus tutorial masih perlu ditautkan.\n\n\nP-L02 · P1\nPrompt penguji pemahaman dan miskonsepsi · PR #54\nDaffa Ramadhan Elengi menyiapkan prompt, batas penggunaan, contoh input–output, dan skenario uji. Commit beb0d5f\nRegister draft. PR terbuka. Keluaran contoh berlabel simulasi. Perlu log uji khusus P-L02.\n\n\nC-L01 · P2 · Tim 01+02\nKasus mengukur peningkatan pemahaman · PR #61\nWinda ikut menyepakati rute belajar, menjadi penilai kedua, dan memeriksa kunci serta angka bersama Rosianna. Virdhi menjalankan sesi uji bersama Tirta, menyusun bagian TAIDA, nilai, dan dampak, serta menulis refleksinya. Riwayat commit #61\nRegister draft. PR terbuka sebagai draft. Hasil uji tercatat, dan review kasus masih menunggu.\n\n\nAlur belajar dan indeks tema · Tim 01+02\nLearning Path · PR #63 · Indeks dan Agent Package · PR #64\nWinda tercantum sebagai penyusun alur belajar bersama Rosianna. Maura mengulas kelengkapan sumber.\nKedua PR terbuka sebagai draft. Versi ringkas alur belajar sudah diuji dalam C-L01. Prompt gabungan pada Agent Package masih menunggu uji.\n\n\n\nPR #52–54 dibuka oleh akun ambreluee. Atribusi penulis mengikuti deskripsi PR dan commit masing-masing. PR #61 dibuka oleh Rosianna dari Tim 01. Dokumen kasus mencantumkan beberapa tugas Winda sebagai TODO, sehingga konfirmasi finalisasi bagian yang menjadi tanggung jawabnya masih diperlukan. Percakapan PR #61\nIssue penugasan. Belum ditemukan Issue khusus dengan judul K-L02, S-L02, atau P-L02. PR #61 dan #63 menyatakan pengerjaan tanpa Issue. Jika ada Issue atau Discussion yang dipakai untuk koordinasi Tim 02, tambahkan tautannya beserta artefak terkait."
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#learning-path-bersama-tim-01",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#learning-path-bersama-tim-01",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Learning Path bersama Tim 01",
+    "text": "Learning Path bersama Tim 01\n\n\n\n\n\n\n\nUnsur\nYang tercatat di PR #63\n\n\n\n\nUrutan\nK-L01 → K-L02 → S-L01 → S-L02 → P-L01 → P-L02 → C-L01. Tabel praktik menempatkan P-L01 sebagai tutor saat buntu dan P-L02 sebagai penguji setelah sesi belajar.\n\n\nKompetensi dan prasyarat\nMenjelaskan serta menerapkan probabilitas bersyarat pada soal baru tanpa AI, dan mengenali jawaban chatbot yang keliru. Sasaran mahasiswa S1 tahun 1–2, dengan bekal pecahan dan persentase serta akses chatbot.\n\n\nDurasi dan TAIDA\nAlur lengkap diperkirakan 2,5–3 jam dalam tiga sesi. Bagian TAIDA membawa pengguna dari sasaran kompetensi dan pemantik Bayes ke latihan, tutor, dan pengujian mandiri. Uji yang terdokumentasi memakai versi ringkas ±40 menit untuk sesi belajar.\n\n\nAsesmen\nBagian “Asesmen dan umpan balik” memuat tugas integratif berupa pre/post-test, tabel 2×2, cuplikan sesi tutor, catatan pemeriksaan kesalahan AI, dan refleksi. Rubrik lima butir memakai skor 0–2 per butir.\n\n\nRevisi\nData C-L01 menunjukkan S4 masih sulit. Draf mengusulkan waktu tambahan dan latihan memeriksa jawaban AI. Bukti implementasi dan pengujian ulang masih perlu dicatat.\n\n\n\nWinda tercatat sebagai penyusun bersama Rosianna. Maura memberi masukan penambahan daftar sumber yang dapat diperiksa. PR masih draft dan tanggapan terhadap masukan itu belum terlihat. Berkas Learning Path · Komentar Maura"
   },
   {
     "objectID": "portfolio/UAS/03-showcase.html",
     "href": "portfolio/UAS/03-showcase.html",
     "title": "Showcase dan Hasil",
     "section": "",
-    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase: [Isi].\nJelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nStatus. Paper dan deck tersedia sebagai bahan showcase untuk peninjauan penulis. Tanggal, materi final yang dipakai, dan bukti pelaksanaan showcase Tim 02 masih perlu ditautkan. Panduan showcase Triune · Bab 6 panduan resmi\nDeck mengikuti urutan dilema dan target, akar masalah, mekanisme, bukti dan batasan, serta ajakan mencoba. Masing-masing memakai lima slide dengan diagram Mermaid dan catatan pembicara. Alur di bawah bisa dipakai untuk demo paket bersama. Tautkan materi C-L01 yang dipakai setelah Tim 01 dan Tim 02 menyepakatinya."
   },
   {
-    "objectID": "portfolio/UAS/index.html",
-    "href": "portfolio/UAS/index.html",
-    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "objectID": "portfolio/UAS/03-showcase.html#alur-demo-taida",
+    "href": "portfolio/UAS/03-showcase.html#alur-demo-taida",
+    "title": "Showcase dan Hasil",
+    "section": "Alur demo TAIDA",
+    "text": "Alur demo TAIDA\n\n\n\nTahap\nIsi demo\nBukti\n\n\n\n\nTarget\nMahasiswa yang belum belajar probstat mampu membedakan peluang positif jika sakit dengan peluang sakit jika hasil tes positif. Ukur lewat tabel 2×2 dan soal transfer tanpa AI.\nC-L01\n\n\nAttention\nBuka dengan contoh tes yang mendeteksi 90% orang sakit. Ajak audiens menebak peluang seseorang benar-benar sakit jika hasilnya positif, lalu tunjukkan sekitar 22% pada contoh Form A.\nForm A C-L01\n\n\nInterest\nTunjukkan cara tabel 2×2 memperjelas penyebut, lalu gunakan pertanyaan K-L02 untuk mengecek apakah audiens bisa menerangkan alasannya dengan kata sendiri.\nK-L02 · Alur belajar\n\n\nDesire\nPeragakan satu latihan formatif S-L02 dan satu contoh input–output P-L02. Tunjukkan cara membandingkan umpan balik AI dengan rujukan dan hitungan manual.\nS-L02 · P-L02\n\n\nAction\nMinta audiens mencoba satu soal transfer tanpa AI dan menunjukkan letak kesalahan pada jawaban chatbot. Tutup dengan hasil uji dan satu perbaikan untuk putaran berikutnya.\nSkor dan tindak lanjut C-L01\n\n\n\nHasil yang bisa ditampilkan. Pada empat pengguna luar tim, skor rata-rata naik dari 3 menjadi 7,5/10. Dua peserta memenuhi seluruh kriteria, sementara tidak ada yang mendapat skor penuh pada S4. Rencana perbaikannya adalah memberi waktu tambahan atau mempersingkat S4, lalu menguji ulang. Laporkan hasil sebagai temuan dari alur ringkas dan sampaikan keterbatasannya. Review, uji, dan revisi"
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#peran-individu-tim-dan-ai",
+    "href": "portfolio/UAS/03-showcase.html#peran-individu-tim-dan-ai",
+    "title": "Showcase dan Hasil",
+    "section": "Peran individu, tim, dan AI",
+    "text": "Peran individu, tim, dan AI\n\nII · Individu. Orkhan menulis materi metakognisi, Cecilia menyiapkan latihan formatif, dan Daffa menyusun prompt penguji. Winda ikut menetapkan rute belajar dan menilai jawaban. Virdhi mendokumentasikan TAIDA serta membantu sesi uji. Jejak kontribusi\nCI · Tim. Tim 01–02 menyepakati rute dan kriteria sebelum pengujian. Instrumen, hasil pilot, penilaian bersama, dan masukan pengguna menjadi bahan evaluasi. C-L01\nAI · Alat bantu. Gemini web dipakai sebagai tutor pada alur ringkas dengan P-L01 v0.4. AI juga membantu penyusunan materi. Penilai manusia memeriksa kunci dan skor. Contoh keluaran P-L02 dapat dipakai untuk demo dengan label contoh. Deklarasi dan batas uji\n\nKonfirmasi dengan Winda. Komentar PR #61 menyebut Winda mengoordinasikan slide showcase Tim 02. Tautkan bahan final yang disepakati dan catat deck yang digunakan. Komentar PR #61\nLengkapi setelah showcase. Tambahkan tanggal, nama presenter dan perannya, tautan slide atau rekaman, satu pertanyaan substantif dan satu saran dari tim lain, jawaban Tim 02, serta tindakan atau revisi yang disepakati."
+  },
+  {
+    "objectID": "portfolio/UAS/deck-k-l02.html#bisa-menghitung.-bisa-menjelaskan",
+    "href": "portfolio/UAS/deck-k-l02.html#bisa-menghitung.-bisa-menjelaskan",
+    "title": "Portfolio KIPP-2",
+    "section": "Bisa menghitung. Bisa menjelaskan?",
+    "text": "Bisa menghitung. Bisa menjelaskan?\n\nK-L02 · Tim 02 · AI for Learning\nTes mendeteksi 90% orang yang sakit.\nTargetnya menjelaskan peluang setelah hasil positif.\n\n\n\n\n\n\n\n\n\n\n\n\n\nBuka dengan pertanyaan untuk audiens. Kalau sebuah tes mendeteksi 90 persen orang yang sakit, apakah seseorang dengan hasil positif pasti punya peluang sakit 90 persen? Beri beberapa detik untuk menebak dan minta mereka menyebut alasan. Dua peluang itu memiliki kondisi yang berbeda, sehingga kita masih memerlukan jumlah orang sakit dan jumlah positif palsu. Modul K-L02 menggunakan momen seperti ini untuk membedakan rasa akrab dengan kemampuan menjelaskan. Sampaikan target lima menit ini. Peserta akan memilih kelompok pembanding, menentukan penyebut, dan bisa menerangkan apa yang berubah ketika prevalensi berubah. Peragakan contoh sebagai latihan dengan angka sintetis. Ajak peserta menyimpan satu jawaban awal, karena jawaban itu akan menjadi pembanding ketika kita membuka tabel pada slide berikutnya. Tujuannya melihat proses berpikir yang bisa diperiksa kembali."
+  },
+  {
+    "objectID": "portfolio/UAS/deck-k-l02.html#cari-penyebut-sebelum-menghitung",
+    "href": "portfolio/UAS/deck-k-l02.html#cari-penyebut-sebelum-menghitung",
+    "title": "Portfolio KIPP-2",
+    "section": "Cari penyebut sebelum menghitung",
+    "text": "Cari penyebut sebelum menghitung\n\nSensitivitas memakai semua orang sakit sebagai pembanding.\nPeluang setelah tes positif memakai semua hasil positif.\nCatat alasan dan tingkat keyakinanmu.\n\n\n\n\n\n\n\n\n\n\n\n\n\nTunjukkan dua jalur yang muncul pada diagram. Dari semua orang sakit, sebagian mendapat hasil positif. Di kelompok orang sehat, sebagian juga dapat menerima hasil positif. Kalau pertanyaan dimulai dari seseorang yang sudah diketahui positif, kedua jalur itu berkontribusi ke penyebut. Minta audiens menunjukkan jalur mana yang terlupakan pada jawaban awal mereka. Seseorang bisa merasa yakin karena pernah melihat rumus dan masih keliru memilih kelompok pembanding. Di K-L02, tingkat keyakinan adalah catatan yang dibaca bersama alasan dan hasil. Keyakinan yang tinggi memberi kita petunjuk untuk mencari sumber kesalahan lebih jauh ketika jawabannya meleset. Biasakan menulis kelompok pembanding dengan kata-kata sebelum menghitung. Langkah ini memudahkan teman memberi masukan yang spesifik, dan membantu pengguna memilih latihan berikutnya berdasarkan satu kekeliruan yang benar-benar muncul."
+  },
+  {
+    "objectID": "portfolio/UAS/deck-k-l02.html#uji-keyakinan-dengan-soal-baru",
+    "href": "portfolio/UAS/deck-k-l02.html#uji-keyakinan-dengan-soal-baru",
+    "title": "Portfolio KIPP-2",
+    "section": "Uji keyakinan dengan soal baru",
+    "text": "Uji keyakinan dengan soal baru\n\nKerjakan dan tulis alasan sebelum membuka kunci.\nBandingkan 8 komponen cacat dengan 26 komponen ditandai.\nUbah prevalensi dan jelaskan pengaruhnya.\n\n\n\n\n\n\n\n\n\n\n\n\n\nPakai contoh inspeksi pada modul. Ada delapan komponen cacat yang ditandai dan total dua puluh enam komponen bertanda. Minta peserta menuliskan delapan dibagi dua puluh enam dan menyebut penyebutnya. Setelah mereka bisa menjelaskan hasil, ubah proporsi komponen cacat serta minta prediksi arah perubahan peluang. Langkah kedua memberi kesempatan menunjukkan alasan dalam situasi baru. Dalam praktik mandiri, catat keyakinan sebelum membuka kunci, lalu cocokkan jawaban dengan tabel. Jika memakai AI, mintalah pertanyaan penuntun tentang langkah yang buntu, kemudian cek lagi secara manual. Kontribusi individu terlihat dari alasan yang ditulis sendiri. Kontribusi kolektif terlihat ketika rekan mencoba mengikuti alasan tersebut dan menunjukkan titik yang belum jelas. Bahan latihan sintetis dapat dibagikan tanpa menyertakan jawaban atau nilai pribadi peserta yang belum diizinkan. Simpan catatan versi bahan."
+  },
+  {
+    "objectID": "portfolio/UAS/deck-k-l02.html#skor-paket-naik.-kritik-ai-masih-sulit.",
+    "href": "portfolio/UAS/deck-k-l02.html#skor-paket-naik.-kritik-ai-masih-sulit.",
+    "title": "Portfolio KIPP-2",
+    "section": "Skor paket naik. Kritik AI masih sulit.",
+    "text": "Skor paket naik. Kritik AI masih sulit.\n\nEmpat pengguna luar tim mengikuti uji alur ringkas.\nRata-rata 3 → 7,5/10 pada paket bersama.\nDua peserta memenuhi seluruh kriteria.\nBelum ada hasil uji khusus K-L02.\n\n\n\n\n\n\n\n\n\n\n\n\n\nJelaskan asal data sebelum menyebut angka. C-L01 mendokumentasikan tiga wawancara, pilot instrumen dengan lima orang, dan uji alur ringkas bersama Tim 01 serta Tim 02 dengan empat pengguna dari luar kedua tim. Rata-rata skor awal tiga dan skor akhir tujuh koma lima dari sepuluh. Dua peserta memenuhi seluruh kriteria. Pada soal yang meminta peserta menyebut kesalahan penalaran chatbot, belum ada peserta yang mendapat skor penuh. K-L02 dirujuk sebagai materi konsep dalam paket yang juga memakai tutorial, instrumen, serta bantuan tutor. Ukuran sampel kecil dan kontribusi masing-masing artefak belum dapat dipisahkan. Sampaikan bahwa verifikasi sumber dan uji spesifik modul masih perlu dicatat. Pertanyaan berikutnya adalah apakah latihan mengkritik contoh jawaban AI membantu peserta memberi alasan yang lebih lengkap. Catat argumen sebelum menilai hasil."
+  },
+  {
+    "objectID": "portfolio/UAS/deck-k-l02.html#mulai-dari-satu-soal",
+    "href": "portfolio/UAS/deck-k-l02.html#mulai-dari-satu-soal",
+    "title": "Portfolio KIPP-2",
+    "section": "Mulai dari satu soal",
+    "text": "Mulai dari satu soal\n\nPilih satu soal dan catat keyakinan awal.\nGambar tabel, cek kunci, lalu ubah prevalensi.\nKirim satu temuan dengan ID K-L02.\n\n\n\n\n\n\n\n\n\n\n\n\n\nAjak audiens membawa pulang satu latihan sekitar lima belas menit. Buka modul K-L02 dari PR yang tertaut pada portfolio. Coba satu soal tanpa kunci, tulis alasannya, dan beri tanda seberapa yakin kamu. Setelah itu gambar tabel frekuensi dan bandingkan jawabannya dengan kunci. Pilih satu perubahan angka, misalnya prevalensi, lalu prediksi arah perubahan sebelum menghitung ulang. Jika jawabanmu berubah, catat langkah yang paling membantu. Jika tetap buntu, minta teman menunjukkan bagian alasan yang sulit ia ikuti atau gunakan AI untuk mencari satu pertanyaan klarifikasi. Periksa setiap saran pada tabel dan rujukan. Akhiri dengan undangan mengirim satu temuan berlabel K-L02 ke diskusi Triune. Contoh masukan yang dicari adalah instruksi yang keliru dibaca atau alasan yang masih sulit dijelaskan setelah melihat contoh. Tekankan peran alasan tertulis."
+  },
+  {
+    "objectID": "portfolio/UAS/deck-s-l02.html#apa-yang-keliru-di-balik-satu-angka",
+    "href": "portfolio/UAS/deck-s-l02.html#apa-yang-keliru-di-balik-satu-angka",
+    "title": "Portfolio KIPP-2",
+    "section": "Apa yang keliru di balik satu angka?",
+    "text": "Apa yang keliru di balik satu angka?\n\nS-L02 · Tim 02 · AI for Learning\nSatu angka benar belum menjelaskan cara berpikir.\nTargetnya dua soal sepadan dan umpan balik terarah.\n\n\n\n\n\n\n\n\n\n\n\n\n\nMulai dengan contoh mahasiswa yang menjawab soal Bayes memakai rumus dan mendapat angka yang benar. Ketika ditanya mengapa jumlah positif palsu masuk ke penyebut, ia belum bisa menjelaskan. Ajak audiens memikirkan satu pertanyaan tambahan yang bisa menunjukkan letak kesulitannya. S-L02 membantu mahasiswa dan asisten pengajar menyusun latihan yang menampilkan alasan, bukan sekadar hasil. Target dalam demo ini adalah membuat satu pasangan soal dengan tuntutan penalaran sepadan, menyiapkan kunci yang bisa diperiksa dengan tabel, dan menulis umpan balik yang mendorong percobaan berikutnya. Sampaikan bahwa contoh tes penyakit digunakan untuk membahas probabilitas, dengan data ilustratif. Akhiri pembuka dengan meminta audiens memilih satu miskonsepsi yang mau diuji, misalnya tertukarnya dua arah kondisi atau lupa memasukkan positif palsu pada penyebut. Pilihan itu akan menjadi dasar kedua soal."
+  },
+  {
+    "objectID": "portfolio/UAS/deck-s-l02.html#rancang-soal-dari-miskonsepsi",
+    "href": "portfolio/UAS/deck-s-l02.html#rancang-soal-dari-miskonsepsi",
+    "title": "Portfolio KIPP-2",
+    "section": "Rancang soal dari miskonsepsi",
+    "text": "Rancang soal dari miskonsepsi\n\nPilih satu miskonsepsi utama per soal.\nBeri alasan untuk setiap pilihan salah.\nCocokkan kesulitan kedua bentuk soal.\n\n\n\n\n\n\n\n\n\n\n\n\n\nPerlihatkan bagaimana dugaan miskonsepsi diterjemahkan ke pilihan jawaban. Dalam soal tes penyakit, pilihan yang memakai sensitivitas sebagai peluang sakit setelah hasil positif dapat menunjukkan kondisi tertukar. Pilihan dengan penyebut yang hanya menghitung kasus positif benar dapat membantu menemukan masalah lain. Minta pengguna menulis alasan singkat, karena pilihan yang sama juga bisa muncul karena menebak. Soal kedua boleh mengganti konteks menjadi pesan yang ditandai oleh penyaring, dengan langkah hitung yang tetap sepadan. Tim memeriksa apakah informasi yang disediakan, jumlah langkah, dan beban membaca masih seimbang. AI boleh membantu membuat draf distraktor berdasarkan daftar miskonsepsi buatan manusia. Sebelum digunakan, penulis menghitung ulang setiap kunci dan membaca kembali distraktor. Pengguna kemudian mendapat umpan balik dari kesalahan yang bisa ditunjukkan pada jawabannya. Tekankan peran alasan tertulis."
+  },
+  {
+    "objectID": "portfolio/UAS/deck-s-l02.html#umpan-balik-yang-bisa-langsung-dicoba",
+    "href": "portfolio/UAS/deck-s-l02.html#umpan-balik-yang-bisa-langsung-dicoba",
+    "title": "Portfolio KIPP-2",
+    "section": "Umpan balik yang bisa langsung dicoba",
+    "text": "Umpan balik yang bisa langsung dicoba\n\nSebutkan bagian jawaban yang sudah tepat.\nTunjukkan letak kesalahan dan satu langkah perbaikan.\nVerifikasi kunci dengan frekuensi alami.\n\n\n\n\n\n\n\n\n\n\n\n\n\nGunakan contoh singkat. Pelajar sudah mengenali jumlah orang sakit yang dinyatakan positif tetapi menjadikannya satu-satunya penyebut. Umpan balik pertama mengakui bahwa pembilang sudah sesuai. Berikutnya, tunjukkan bahwa penyebut harus memuat hasil positif dari orang sakit dan dari orang sehat. Beri tindakan yang bisa langsung dilakukan: gambarkan dua baris populasi, hitung hasil positif pada masing-masing baris, lalu jumlahkan. Sebelum mengirim umpan balik, periksa hitungan dengan tabel frekuensi alami. Minta pelajar mencoba soal pasangan setelah membaca masukan supaya kita melihat apakah langkah perbaikannya dipahami. Manfaat cara ini terlihat dalam keputusan revisi. Jika beberapa orang tersandung pada instruksi yang sama, tim dapat memperbaiki redaksi soal dan mencatat alasan perubahan. Gunakan data anonim, dan simpan penilaian akhir serta koreksi di tangan manusia. Simpan catatan versi bahan."
+  },
+  {
+    "objectID": "portfolio/UAS/deck-s-l02.html#pilot-menemukan-soal-yang-perlu-dibenahi",
+    "href": "portfolio/UAS/deck-s-l02.html#pilot-menemukan-soal-yang-perlu-dibenahi",
+    "title": "Portfolio KIPP-2",
+    "section": "Pilot menemukan soal yang perlu dibenahi",
+    "text": "Pilot menemukan soal yang perlu dibenahi\n\nPilot Form A mencakup lima orang.\nSoal kritik chatbot paling membingungkan.\nUji paket bersama naik dari 3 ke 7,5/10.\nBukti uji khusus tutorial masih diperlukan.\n\n\n\n\n\n\n\n\n\n\n\n\n\nPisahkan pilot instrumen dari uji paket. Pada pilot lima orang, soal yang menanyakan kesalahan penalaran chatbot paling membingungkan. Tim belum mengubahnya sebelum uji utama karena keterbatasan waktu. Empat peserta luar tim mengikuti uji alur ringkas C-L01. Rata-rata naik dari tiga ke tujuh koma lima, dan dua peserta mencapai seluruh kriteria. Namun tidak ada skor penuh pada soal kritik chatbot. Tutorial S-L02 dirujuk untuk latihan formatif dan instrumen. Data yang ada menggambarkan paket bersama dengan beberapa artefak, sehingga uji tutorial tersendiri masih perlu dicatat. Temuan itu memberi contoh keputusan berbasis bukti. Tim mempertimbangkan waktu tambahan atau redaksi soal kritik yang lebih ringkas. Mintalah peserta baru mencoba versi berikutnya dan bandingkan alasan mereka, durasi, serta skor untuk soal yang direvisi. Catat argumen sebelum menilai hasil."
+  },
+  {
+    "objectID": "portfolio/UAS/deck-s-l02.html#bawa-pulang-satu-pasangan-soal",
+    "href": "portfolio/UAS/deck-s-l02.html#bawa-pulang-satu-pasangan-soal",
+    "title": "Portfolio KIPP-2",
+    "section": "Bawa pulang satu pasangan soal",
+    "text": "Bawa pulang satu pasangan soal\n\nPilih konsep, tulis dua soal, hitung dua kunci.\nMinta rekan mencoba satu soal.\nCatat revisi dan beri label S-L02.\n\n\n\n\n\n\n\n\n\n\n\n\n\nTutup dengan ajakan mencoba satu bagian tutorial. Alokasikan sekitar dua puluh menit untuk pasangan soal kecil. Pilih satu miskonsepsi dari materi yang sedang dipelajari. Tulis dua konteks berbeda dengan beban hitung dan alasan yang sama. Susun kunci, lalu periksa keduanya secara manual dengan tabel frekuensi. Minta satu rekan membaca satu soal tanpa penjelasan tambahan dan menunjukkan bagian yang membingungkan. Tulis satu respons formatif untuk jawaban yang ia berikan. Perjelas instruksinya, atau revisi distraktor jika alasan pilihan tidak sesuai dugaan awal. Catat perubahan dan alasannya agar penulis berikutnya bisa menilai dampaknya. Arahkan audiens ke tutorial S-L02 dan diskusi Triune untuk berbagi satu temuan anonim. Sebutkan konsep dan versi soal yang dicoba agar tim bisa menelusuri masukan dan memberi tindak lanjut. Tekankan peran alasan tertulis."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-k-l02.html",
+    "href": "portfolio/UAS/paper-k-l02.html",
+    "title": "Dari merasa paham ke mampu menjelaskan",
     "section": "",
-    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: [Isi].",
-    "crumbs": [
-      "Beranda",
-      "Portfolio UAS — KIPP Triune Academic Commons"
-    ]
+    "text": "K-L02 · Modul metakognisi, belajar aktif, dan uji pemahaman Tim 02 · AI for Learning · Artefak oleh Muhammad Orkhan. Baca modul K-L02"
   },
   {
-    "objectID": "portfolio/UAS/index.html#pemeriksaan-submisi",
-    "href": "portfolio/UAS/index.html#pemeriksaan-submisi",
-    "title": "Portfolio UAS — KIPP Triune Academic Commons",
-    "section": "Pemeriksaan submisi",
-    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.\nReview tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.\nBukti showcase dan refleksi seluruh anggota tersedia.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nUbah metadata status menjadi Siap dinilai dan kirim indeks melalui kanal kelas.\n\nPanduan UAS · Penilaian",
-    "crumbs": [
-      "Beranda",
-      "Portfolio UAS — KIPP Triune Academic Commons"
-    ]
+    "objectID": "portfolio/UAS/paper-k-l02.html#abstrak",
+    "href": "portfolio/UAS/paper-k-l02.html#abstrak",
+    "title": "Dari merasa paham ke mampu menjelaskan",
+    "section": "Abstrak",
+    "text": "Abstrak\nMembaca penjelasan AI yang lancar dapat memberi rasa akrab pada sebuah konsep. Saat konteks soal berganti, mahasiswa masih bisa kesulitan menentukan penyebut atau menjelaskan alasannya. K-L02 menawarkan latihan metakognisi singkat menggunakan probabilitas bersyarat dan Teorema Bayes. Mahasiswa memperkirakan keyakinan, mencoba soal tanpa melihat contoh, membandingkan jawabannya dengan kunci, lalu memilih latihan berikutnya berdasarkan kesalahan yang ditemukan. Dalam kasus bersama Tim 01–02, wawancara anonim mengarah pada kebutuhan akan contoh konkret. Uji alur ringkas menunjukkan kenaikan skor pada empat pengguna luar tim, dengan kesulitan yang masih terlihat pada soal kritik chatbot. Paper ini menjelaskan cara memakai modul dan membaca bukti tersebut dalam cakupannya.\nKata kunci · metakognisi, belajar aktif, probabilitas bersyarat, uji pemahaman, verifikasi AI"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-k-l02.html#attention-dan-target-soal-yang-memindahkan-konteks",
+    "href": "portfolio/UAS/paper-k-l02.html#attention-dan-target-soal-yang-memindahkan-konteks",
+    "title": "Dari merasa paham ke mampu menjelaskan",
+    "section": "Attention dan Target · Soal yang memindahkan konteks",
+    "text": "Attention dan Target · Soal yang memindahkan konteks\nSeorang mahasiswa membaca bahwa sebuah tes mendeteksi 90% orang sakit. Ketika hasil seorang pasien positif, ia menggunakan 90% sebagai peluang pasien itu sakit. Untuk memeriksa pemahaman, minta ia menunjuk kelompok pembanding dan menjelaskan apa yang berubah kalau penyakit lebih jarang. Target K-L02 adalah menjelaskan arah kondisi, menghitung peluang dari tabel populasi, dan mempertahankan alasan pada contoh baru tanpa bantuan AI. Contoh soal C-L01"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-k-l02.html#interest-mengapa-jawaban-benar-saja-kurang-informatif",
+    "href": "portfolio/UAS/paper-k-l02.html#interest-mengapa-jawaban-benar-saja-kurang-informatif",
+    "title": "Dari merasa paham ke mampu menjelaskan",
+    "section": "Interest · Mengapa jawaban benar saja kurang informatif",
+    "text": "Interest · Mengapa jawaban benar saja kurang informatif\nSatu jawaban benar bisa muncul dari tebakan atau pola yang dihafal. K-L02 meminta mahasiswa mencatat alasan dan tingkat keyakinan, lalu memeriksa apakah keduanya selaras dengan hasil. Bila jawaban yang diyakini ternyata salah, pengguna punya sasaran latihan yang jelas. Flavell membahas pemantauan proses berpikir, sementara Roediger dan Karpicke meneliti manfaat latihan mengingat bagi retensi. Rujukan tersebut mendasari strategi modul. Flavell, 1979 · Roediger dan Karpicke, 2006"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-k-l02.html#desire-modul-dan-bukti-yang-tersedia",
+    "href": "portfolio/UAS/paper-k-l02.html#desire-modul-dan-bukti-yang-tersedia",
+    "title": "Dari merasa paham ke mampu menjelaskan",
+    "section": "Desire · Modul dan bukti yang tersedia",
+    "text": "Desire · Modul dan bukti yang tersedia\nPada contoh modul, 8 komponen cacat termasuk dalam 26 komponen yang ditandai. Menggunakan 8/100 menunjukkan bahwa pengguna masih membandingkan dengan seluruh populasi. Tabel 2×2 membuat penyebut 26 terlihat. Sesudah memeriksa kunci, pengguna mengubah prevalensi dan menjelaskan dampaknya. Pengguna mengerjakan dan memeriksa hitungan, tim menyusun serta mengulas bahan, dan AI dapat memberi pertanyaan penuntun.\nDalam C-L01, tiga wawancara bersama memberi konteks. Setelah pilot instrumen pada lima orang, uji alur ringkas pada empat pengguna luar tim mencatat kenaikan rata-rata 3 → 7,5/10. Dua pengguna memenuhi seluruh kriteria. Belum ada peserta yang mendapat skor penuh pada soal kritik chatbot. K-L02 menjadi salah satu acuan dalam paket dan hasil tersebut belum menunjukkan efek K-L02 secara tersendiri. PR kasus bersama"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-k-l02.html#action-coba-dalam-15-menit",
+    "href": "portfolio/UAS/paper-k-l02.html#action-coba-dalam-15-menit",
+    "title": "Dari merasa paham ke mampu menjelaskan",
+    "section": "Action · Coba dalam 15 menit",
+    "text": "Action · Coba dalam 15 menit\n\nMenit 0–3. Pilih satu soal Bayes di modul. Tulis jawaban dan tingkat keyakinan tanpa membuka kunci.\nMenit 3–7. Gambar tabel 2×2. Lingkari kelompok yang memenuhi kondisi dan tulis penyebutnya.\nMenit 7–10. Bandingkan hitungan dan alasan dengan kunci. Tandai apakah kesalahannya pada arah kondisi, penyebut, atau prevalensi.\nMenit 10–15. Ubah prevalensi dan jelaskan efeknya tanpa bantuan. Jika memakai AI sebagai penanya, cocokkan setiap koreksi dengan tabel.\nKirim satu pertanyaan atau temuan yang sudah dianonimkan ke diskusi proyek dengan menyebut ID K-L02. Forum Triune"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-k-l02.html#penutup-dan-integritas-ai",
+    "href": "portfolio/UAS/paper-k-l02.html#penutup-dan-integritas-ai",
+    "title": "Dari merasa paham ke mampu menjelaskan",
+    "section": "Penutup dan integritas AI",
+    "text": "Penutup dan integritas AI\nTanda kemajuan yang dicari adalah alasan yang tetap masuk akal ketika angka atau konteks berubah. Latihan singkat ini membantu memilih langkah belajar berikutnya. Uji khusus modul, peninjauan penulis, dan verifikasi rujukan pada PR masih perlu dicatat selesai.\nAtribusi AI. Artefak mencatat Codex membantu draf modul, contoh sintetis, dan latihan. Codex juga membantu menyusun serta memeriksa draf paper dan deck ini terhadap sumber Triune. Penulis artefak perlu mengesahkan materi sebelum diseminasi. Data uji dirujuk dalam bentuk anonim. Deklarasi pada K-L02"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-k-l02.html#pustaka-dan-bukti",
+    "href": "portfolio/UAS/paper-k-l02.html#pustaka-dan-bukti",
+    "title": "Dari merasa paham ke mampu menjelaskan",
+    "section": "Pustaka dan bukti",
+    "text": "Pustaka dan bukti\n\nFlavell, J. H. (1979). Metacognition and cognitive monitoring. DOI\nRoediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning. DOI\nMIT OpenCourseWare. (2024). Mathematics for Computer Science, kuliah 19. Catatan kuliah\nKIPP Triune Academic Commons. (2026). Modul K-L02 · Kasus C-L01"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-k-l02.html#pemetaan-taida",
+    "href": "portfolio/UAS/paper-k-l02.html#pemetaan-taida",
+    "title": "Dari merasa paham ke mampu menjelaskan",
+    "section": "Pemetaan TAIDA",
+    "text": "Pemetaan TAIDA\n\n\n\nTahap\nIsi\n\n\n\n\nTarget\nJelaskan arah kondisi dan penyebut tanpa AI.\n\n\nAttention\nSensitivitas 90% sering terbaca sebagai peluang sakit.\n\n\nInterest\nBandingkan keyakinan, alasan, dan hasil hitung.\n\n\nDesire\nTabel dan soal baru membantu menemukan letak salah paham.\n\n\nAction\nCoba, cek, ubah prevalensi, lalu kirim satu temuan."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-s-l02.html",
+    "href": "portfolio/UAS/paper-s-l02.html",
+    "title": "Kuis yang menunjukkan letak salah paham",
+    "section": "",
+    "text": "S-L02 · Tutorial membuat latihan, kuis, dan umpan balik formatif Tim 02 · AI for Learning · Artefak oleh Cecilia Maura Ciptami P. Baca tutorial S-L02"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-s-l02.html#abstrak",
+    "href": "portfolio/UAS/paper-s-l02.html#abstrak",
+    "title": "Kuis yang menunjukkan letak salah paham",
+    "section": "Abstrak",
+    "text": "Abstrak\nKuis singkat dapat memperlihatkan bagian materi yang perlu dipelajari ulang jika soal dan umpan balik dirancang untuk itu. S-L02 menyajikan prosedur membuat latihan formatif dengan contoh Teorema Bayes. Mahasiswa memetakan miskonsepsi, menyusun dua bentuk soal yang sepadan, menghitung ulang kunci, dan mengarahkan umpan balik pada langkah perbaikan. Kasus bersama Tim 01–02 memberi contoh penggunaan dalam alur belajar Bayes. Data anonim menunjukkan peningkatan skor rata-rata pada empat peserta luar tim, dengan soal kritik chatbot tetap menjadi tantangan. Paper ini mengajak mahasiswa dan asisten pengajar mencoba satu pasangan soal sebelum menyusun bank soal lengkap.\nKata kunci · asesmen formatif, umpan balik, miskonsepsi, soal paralel, Teorema Bayes"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-s-l02.html#attention-dan-target-skor-naik-alasan-masih-rapuh",
+    "href": "portfolio/UAS/paper-s-l02.html#attention-dan-target-skor-naik-alasan-masih-rapuh",
+    "title": "Kuis yang menunjukkan letak salah paham",
+    "section": "Attention dan Target · Skor naik, alasan masih rapuh",
+    "text": "Attention dan Target · Skor naik, alasan masih rapuh\nSeorang pelajar bisa memasukkan angka ke rumus Bayes dan tetap keliru menjelaskan mengapa kasus positif palsu masuk ke penyebut. Target S-L02 adalah menghasilkan dua soal yang menguji miskonsepsi yang sama dalam konteks berbeda, dengan kunci yang dihitung ulang dan satu umpan balik yang bisa langsung ditindaklanjuti. Prosedur S-L02"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-s-l02.html#interest-hubungkan-kesalahan-dengan-langkah-berikutnya",
+    "href": "portfolio/UAS/paper-s-l02.html#interest-hubungkan-kesalahan-dengan-langkah-berikutnya",
+    "title": "Kuis yang menunjukkan letak salah paham",
+    "section": "Interest · Hubungkan kesalahan dengan langkah berikutnya",
+    "text": "Interest · Hubungkan kesalahan dengan langkah berikutnya\nSoal hafalan rumus memberi sedikit informasi tentang cara mahasiswa memilih kelompok pembanding. Distraktor yang mewakili kekeliruan konsep memberi petunjuk untuk bertanya lagi. Penilaian menjadi formatif ketika temuannya digunakan untuk menyesuaikan belajar. Umpan balik perlu menyebut bagian yang sudah tepat, letak kesalahan, dan satu tindakan perbaikan. Black dan Wiliam, 1998 · Hattie dan Timperley, 2007"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-s-l02.html#desire-satu-pasangan-soal-satu-diagnosis",
+    "href": "portfolio/UAS/paper-s-l02.html#desire-satu-pasangan-soal-satu-diagnosis",
+    "title": "Kuis yang menunjukkan letak salah paham",
+    "section": "Desire · Satu pasangan soal, satu diagnosis",
+    "text": "Desire · Satu pasangan soal, satu diagnosis\nTutorial memberi contoh tes penyakit dan penyaring surel. Kedua konteks meminta pengguna memeriksa peluang bahwa sebuah kasus benar-benar termasuk kategori tertentu setelah sistem menandainya. Mahasiswa membuat kunci berdasarkan frekuensi alami, tim memeriksa apakah beban kedua soal sepadan, dan AI boleh membantu menyarankan draf distraktor. Penulis memeriksa angka, ketepatan konsep, dan redaksi sebelum dipakai.\nDalam C-L01, pilot Form A pada lima orang menemukan bahwa soal kritik chatbot (S4) paling membingungkan. Soal tersebut belum diubah sebelum uji alur ringkas. Di uji utama dengan empat peserta luar tim, rata-rata naik dari 3 ke 7,5/10, dua peserta memenuhi seluruh kriteria, dan tidak ada yang meraih skor penuh pada S4. Angka berasal dari paket bersama. Uji penggunaan tutorial secara tersendiri belum tersedia. Hasil dan catatan pilot C-L01"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-s-l02.html#action-rancang-satu-pasangan-dalam-20-menit",
+    "href": "portfolio/UAS/paper-s-l02.html#action-rancang-satu-pasangan-dalam-20-menit",
+    "title": "Kuis yang menunjukkan letak salah paham",
+    "section": "Action · Rancang satu pasangan dalam 20 menit",
+    "text": "Action · Rancang satu pasangan dalam 20 menit\n\nMenit 0–4. Pilih satu miskonsepsi, misalnya mengabaikan positif palsu. Nyatakan tujuan belajar dengan satu kata kerja yang dapat diamati.\nMenit 4–9. Tulis satu soal awal dan satu soal berkonteks lain dengan langkah penalaran yang sama.\nMenit 9–13. Hitung kedua kunci dari tabel frekuensi. Beri alasan pada setiap opsi dan cek apakah hanya satu opsi benar.\nMenit 13–17. Tulis umpan balik tiga bagian. Sebut apa yang sudah tepat, penyebut yang perlu dibetulkan, dan tabel yang harus dibuat ulang.\nMenit 17–20. Minta rekan menunjukkan apakah perintahnya jelas. Catat bagian yang berubah, lalu bagikan pertanyaan atau masukan tanpa menyertakan nilai asli. Forum Triune"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-s-l02.html#penutup-dan-integritas-ai",
+    "href": "portfolio/UAS/paper-s-l02.html#penutup-dan-integritas-ai",
+    "title": "Kuis yang menunjukkan letak salah paham",
+    "section": "Penutup dan integritas AI",
+    "text": "Penutup dan integritas AI\nGunakan kesalahan dalam jawaban untuk memperbaiki instruksi atau latihan berikutnya. Perbandingan skor perlu dibaca bersama kualitas soal dan letak miskonsepsi. Catat hasil uji khusus tutorial serta review lintas tim setelah tersedia.\nAtribusi AI. S-L02 mencatat Claude membantu draf soal dan distraktor. Penulis melaporkan pemeriksaan manual atas hitungan dan kunci. Codex membantu menyusun dan memeriksa draf paper serta deck terhadap sumber. Penulis artefak perlu mengesahkan materi sebelum diseminasi. Catatan AI di S-L02"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-s-l02.html#pustaka-dan-bukti",
+    "href": "portfolio/UAS/paper-s-l02.html#pustaka-dan-bukti",
+    "title": "Kuis yang menunjukkan letak salah paham",
+    "section": "Pustaka dan bukti",
+    "text": "Pustaka dan bukti\n\nBlack, P., & Wiliam, D. (1998). Assessment and classroom learning. DOI\nHattie, J., & Timperley, H. (2007). The power of feedback. DOI\nMIT OpenCourseWare. (2024). Mathematics for Computer Science, kuliah 19. Catatan kuliah\nKIPP Triune Academic Commons. (2026). Tutorial S-L02 · Kasus C-L01"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-s-l02.html#pemetaan-taida",
+    "href": "portfolio/UAS/paper-s-l02.html#pemetaan-taida",
+    "title": "Kuis yang menunjukkan letak salah paham",
+    "section": "Pemetaan TAIDA",
+    "text": "Pemetaan TAIDA\n\n\n\nTahap\nIsi\n\n\n\n\nTarget\nBuat dua soal sepadan dan satu umpan balik terarah.\n\n\nAttention\nPelajar mendapat skor tanpa tahu letak salahnya.\n\n\nInterest\nPilihan salah ditelusuri ke miskonsepsi tertentu.\n\n\nDesire\nKunci manual dan umpan balik memandu revisi.\n\n\nAction\nRancang pasangan soal dan minta rekan mencoba."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225091.html",

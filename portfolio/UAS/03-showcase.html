@@ -261,7 +261,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+ <span class="menu-text">Portfolio UAS — Tim 02 · AI for Learning</span></a>
   </div>
 </li>
     </ul>
@@ -269,8 +269,15 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#alur-demo-taida" id="toc-alur-demo-taida" class="nav-link active" data-scroll-target="#alur-demo-taida">Alur demo TAIDA</a></li>
+  <li><a href="#peran-individu-tim-dan-ai" id="toc-peran-individu-tim-dan-ai" class="nav-link" data-scroll-target="#peran-individu-tim-dan-ai">Peran individu, tim, dan AI</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -295,10 +302,86 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/03-showcase.html">Contoh</a></p>
-<p><strong>Tautan artefak/katalog dan bahan atau bukti showcase:</strong> [Isi].</p>
-<p>Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.</p>
+<p><strong>Status.</strong> Paper dan deck tersedia sebagai bahan showcase untuk peninjauan penulis. Tanggal, materi final yang dipakai, dan bukti pelaksanaan showcase Tim 02 masih perlu ditautkan. <a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/main/assessments/showcase-guide.md">Panduan showcase Triune</a> · <a href="https://azral1962.github.io/kipp-uas-2026/chapters/06-diseminasi-paper-dan-slide.html">Bab 6 panduan resmi</a></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Artefak</th>
+<th>Paper</th>
+<th>Bahan showcase 5 menit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>K-L02</td>
+<td><a href="../../portfolio/UAS/paper-k-l02.html">Paper metakognisi</a></td>
+<td><a href="../../portfolio/UAS/deck-k-l02.html">Deck K-L02</a></td>
+</tr>
+<tr class="even">
+<td>S-L02</td>
+<td><a href="../../portfolio/UAS/paper-s-l02.html">Paper kuis formatif</a></td>
+<td><a href="../../portfolio/UAS/deck-s-l02.html">Deck S-L02</a></td>
+</tr>
+<tr class="odd">
+<td>P-L02</td>
+<td><a href="../../portfolio/UAS/paper-p-l02.html">Paper prompt penguji</a></td>
+<td><a href="../../portfolio/UAS/deck-p-l02.html">Deck P-L02</a></td>
+</tr>
+</tbody>
+</table>
+<p>Deck mengikuti urutan dilema dan target, akar masalah, mekanisme, bukti dan batasan, serta ajakan mencoba. Masing-masing memakai lima slide dengan diagram Mermaid dan catatan pembicara. Alur di bawah bisa dipakai untuk demo paket bersama. Tautkan materi C-L01 yang dipakai setelah Tim 01 dan Tim 02 menyepakatinya.</p>
+<section id="alur-demo-taida" class="level2">
+<h2 class="anchored" data-anchor-id="alur-demo-taida">Alur demo TAIDA</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Tahap</th>
+<th>Isi demo</th>
+<th>Bukti</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Target</td>
+<td>Mahasiswa yang belum belajar probstat mampu membedakan peluang positif jika sakit dengan peluang sakit jika hasil tes positif. Ukur lewat tabel 2×2 dan soal transfer tanpa AI.</td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files">C-L01</a></td>
+</tr>
+<tr class="even">
+<td>Attention</td>
+<td>Buka dengan contoh tes yang mendeteksi 90% orang sakit. Ajak audiens menebak peluang seseorang benar-benar sakit jika hasilnya positif, lalu tunjukkan sekitar 22% pada contoh Form A.</td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files">Form A C-L01</a></td>
+</tr>
+<tr class="odd">
+<td>Interest</td>
+<td>Tunjukkan cara tabel 2×2 memperjelas penyebut, lalu gunakan pertanyaan K-L02 untuk mengecek apakah audiens bisa menerangkan alasannya dengan kata sendiri.</td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files">K-L02</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/63/files">Alur belajar</a></td>
+</tr>
+<tr class="even">
+<td>Desire</td>
+<td>Peragakan satu latihan formatif S-L02 dan satu contoh input–output P-L02. Tunjukkan cara membandingkan umpan balik AI dengan rujukan dan hitungan manual.</td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files">S-L02</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files">P-L02</a></td>
+</tr>
+<tr class="odd">
+<td>Action</td>
+<td>Minta audiens mencoba satu soal transfer tanpa AI dan menunjukkan letak kesalahan pada jawaban chatbot. Tutup dengan hasil uji dan satu perbaikan untuk putaran berikutnya.</td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files">Skor dan tindak lanjut C-L01</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Hasil yang bisa ditampilkan.</strong> Pada empat pengguna luar tim, skor rata-rata naik dari 3 menjadi 7,5/10. Dua peserta memenuhi seluruh kriteria, sementara tidak ada yang mendapat skor penuh pada S4. Rencana perbaikannya adalah memberi waktu tambahan atau mempersingkat S4, lalu menguji ulang. Laporkan hasil sebagai temuan dari alur ringkas dan sampaikan keterbatasannya. <a href="../../portfolio/UAS/02-review-dan-uji.html">Review, uji, dan revisi</a></p>
+</section>
+<section id="peran-individu-tim-dan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="peran-individu-tim-dan-ai">Peran individu, tim, dan AI</h2>
+<ul>
+<li><strong>II · Individu.</strong> Orkhan menulis materi metakognisi, Cecilia menyiapkan latihan formatif, dan Daffa menyusun prompt penguji. Winda ikut menetapkan rute belajar dan menilai jawaban. Virdhi mendokumentasikan TAIDA serta membantu sesi uji. <a href="../../portfolio/UAS/01-penugasan-kontribusi.html">Jejak kontribusi</a></li>
+<li><strong>CI · Tim.</strong> Tim 01–02 menyepakati rute dan kriteria sebelum pengujian. Instrumen, hasil pilot, penilaian bersama, dan masukan pengguna menjadi bahan evaluasi. <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files">C-L01</a></li>
+<li><strong>AI · Alat bantu.</strong> Gemini web dipakai sebagai tutor pada alur ringkas dengan P-L01 v0.4. AI juga membantu penyusunan materi. Penilai manusia memeriksa kunci dan skor. Contoh keluaran P-L02 dapat dipakai untuk demo dengan label contoh. <a href="../../portfolio/UAS/02-review-dan-uji.html">Deklarasi dan batas uji</a></li>
+</ul>
+<p><strong>Konfirmasi dengan Winda.</strong> Komentar PR #61 menyebut Winda mengoordinasikan slide showcase Tim 02. Tautkan bahan final yang disepakati dan catat deck yang digunakan. <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/61#issuecomment-7469131490">Komentar PR #61</a></p>
+<p><strong>Lengkapi setelah showcase.</strong> Tambahkan tanggal, nama presenter dan perannya, tautan slide atau rekaman, satu pertanyaan substantif dan satu saran dari tim lain, jawaban Tim 02, serta tindakan atau revisi yang disepakati.</p>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
