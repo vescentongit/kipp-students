@@ -1,0 +1,45 @@
+.reveal .slides section.kl {
+  --ink:#102938; --accent:#006b57;
+  color:var(--ink); text-align:left; font: 34px/1.32 "Segoe UI",Arial,sans-serif;
+  box-sizing:border-box; padding:100px 42px 0; height:100%;
+}
+.reveal .slides section.opening,.reveal .slides section.study {--ink:#f7f5ee; --accent:#6ce0bd}
+.reveal .kl .tag {position:absolute; top:24px; left:42px; right:42px; color:var(--accent); font-size:21px; letter-spacing:.13em; text-transform:uppercase; font-weight:700; border-bottom:2px solid currentColor; padding-bottom:15px}
+.reveal .kl .tag p {margin:0}
+.reveal .kl h2 {font:700 56px/1.1 "Segoe UI",Arial,sans-serif; letter-spacing:-.035em; color:var(--ink); margin:0 0 46px}
+.reveal .opening h2 {font-size:76px}
+.reveal .kl .spread {display:grid;grid-template-columns: 51% 45%;gap:4%;align-items:center;min-height:437px}
+.reveal .kl .visual {text-align:center;font-size:27px}
+.reveal .kl .copy p {margin:0 0 30px}
+.reveal .kl .big,.reveal .kl .result {display:block;font-size:140px;line-height:1;color:var(--accent);letter-spacing:-.055em;font-weight:750}
+.reveal .kl .result {font-size:62px}
+.reveal .kl .ratio {display:block;font-size:48px; font-weight:750; line-height:1.08; letter-spacing:-.03em}
+.reveal .kl .rightanswer,.reveal .kl a {color:var(--accent)}
+.reveal .kl a {text-decoration:underline;text-underline-offset:5px}
+.reveal .kl table {width:100%;margin:0 0 35px;font-size:31px;font-variant-numeric:tabular-nums}
+.reveal .kl table :is(th,td) {padding:.42em;border-bottom:1px solid #91a6a7}
+.reveal .kl table :is(th,td):nth-child(2){background:#baf3dc;font-weight:700}
+.reveal .kl table tr:last-child td {font-weight:700}
+.reveal .kl .cell svg, .reveal .kl .cell img {width:100%!important;max-width:100%!important;height:auto!important;max-height:420px!important}
+.reveal .kl .mermaid {margin:0 auto;line-height:1.28}
+.reveal .kl .cell,.reveal .kl .cell-output-display {margin:0}
+.reveal .study .big {font-size:110px}
+.reveal .study .limit {border-top:1px solid #73959e;padding-top:5px;font-size:28px}
+.reveal .finish .cell {max-width:1190px;margin:56px auto}
+.reveal .finish .cell svg,.reveal .finish .cell img {max-height:200px!important}
+.reveal .finish .start {display:inline-block;background:var(--ink);color:white;text-decoration:none;padding:12px 25px;margin:14px 32px 0 0;font-size:30px;font-weight:700}
+.reveal .finish p:last-child {font-size:26px}
+.reveal .footer {font: 17px "Segoe UI",Arial,sans-serif;letter-spacing:.04em}
+
+.reveal.has-dark-background :is(.footer,.slide-number,.slide-number a),.reveal:has(.kl.present.opening,.kl.present.study) :is(.footer,.slide-number,.slide-number a) {color:#b8d5d9!important}
+.reveal .kl .cell figure,.reveal .kl .cell img {margin:0}
+/* Mermaid labels stay centered when Reveal scales the slide. */
+.reveal .kl svg foreignObject {overflow:visible!important}
+.reveal .kl svg foreignObject div {position:relative;left:50%;top:50%;transform:translate(-50%,-50%);width:max-content!important;max-width:none!important;white-space:nowrap!important;display:block!important;text-align:center}
+.reveal .kl svg foreignObject :is(p,span,div) {margin:0!important;font: 16px/1.15 "Segoe UI",Arial,sans-serif!important}
+.reveal:has(.kl.present.opening,.kl.present.study) .slide-menu-button {color:#6ce0bd!important}
+.reveal .kl svg .node rect {rx:5px}
+.reveal .kl svg .node foreignObject div {letter-spacing:0}
+.reveal:has(.kl.present.opening,.kl.present.study) .slide-menu-button svg {fill:#6ce0bd!important}
+/* Mermaid measures labels before replacing the pre element with its SVG. */
+.reveal .kl pre.mermaid-js {transform:scale(calc(1 / var(--slide-scale, 1)))}
