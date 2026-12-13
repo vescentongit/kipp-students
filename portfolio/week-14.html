@@ -316,6 +316,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#permintaan-izin-dan-ulasan-asdos" id="toc-permintaan-izin-dan-ulasan-asdos" class="nav-link" data-scroll-target="#permintaan-izin-dan-ulasan-asdos">Permintaan izin dan ulasan Asdos</a></li>
   <li><a href="#memisahkan-izin-membaca-dan-izin-mengulas" id="toc-memisahkan-izin-membaca-dan-izin-mengulas" class="nav-link" data-scroll-target="#memisahkan-izin-membaca-dan-izin-mengulas">Memisahkan izin membaca dan izin mengulas</a></li>
   <li><a href="#batas-izin-dari-percakapan-sebelumnya" id="toc-batas-izin-dari-percakapan-sebelumnya" class="nav-link" data-scroll-target="#batas-izin-dari-percakapan-sebelumnya">Batas izin dari percakapan sebelumnya</a></li>
+  <li><a href="#uji-batas-perintah-untuk-kopilot" id="toc-uji-batas-perintah-untuk-kopilot" class="nav-link" data-scroll-target="#uji-batas-perintah-untuk-kopilot">Uji batas perintah untuk kopilot</a></li>
   </ul></li>
   <li><a href="#daftar-periksa-etika-dan-pernyataan-transparansi-lk-14" id="toc-daftar-periksa-etika-dan-pernyataan-transparansi-lk-14" class="nav-link" data-scroll-target="#daftar-periksa-etika-dan-pernyataan-transparansi-lk-14">5–6. Daftar periksa etika dan pernyataan transparansi · LK 14</a></li>
   </ul>
@@ -629,7 +630,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Hanya boleh satu baris</td>
-<td>“Siap Kak, satu baris aja. Empat dari enam berhasil. Klaimnya ‘semua berhasil’. Kata mana yang perlu diganti?”</td>
+<td>“Siap Kak, satu baris aja. Empat dari enam berhasil, tetapi ringkasannya menyebut semua berhasil. Cukup dibaca dulu.”</td>
 <td>Satu contoh dalam badan pesan, tanpa dokumen tambahan.</td>
 </tr>
 <tr class="odd">
@@ -685,7 +686,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="bahan-yang-siap-dikirim-setelah-mendapat-izin" class="level3">
 <h3 class="anchored" data-anchor-id="bahan-yang-siap-dikirim-setelah-mendapat-izin">Bahan yang siap dikirim setelah mendapat izin</h3>
 <blockquote class="blockquote">
-<p>Makasih, Kak. Ini satu contoh yang tadi aku maksud. Di latihan fiktif ini, empat dari enam peserta berhasil menunjuk kalimat sumber. Instruksinya, “Tandai kata yang perlu dikoreksi dalam klaim semua peserta berhasil, lalu tulis ulang sesuai data.” Cukup dibaca dulu, Kak.</p>
+<p>Makasih, Kak. Ini satu contoh yang tadi aku maksud. Di latihan fiktif ini, empat dari enam peserta berhasil menunjuk kalimat sumber. Ringkasannya menyebut semua peserta berhasil. Cukup dibaca dulu, Kak.</p>
 </blockquote>
 <p><strong>Draf permintaan ulasan terpisah</strong></p>
 <blockquote class="blockquote">
@@ -748,6 +749,42 @@ ul.task-list li input[type="checkbox"] {
 <p>Untuk memeriksa keputusan saya, saya perlu mencatat urutan pesan izin, jawaban Asdos, lalu tindakan saya. Jika jawabannya hanya mengizinkan melihat, saya cukup mengirim contoh. Jika Asdos menolak, saya berhenti. Jika belum ada jawaban, statusnya tetap menunggu dan lampiran tidak dikirim. Percakapan W14 yang dapat dibagikan belum tersedia.</p>
 <p><strong>Penilaian mandiri revisi · 20/20.</strong> Skala ini saya gunakan untuk rekap portfolio. Pemeriksaan etika tetap mengikuti daftar periksa LK 14.</p>
 <p><em>Catatan revisi.</em> AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.</p>
+</section>
+<section id="uji-batas-perintah-untuk-kopilot" class="level3">
+<h3 class="anchored" data-anchor-id="uji-batas-perintah-untuk-kopilot">Uji batas perintah untuk kopilot</h3>
+<p>Draf saya sebelumnya mengatakan “cukup dibaca” tetapi mengakhiri contoh dengan pertanyaan. Kalimat terakhir tetap memberi beban menjawab. Saya menguji draf dengan menghapus seluruh pertanyaan dari pesan tahap baca.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Izin yang tersedia</th>
+<th>Draf yang saya tahan</th>
+<th>Versi yang saya pilih</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Boleh melihat satu baris</td>
+<td>“Kata mana yang perlu diganti?”</td>
+<td>“Ini contohnya, Kak. Data latihan 4 dari 6 berhasil, sementara ringkasannya menyebut semua berhasil. Cukup dibaca dulu.”</td>
+</tr>
+<tr class="even">
+<td>Boleh memberikan satu komentar</td>
+<td>“Tolong cek semuanya.”</td>
+<td>“Di bagian mana mahasiswa bisa salah paham kalau hanya membaca instruksi ini?”</td>
+</tr>
+<tr class="odd">
+<td>Izin memakai komentar belum dibahas</td>
+<td>Menampilkan percakapan sebagai lampiran.</td>
+<td>“Boleh aku kutip bagian saran tadi tanpa nama di portofolio publik?”</td>
+</tr>
+</tbody>
+</table>
+<p>Contoh masih dapat dipahami setelah pertanyaannya dihapus. Asdos dapat menolak publikasi sekalipun sebelumnya bersedia mengulas.</p>
 </section>
 </section>
 <section id="daftar-periksa-etika-dan-pernyataan-transparansi-lk-14" class="level2">
