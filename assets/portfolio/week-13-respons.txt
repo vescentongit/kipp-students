@@ -1,0 +1,11 @@
+Catatan satu pembaca per lembar. Jangan menulis nama atau nomor kontak.
+Kode pembaca / tanggal / mahasiswa baru di luar tim (ya atau tidak):
+Izin kutip anonim (ya atau tidak):
+Kartu angka: kalimat pertama sebelum petunjuk:
+Kartu artikel: nomor tabel / ukuran / arah masing-masing hasil:
+Bagian yang keliru atau belum disebut:
+Pertanyaan koreksi persis yang diajukan (kosong jika tidak diperlukan):
+Jawaban ulang tanpa melihat kunci:
+Penilaian per kartu: tepat mandiri / tepat setelah petunjuk / belum tepat.
+Kalimat materi yang perlu diperbaiki:
+Jika izin kutip tidak diberikan, jangan simpan atau sebarkan kutipan.

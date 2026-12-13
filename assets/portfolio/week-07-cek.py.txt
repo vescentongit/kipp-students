@@ -1,0 +1,27 @@
+# Jalankan dari akar repositori dengan Python 3.
+from pathlib import Path
+import csv
+import sys
+
+out = csv.writer(sys.stdout, lineterminator="\n")
+out.writerow(["sesi", "baris", "kolom", "kandidat_tanpa_kolom", "kandidat_dengan_kolom", "sesuai_kunci", "baris_sumber"])
+for session in ("1", "2a", "2b", "3a", "3b"):
+    path = Path("portfolio/UTS") / f"hasil_{session}_18225091.qmd"
+    lines = path.read_text(encoding="utf-8").splitlines()
+    start, = [i for i, line in enumerate(lines) if line.startswith("| Unsur | Awal | Akhir | Bukti giliran |")]
+    header = [x.strip() for x in lines[start].strip("|").split("|")]
+    table = []
+    for i in range(start+2, len(lines)):
+        if not lines[i].startswith("|"):
+            break
+        cells = [x.strip() for x in lines[i].strip("|").split("|")]
+        assert len(cells) == len(header)
+        table.append((i+1, cells))
+    for row in ("Attitude", "Knowledge", "Skill"):
+        for col in ("Awal", "Akhir"):
+            candidates = [(n, h, v) for n, r in table if r[0] == row
+                          for h, v in zip(header, r) if h in ("Awal", "Akhir") and v]
+            exact = [c for c in candidates if c[1] == col]
+            key = [(n, r[1 if col == "Awal" else 2]) for n, r in table if r[0] == row]
+            correct = len(key) == 1 and [(n, v) for n, h, v in exact] == key
+            out.writerow([session, row, col, len(candidates), len(exact), int(correct), key[0][0]])

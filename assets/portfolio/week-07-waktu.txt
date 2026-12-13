@@ -1,0 +1,11 @@
+Uji pencarian sel untuk dua pemeriksa sukarela
+Minta izin mencatat durasi dan jawaban. Jangan berikan kunci sebelum selesai.
+A = sebut laporan, tabel perubahan diri dan nama baris.
+B = tambahkan nama kolom Akhir. Tujuan kedua tugas adalah menemukan perubahan akhir.
+Pemeriksa 1: A pada Skill sesi 2a, lalu B pada Skill sesi 3a.
+Pemeriksa 2: B pada Skill sesi 2a, lalu A pada Skill sesi 3a.
+Buka tabel terlebih dahulu. Mulai waktu saat petunjuk dibaca, hentikan saat sel ditunjuk.
+Jika perlu klarifikasi, catat pertanyaannya. Izinkan peserta berhenti.
+Kode pemeriksa / sesi / versi / detik / sel ditunjuk / tepat atau keliru / klarifikasi:
+Bandingkan durasi bersama ketepatan. Laporkan juga percobaan yang tidak selesai.
+Dua pemeriksa hanya memberi temuan awal untuk format ini.
