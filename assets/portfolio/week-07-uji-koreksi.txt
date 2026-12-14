@@ -1,0 +1,44 @@
+W07 | Uji beban pemeriksaan satu klaim
+Bahan fiktif. Pisahkan kartu dari kunci sebelum mengirim ke pemeriksa.
+Minta izin mencatat jawaban dan durasi. Pemeriksa boleh melewati atau berhenti.
+
+KARTU X
+Sumber, paragraf 1. Delapan mahasiswa mencoba latihan membaca tabel.
+Lima di antaranya menunjukkan sel yang tepat. Hanya ada satu percobaan.
+Isian mahasiswa, paragraf 1. Semua mahasiswa menunjukkan sel yang tepat.
+
+KARTU Y
+Sumber, paragraf 1. Sembilan mahasiswa mencoba latihan membaca grafik.
+Enam di antaranya menunjukkan titik yang tepat. Hanya ada satu percobaan.
+Isian mahasiswa, paragraf 1. Semua mahasiswa menunjukkan titik yang tepat.
+
+INSTRUKSI A
+Periksa lokasi dan angka pada isian. Jelaskan alasan untuk setiap penilaian
+dan tulis koreksi bila perlu.
+
+INSTRUKSI B
+[ ] Lokasi cocok.    [ ] Jumlah sesuai.
+Jika ada yang tidak cocok, tulis satu koreksi singkat.
+
+PANDUAN FASILITATOR
+Pemeriksa 1 menerima X dengan instruksi A lalu Y dengan B.
+Pemeriksa 2 menerima X dengan instruksi B lalu Y dengan A.
+Tampilkan satu kartu dan satu instruksi setiap kali. Mulai saat keduanya
+terlihat, hentikan saat jawaban selesai. Jangan membocorkan kunci antarsoal.
+Tanyakan setelah keduanya selesai, “Bagian mana yang paling menyita waktu?
+Jika harus memeriksa satu isian lagi, cara mana yang kamu pilih dan kenapa?”
+Minta izin terpisah sebelum mengutip jawaban secara anonim.
+
+CATATAN KOSONG
+Kode | Kartu | Instruksi | Detik | Lokasi tepat | Koreksi tertulis | Pertanyaan ulang
+     |       |           |       |              |                  |
+     |       |           |       |              |                  |
+Komentar pemeriksa dan izin kutip:
+Perubahan saya sesudah mendengar komentar:
+Respons pemeriksa terhadap perubahan, jika ada:
+
+KUNCI FASILITATOR
+Keduanya merujuk ke paragraf 1. Kata “semua” harus dikoreksi menjadi
+5 dari 8 pada X atau 6 dari 9 pada Y. Catat jawaban yang tidak selesai.
+Bandingkan ketepatan dan waktu per orang. Dua pemeriksa hanya memberi
+petunjuk awal. Jangan menarik kesimpulan untuk seluruh kelas.
