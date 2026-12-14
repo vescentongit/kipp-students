@@ -308,7 +308,6 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#kalau-sumbernya-tabel-apa-yang-harus-dikutip" id="toc-kalau-sumbernya-tabel-apa-yang-harus-dikutip" class="nav-link" data-scroll-target="#kalau-sumbernya-tabel-apa-yang-harus-dikutip">Kalau sumbernya tabel, apa yang harus dikutip?</a>
   <ul class="collapse">
   <li><a href="#revisi-w07" id="toc-revisi-w07" class="nav-link" data-scroll-target="#revisi-w07">Uji ketepatan rujukan pada 30 sel</a></li>
-  <li><a href="#uji-balik-ketika-rujukan-terlihat-lengkap-tetapi-salah" id="toc-uji-balik-ketika-rujukan-terlihat-lengkap-tetapi-salah" class="nav-link" data-scroll-target="#uji-balik-ketika-rujukan-terlihat-lengkap-tetapi-salah">Uji balik ketika rujukan terlihat lengkap tetapi salah</a></li>
   <li><a href="#cek-cepat" id="toc-cek-cepat" class="nav-link" data-scroll-target="#cek-cepat">Lembar koreksi singkat yang bisa langsung dicoba</a></li>
   <li><a href="#keberatan-tentang-waktu-koreksi" id="toc-keberatan-tentang-waktu-koreksi" class="nav-link" data-scroll-target="#keberatan-tentang-waktu-koreksi">Keberatan tentang waktu koreksi</a></li>
   <li><a href="#saat-angka-latihan-dipertanyakan" id="toc-saat-angka-latihan-dipertanyakan" class="nav-link" data-scroll-target="#saat-angka-latihan-dipertanyakan">Saat angka latihan dipertanyakan</a></li>
@@ -511,7 +510,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="uji-respons-dan-adaptasi" class="level2">
 <h2 class="anchored" data-anchor-id="uji-respons-dan-adaptasi">Uji respons dan adaptasi</h2>
-<p>Untuk uji berikutnya saya akan meminta rekan memeriksa baris latihan di atas. Pertanyaan lanjutannya adalah “Langkah mana yang paling membebani kamu kalau workbook ini dipakai di kelas?” Saya akan mencatat tanda minat seperti permintaan mencoba pada bahan lain dan keberatan spesifik seperti waktu koreksi. Jika koreksi menjadi kendala, saya akan menguji versi dengan satu kotak centang untuk lokasi sumber dan satu catatan singkat hanya jika klaim perlu direvisi.</p>
+<p>Saya akan meminta rekan berperan sebagai Asdos untuk mengisi baris latihan di atas. Pertanyaan lanjutannya adalah “Langkah mana yang paling membebani kamu kalau workbook ini dipakai di kelas?” Saya akan mencatat tanda minat seperti permintaan mencoba pada bahan lain dan keberatan spesifik seperti waktu koreksi. Jika koreksi menjadi kendala, saya akan menguji versi dengan satu kotak centang untuk lokasi sumber dan satu catatan singkat hanya jika klaim perlu direvisi.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -600,37 +599,6 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Batas hasil.</strong> Ini uji otomatis atas ketepatan alamat sel. Angka 0 berarti ada dua kandidat yang sama-sama mungkin. Belum ada pengukuran berapa kali manusia memilih sel yang salah atau berapa detik yang dihemat. Struktur tabel lain dengan judul kolom berulang perlu diuji terpisah.</p>
 <p><a href="../assets/portfolio/week-07-hasil.csv">Unduh 30 hasil pemeriksaan</a> · <a href="../assets/portfolio/week-07-cek.py.txt">Skrip pemeriksaan</a> · <a href="../assets/portfolio/week-07-waktu.txt">Lembar uji waktu pemeriksa</a></p>
 <p>Untuk mengulang pemeriksaan dari direktori utama repositori, jalankan <code>python assets/portfolio/week-07-cek.py.txt</code>.</p>
-</section>
-<section id="uji-balik-ketika-rujukan-terlihat-lengkap-tetapi-salah" class="level3">
-<h3 class="anchored" data-anchor-id="uji-balik-ketika-rujukan-terlihat-lengkap-tetapi-salah">Uji balik ketika rujukan terlihat lengkap tetapi salah</h3>
-<p>Saya mencoba menjatuhkan rancangan saya sendiri. Dalam tabel sesi 2a, saya sengaja memasangkan klaim “hambatannya hanya manajemen waktu” dengan <em>Knowledge → Akhir</em>. Alamatnya lengkap, jadi uji otomatis bisa menemukan satu sel. Namun isi sel justru menyebut pembagian kontribusi dan ketidakjelasan tugas teknis.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Pemeriksaan</th>
-<th>Hasil untuk contoh salah</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Bisa menemukan sel?</td>
-<td>Ya. Laporan 2a, baris sumber 245, kolom Akhir.</td>
-</tr>
-<tr class="even">
-<td>Isi sel mendukung klaim?</td>
-<td>Tidak. Dugaan soal waktu berasal dari kolom Awal.</td>
-</tr>
-<tr class="odd">
-<td>Koreksi yang saya pilih</td>
-<td>“Awalnya saya menduga masalah waktu. Setelah berbicara, saya melihat persoalan pembagian kontribusi dan kejelasan tugas.”</td>
-</tr>
-</tbody>
-</table>
-<p>Karena itu, saya mempertahankan dua pemeriksaan terpisah. Saya juga menambahkan <a href="../assets/portfolio/week-07-uji-balik.txt">kasus salah kolom untuk pemeriksa</a>. Keberhasilan menemukan sel tidak cukup untuk meluluskan sebuah klaim.</p>
 </section>
 <section id="cek-cepat" class="level3">
 <h3 class="anchored" data-anchor-id="cek-cepat">Lembar koreksi singkat yang bisa langsung dicoba</h3>
