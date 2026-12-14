@@ -50,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -312,6 +312,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#revisi-w14" id="toc-revisi-w14" class="nav-link" data-scroll-target="#revisi-w14">Memeriksa batas izin pada setiap pesan</a></li>
   <li><a href="#instrumen-i-matriks-lampu-lalu-lintas-risiko" id="toc-instrumen-i-matriks-lampu-lalu-lintas-risiko" class="nav-link" data-scroll-target="#instrumen-i-matriks-lampu-lalu-lintas-risiko">Instrumen I · Matriks lampu lalu lintas risiko</a></li>
   <li><a href="#instrumen-ii-spesifikasi-kopilot-komunikasi" id="toc-instrumen-ii-spesifikasi-kopilot-komunikasi" class="nav-link" data-scroll-target="#instrumen-ii-spesifikasi-kopilot-komunikasi">Instrumen II · Spesifikasi kopilot komunikasi</a></li>
+  <li><a href="#instrumen-iii-batas-aman-proaktif-safe-harbor-saat-respons-ambigu" id="toc-instrumen-iii-batas-aman-proaktif-safe-harbor-saat-respons-ambigu" class="nav-link" data-scroll-target="#instrumen-iii-batas-aman-proaktif-safe-harbor-saat-respons-ambigu">Instrumen III · Batas Aman Proaktif (<em>Safe Harbor</em>) saat Respons Ambigu</a></li>
   </ul></li>
   <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a>
   <ul class="collapse">
@@ -323,7 +324,7 @@ ul.task-list li input[type="checkbox"] {
   </ul></li>
   <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
   <ul class="collapse">
-  <li><a href="#daftar-periksa-etika-dan-pernyataan-transparansi-lk-14" id="toc-daftar-periksa-etika-dan-pernyataan-transparansi-lk-14" class="nav-link" data-scroll-target="#daftar-periksa-etika-dan-pernyataan-transparansi-lk-14">Daftar periksa etika dan pernyataan transparansi · LK 14</a></li>
+  <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment Dosen</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -653,6 +654,46 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </section>
+<section id="instrumen-iii-batas-aman-proaktif-safe-harbor-saat-respons-ambigu" class="level3">
+<h3 class="anchored" data-anchor-id="instrumen-iii-batas-aman-proaktif-safe-harbor-saat-respons-ambigu">Instrumen III · Batas Aman Proaktif (<em>Safe Harbor</em>) saat Respons Ambigu</h3>
+<p>Selain menunggu izin eksplisit penerima, saya menetapkan pagar etika proaktif (<em>safe harbor</em>) sehingga keputusan mengirim atau menghentikan pesan tidak bergantung sepenuhnya pada klarifikasi target ketika jawabannya singkat atau ambigu (mis. hanya membalas <em>“oke”</em> atau tidak membalas):</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Sinyal ambigu / risiko otoritas</th>
+<th>Batas aman proaktif (<em>Safe Harbor</em>)</th>
+<th>Tindakan otomatis manusia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Target membalas singkat (<em>“oke”</em>) tanpa menyebut izin ulas</td>
+<td>Anggap hanya izin baca satu baris; <strong>jangan</strong> langsung menanyakan ulasan atau mengirim lampiran penuh</td>
+<td>Kirim satu baris fiktif saja dan berhenti (<em>stop rule</em>)</td>
+</tr>
+<tr class="even">
+<td>Target menyentuh kebijakan penilaian kelas atau nama dosen/institusi</td>
+<td>Masuk batas risiko merah/kewenangan dosen</td>
+<td>Hentikan pengiriman mandiri; bawa ke kanal konsultasi resmi dosen</td>
+</tr>
+<tr class="odd">
+<td>Ada potensi data pribadi mahasiswa atau percakapan sensitif terbawa ke AI</td>
+<td>Prinsip minimasi data wajib aktif</td>
+<td>Gunakan konteks generik/fiktif 100%, hapus nama/identitas sebelum <em>prompt</em></td>
+</tr>
+<tr class="even">
+<td>Target tidak merespons dalam 48 jam</td>
+<td>Hormati hak untuk diam (<em>opt-out</em>)</td>
+<td>Tidak mengirim <em>follow-up</em> berulang; catat sebagai penundaan alami</td>
+</tr>
+</tbody>
+</table>
+</section>
 </section>
 <section id="penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
@@ -724,47 +765,55 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
-<p>Ukuran keberhasilan penyuntingan saya adalah penerima bisa menjawab satu permintaan tanpa ikut menyetujui permintaan kedua. Dampak pesan pada Asdos belum bisa saya nilai dari draf.</p>
-<section id="daftar-periksa-etika-dan-pernyataan-transparansi-lk-14" class="level3">
-<h3 class="anchored" data-anchor-id="daftar-periksa-etika-dan-pernyataan-transparansi-lk-14">Daftar periksa etika dan pernyataan transparansi · LK 14</h3>
+<p>Saya merancang peran AI sebagai kopilot draf yang ketat batasnya: memisahkan izin menerima dari izin mengulas, mengoreksi ilustrasi dialog ketika dua permintaan tercampur, menetapkan matriks risiko hijau–kuning–merah, serta mendefinisikan pagar aman proaktif (<em>safe harbor</em>) untuk menghadapi respons target yang ambigu tanpa melampaui otoritas.</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Pemeriksaan LK</th>
-<th>Status pada draf</th>
+<th>Dimensi</th>
+<th style="text-align: right;">Skor 1–4</th>
+<th>Evidence singkat</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Tanggung jawab atas dampak relasi</td>
-<td>Pengusul memegang keputusan akhir dan pengiriman.</td>
+<td>Person &amp; Character</td>
+<td style="text-align: right;">4</td>
+<td>Peta lapis komunikasi menempatkan Asdos sebagai penerima berhak penuh atas waktu dan persetujuan, serta memosisikan mahasiswa sebagai pengusul yang bertanggung jawab penuh.</td>
 </tr>
 <tr class="even">
-<td>Pemeriksaan manual atas fakta, asumsi, dan nada</td>
-<td>Pengecekan teks tercatat. Pengirim sudah menyetujui versi akhir pesan.</td>
+<td>Objective &amp; State</td>
+<td style="text-align: right;">4</td>
+<td>Target perubahan perilaku di setiap tahap <em>TAIDA</em> dan kriteria keberhasilan penyuntingan (memisahkan dua izin) didefinisikan operasional.</td>
 </tr>
 <tr class="odd">
-<td>Penghormatan terhadap penerima</td>
-<td>Pesan meminta izin dan memberi penerima ruang untuk menunda.</td>
+<td>Repertoire, Language &amp; AI</td>
+<td style="text-align: right;">4</td>
+<td>Prompt, output awal AI, revisi manusia (<em>human revision</em>), serta instrumen spesifikasi kopilot dan <em>safe harbor</em> terdokumentasi dengan transparan.</td>
 </tr>
 <tr class="even">
-<td>Batas risiko merah</td>
-<td>Pesan meminta ulasan bahan latihan. Konflik atau keputusan etis ditangani langsung oleh manusia.</td>
+<td>Response &amp; Adaptation</td>
+<td style="text-align: right;">4</td>
+<td>Mengoreksi langsung draf AI dan giliran ketiga ilustrasi dialog agar tidak menuntut pekerjaan sebelum izin eksplisit diberikan.</td>
 </tr>
 <tr class="odd">
-<td>Penyamaran data sensitif</td>
-<td>Prompt dan kedua versi pesan memakai konteks generik serta bahan fiktif.</td>
+<td>Agreement, Action &amp; Relationship</td>
+<td style="text-align: right;">3</td>
+<td>Protokol eskalasi izin, <em>safe harbor</em> saat respons ambigu, dan panduan pencatatan respons nyata disiapkan lengkap; log pengiriman ke Asdos aktual dicatat terpisah setelah izin terkonfirmasi.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Pernyataan transparansi.</strong> Draf disusun dengan bantuan asisten AI sebagai kopilot. Isi akhir, keputusan pengiriman, dan tanggung jawab atas pesan berada pada saya. <a href="../lk/lk-14.html">Daftar periksa LK 14</a></p>
-
-
+<p><strong>Total:</strong> 19 / 20 — Lanjut.</p>
+<section id="assessment-dosen" class="level3 assessor-only">
+<h3 class="anchored" data-anchor-id="assessment-dosen">Assessment Dosen</h3>
+<p><strong>Skor:</strong> - / 20 <strong>Evidence yang mendukung:</strong> - <strong>Prioritas perbaikan:</strong> - <strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
 </section>
+
+
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->

@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -294,8 +294,9 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#alur-demo-taida" id="toc-alur-demo-taida" class="nav-link active" data-scroll-target="#alur-demo-taida">Alur demo TAIDA</a></li>
-  <li><a href="#peran-individu-tim-dan-ai" id="toc-peran-individu-tim-dan-ai" class="nav-link" data-scroll-target="#peran-individu-tim-dan-ai">Peran individu, tim, dan AI</a></li>
+  <li><a href="#demonstrasi-lima-menit" id="toc-demonstrasi-lima-menit" class="nav-link active" data-scroll-target="#demonstrasi-lima-menit">Demonstrasi lima menit</a></li>
+  <li><a href="#kiriman" id="toc-kiriman" class="nav-link" data-scroll-target="#kiriman">Tiket keluar tanpa AI</a></li>
+  <li><a href="#bahan-dan-status-pelaksanaan" id="toc-bahan-dan-status-pelaksanaan" class="nav-link" data-scroll-target="#bahan-dan-status-pelaksanaan">Bahan dan status pelaksanaan</a></li>
   </ul>
 </nav>
     </div>
@@ -321,8 +322,68 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><a href="../../portfolio/triune/index.html">Indeks</a> · <a href="../../examples/UAS/03-showcase.html">Contoh</a></p>
-<p><strong>Status.</strong> Paper dan deck tersedia sebagai bahan showcase untuk peninjauan penulis. Tanggal, materi final yang dipakai, dan bukti pelaksanaan showcase Tim 02 masih perlu ditautkan. <a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/main/assessments/showcase-guide.md">Panduan showcase Triune</a> · <a href="https://azral1962.github.io/kipp-uas-2026/chapters/06-diseminasi-paper-dan-slide.html">Bab 6 panduan resmi</a></p>
+<p><a href="../../portfolio/triune/index.html">Indeks dan matriks bukti</a></p>
+<section id="demonstrasi-lima-menit" class="level2">
+<h2 class="anchored" data-anchor-id="demonstrasi-lima-menit">Demonstrasi lima menit</h2>
+<p>Untuk mahasiswa yang sudah bisa menghitung persentase, saya mulai dengan satu pertanyaan. Sebuah tes mendeteksi 90% orang sakit. Jika hasil seseorang positif, cukupkah informasi itu untuk menghitung peluang ia sakit?</p>
+<p><strong>Menit 0–1.</strong> Minta peserta menulis kelompok yang menjadi acuan angka 90%. Tahan dulu jawaban numerik. <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/64#discussion_r4820601551">Masukan pada #64</a> mengingatkan bahwa angka 22% belum bisa dihitung dari satu persentase.</p>
+<p><strong>Menit 1–2.</strong> Buka <a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#L156-L166">Form A, soal 2</a>. Dari 1.000 orang, 3% sakit. Tes mendeteksi 90% yang sakit dan keliru menandai 10% yang sehat. Minta peserta menunjuk semua hasil positif.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Kelompok</th>
+<th style="text-align: right;">Positif</th>
+<th style="text-align: right;">Negatif</th>
+<th style="text-align: right;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sakit</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="even">
+<td>Sehat</td>
+<td style="text-align: right;">97</td>
+<td style="text-align: right;">873</td>
+<td style="text-align: right;">970</td>
+</tr>
+<tr class="odd">
+<td>Total</td>
+<td style="text-align: right;">124</td>
+<td style="text-align: right;">876</td>
+<td style="text-align: right;">1.000</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Menit 2–3.</strong> Bandingkan 27/30 dengan 27/124 ≈ 21,8%. Pembilangnya sama. Minta peserta menjelaskan mengapa 97 orang sehat tetap masuk hitungan kedua. Jika jawabannya 27/1.000, coret kolom negatif sebelum mengulang.</p>
+<p><strong>Menit 3–4.</strong> Peragakan kritik pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-02-k-l02.qmd#L93-L118">K-L02</a>. Dalam contoh inspeksi kedua, chatbot simulasi menjawab 80%. Minta dua kalimat yang membedakan arah peluang dan memasukkan 16 tanda keliru. Jawaban 16/32 saja belum menunjukkan kedua alasan.</p>
+<p><strong>Menit 4–5.</strong> Sampaikan bahwa <a href="../../portfolio/triune/02-review-dan-uji.html">dua dari empat peserta</a> memenuhi target paket, tetapi tidak ada yang mendapat nilai penuh pada kritik. Ajak peserta mencoba latihan K-L02 selama 15 menit dan menyimpan jawaban awal untuk teman pemeriksa. Soal berikut dikerjakan terpisah setelah tes kelas.</p>
+</section>
+<section id="kiriman" class="level2">
+<h2 class="anchored" data-anchor-id="kiriman">Tiket keluar tanpa AI</h2>
+<p>Dari 200 kiriman, 40 terlambat. Sistem memberi peringatan pada 75% kiriman terlambat dan 10% kiriman tepat waktu. Jika ada peringatan, berapa peluang kiriman itu terlambat? Jelaskan perbedaan hasilmu dengan 75%. Tulis jawaban sebelum membuka pemeriksaan.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Catatan</span>Kunci dan keputusan teman pemeriksa
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Ada 30 peringatan dari 40 kiriman terlambat dan 16 dari 160 yang tepat waktu. Jawabannya 30/46 ≈ 65,22%. Angka 75% memakai semua kiriman terlambat sebagai acuan. Beri satu tanda untuk nilai benar dan satu lagi untuk asal kedua kelompok serta arah 75%. Jika kurang dari dua tanda, pilih <a href="../../portfolio/triune/01-penugasan-kontribusi.html">latihan perbaikan</a> dan coba situasi lain. Soal sintetis ini belum diuji pada peserta.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="bahan-dan-status-pelaksanaan" class="level2">
+<h2 class="anchored" data-anchor-id="bahan-dan-status-pelaksanaan">Bahan dan status pelaksanaan</h2>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -349,56 +410,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>Deck mengikuti urutan dilema dan target, akar masalah, mekanisme, bukti dan batasan, serta ajakan mencoba. Masing-masing memakai lima slide dengan diagram Mermaid dan catatan pembicara. Alur di bawah bisa dipakai untuk demo paket bersama. Tautkan materi C-L01 yang dipakai setelah Tim 01 dan Tim 02 menyepakatinya.</p>
-<section id="alur-demo-taida" class="level2">
-<h2 class="anchored" data-anchor-id="alur-demo-taida">Alur demo TAIDA</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Tahap</th>
-<th>Isi demo</th>
-<th>Bukti</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Target</td>
-<td>Mahasiswa yang belum belajar probstat mampu membedakan peluang positif jika sakit dengan peluang sakit jika hasil tes positif. Ukur lewat tabel 2×2 dan soal transfer tanpa AI.</td>
-<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files">C-L01</a></td>
-</tr>
-<tr class="even">
-<td>Attention</td>
-<td>Buka dengan contoh tes yang mendeteksi 90% orang sakit. Ajak audiens menebak peluang seseorang benar-benar sakit jika hasilnya positif, lalu tunjukkan sekitar 22% pada contoh Form A.</td>
-<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files">Form A C-L01</a></td>
-</tr>
-<tr class="odd">
-<td>Interest</td>
-<td>Tunjukkan cara tabel 2×2 memperjelas penyebut, lalu gunakan pertanyaan K-L02 untuk mengecek apakah audiens bisa menerangkan alasannya dengan kata sendiri.</td>
-<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files">K-L02</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/63/files">Alur belajar</a></td>
-</tr>
-<tr class="even">
-<td>Desire</td>
-<td>Peragakan satu latihan formatif S-L02 dan satu contoh input–output P-L02. Tunjukkan cara membandingkan umpan balik AI dengan rujukan dan hitungan manual.</td>
-<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files">S-L02</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files">P-L02</a></td>
-</tr>
-<tr class="odd">
-<td>Action</td>
-<td>Minta audiens mencoba satu soal transfer tanpa AI dan menunjukkan letak kesalahan pada jawaban chatbot. Tutup dengan hasil uji dan satu perbaikan untuk putaran berikutnya.</td>
-<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files">Skor dan tindak lanjut C-L01</a></td>
-</tr>
-</tbody>
-</table>
-<p><strong>Hasil yang bisa ditampilkan.</strong> Pada empat pengguna luar tim, skor rata-rata naik dari 3 menjadi 7,5/10. Dua peserta memenuhi seluruh kriteria, sementara tidak ada yang mendapat skor penuh pada S4. Rencana perbaikannya adalah memberi waktu tambahan atau mempersingkat S4, lalu menguji ulang. Laporkan hasil sebagai temuan dari alur ringkas dan sampaikan keterbatasannya. <a href="../../portfolio/triune/02-review-dan-uji.html">Review, uji, dan revisi</a></p>
-</section>
-<section id="peran-individu-tim-dan-ai" class="level2">
-<h2 class="anchored" data-anchor-id="peran-individu-tim-dan-ai">Peran individu, tim, dan AI</h2>
-<ul>
-<li><strong>II · Individu.</strong> Orkhan menulis materi metakognisi, Cecilia menyiapkan latihan formatif, dan Daffa menyusun prompt penguji. Winda ikut menetapkan rute belajar dan menilai jawaban. Virdhi mendokumentasikan TAIDA serta membantu sesi uji. <a href="../../portfolio/triune/01-penugasan-kontribusi.html">Jejak kontribusi</a></li>
-<li><strong>CI · Tim.</strong> Tim 01–02 menyepakati rute dan kriteria sebelum pengujian. Instrumen, hasil pilot, penilaian bersama, dan masukan pengguna menjadi bahan evaluasi. <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files">C-L01</a></li>
-<li><strong>AI · Alat bantu.</strong> Gemini web dipakai sebagai tutor pada alur ringkas dengan P-L01 v0.4. AI juga membantu penyusunan materi. Penilai manusia memeriksa kunci dan skor. Contoh keluaran P-L02 dapat dipakai untuk demo dengan label contoh. <a href="../../portfolio/triune/02-review-dan-uji.html">Deklarasi dan batas uji</a></li>
-</ul>
-<p><strong>Konfirmasi dengan Winda.</strong> Komentar PR #61 menyebut Winda mengoordinasikan slide showcase Tim 02. Tautkan bahan final yang disepakati dan catat deck yang digunakan. <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/61#issuecomment-7469131490">Komentar PR #61</a></p>
-<p><strong>Lengkapi setelah showcase.</strong> Tambahkan tanggal, nama presenter dan perannya, tautan slide atau rekaman, satu pertanyaan substantif dan satu saran dari tim lain, jawaban Tim 02, serta tindakan atau revisi yang disepakati.</p>
+<p><a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/showcase-tim-01.md">Pembagian penyaji</a> mencantumkan Rosianna dan Winda. <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/61#issuecomment-7469131490">Komentar #61</a> memberi konteks koordinasi. Halaman ini merupakan naskah demonstrasi individual. Belum ada bukti yang saya gunakan untuk menyatakan saya mempresentasikannya, menerima pertanyaan audiens atau mengamati hasil tiket keluar.</p>
 
 
 </section>

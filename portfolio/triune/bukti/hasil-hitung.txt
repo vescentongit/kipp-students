@@ -1,0 +1,17 @@
+Pemeriksaan otomatis atas tabel C-L01 dan sembilan kunci sintetis. Tidak ada pengujian peserta baru.
+
+U01 A→B (4, 7, 0.5, 1, 1, 1)
+U02 B→A (1, 8, 0.7777777777777778, 0, 1, 2)
+U03 A→B (2, 6, 0.5, 0, 0, 1)
+U04 B→A (5, 9, 0.8, 0, 1, 2)
+Rerata awal, akhir, gain, S4 awal, S4 akhir, S5 akhir [3, 7.5, 0.64, 0.25, 0.75, 1.5]
+Memenuhi tiga syarat ['U02', 'U04']
+K-L02 8/26 30.77%
+K-L02 tanpa tanda 2/74 2.70%
+K-L02 proporsi baru 16/32 50.00%
+A 15/35 42.86%
+A transfer 30/45 66.67%
+B 20/35 57.14%
+B transfer 10/30 33.33%
+Demo 27/124 21.77%
+Kiriman 30/46 65.22%

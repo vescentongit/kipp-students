@@ -1,0 +1,84 @@
+diff --git a/learning-paths/01-ai-learning.qmd b/learning-paths/01-ai-learning.qmd
+index eea7403..f6f326f 100644
+--- a/learning-paths/01-ai-learning.qmd
++++ b/learning-paths/01-ai-learning.qmd
+@@ -58,9 +58,9 @@ Kompetensi ini dapat diperiksa teman sebaya melalui lima indikator:
+ ```{mermaid}
+ flowchart LR
+   P["Perceive<br/>Pre-test tanpa AI<br/>Kenali salah pahammu"] --> U["Understand<br/>K-L01 · K-L02"]
+-  U --> D["Decide<br/>Coba sendiri dulu<br/>atau minta tutor?"]
++  U --> D["Decide<br/>Baca alasan awal<br/>Pilih latihan perbaikan"]
+   D --> A["Act<br/>S-L01 tabel 2×2<br/>P-L01 tutor · S-L02 latihan"]
+-  A --> L["Learn<br/>P-L02 cek miskonsepsi<br/>Post-test · transfer"]
++  A --> L["Learn<br/>P-L02 cek miskonsepsi<br/>Tes akhir · tiket keluar"]
+   L -. "belum memuaskan" .-> U
+ ```
+ 
+@@ -78,21 +78,39 @@ flowchart LR
+ 
+ ### Dari diagnosis ke latihan berikutnya
+ 
+-Pada akhir sesi 1, tulis satu baris per soal K-L02. Gunakan format *syarat → kelompok pembanding → pecahan awal → keyakinan → koreksi dan alasan*. Simpan jawaban awal meskipun salah. Untuk kritik, gunakan klaim simulasi “Peluang cacat jika ditandai selalu sama dengan persentase komponen cacat yang ditandai.” Minta peserta memberi contoh tandingan dari tabel.
++**Sesi 1 · Simpan jawaban sebelum membuka kunci.** Di [K-L02](../topics/01-ai-learning/01-knowledge/01-01-02-k-l02.qmd), tulis syarat, kelompok pembanding, pecahan awal, alasan dan keyakinan. Setelah memeriksa kunci, tambahkan koreksi dengan warna lain. Kerjakan kritik simulasi soal kedua dalam lima menit terakhir. Serahkan dua jawaban beserta koreksi kepada teman pada awal sesi 2.
+ 
+-| Bukti pada catatan K-L02 | Keputusan pada sesi 2 | Pemeriksaan pada sesi 3 |
+-| --- | --- | --- |
+-| Memakai 8/10 atau 8/100 untuk kasus ditandai | Di S-L01, arsir semua yang ditandai. Jika macet, minta P-L01 menanyakan kelompok mana yang boleh dipilih. | S1 dan S2 menguji arah serta tabel. Minta peserta menyebut kedua bagian penyebut. |
+-| Menganggap hasil tetap saat proporsi awal berubah | Di S-L02, ubah hanya proporsi awal, prediksi arah perubahan lalu susun ulang tabel. | S3 menguji alasan perubahan. S5 menguji penerapan pada konteks baru. |
+-| Menerima klaim simulasi atau yakin tinggi meski alasan salah | Bandingkan klaim dengan kedua kolom tabel. Tulis kalimat pengganti dan tandai tanda keliru. | Pakai P-L02 sebelum tes. Pada S4, jelaskan sendiri arah yang tertukar dan kelompok yang terlewat. |
++**Sesi 2 · Pilih satu latihan dari alasan yang tertulis.** Angka yang sama bisa muncul karena salah baca atau salah hitung. Jika alasan kosong, tanyakan “Siapa saja yang masih mungkin terpilih?” Catat jawaban sebelum memberi petunjuk. Dahulukan arah syarat, lalu kelengkapan kelompok, baru aritmetika.
++
++| Jejak pada catatan | Langkah yang dicoba dalam waktu latihan | Kapan boleh lanjut |
++|---|---|---|
++| 8/10 karena yang dilihat hanya komponen cacat | Di S-L01, tulis dua pertanyaan dengan urutan kata yang dibalik. Arsir kelompok acuan masing-masing. | Bisa membedakan 10 yang cacat dari 26 yang ditandai. |
++| 8/100 karena semua komponen dihitung | Coret dua sel yang tidak ditandai. Jelaskan kapan 100 masih tepat. | Membedakan kejadian bersama dari syarat dan mengeluarkan 74 komponen. |
++| 8/8 karena tanda keliru diabaikan | Minta P-L01 menanyakan siapa lagi yang ditandai, tanpa memberi angka. | Menyusun 8 + 18 sendiri dan menjelaskan asal 18. |
++| Kelompok benar, hasil bagi salah | Jumlahkan baris dan kolom secara terpisah. | Kedua total 100 dan 8/26 sekitar 30,77%. |
++| Hasil dianggap tetap saat prevalensi naik | Di S-L02, prediksi arah, lalu ganti 10 cacat menjadi 20 dari 100 dengan alat yang sama. | Menjelaskan mengapa 16 tanda benar dan 16 tanda keliru memberi 50%. |
++| Kritik hanya menyebut 50% | Tulis ulang klaim simulasi. Minta teman menandai arah 80% dan jumlah tanda keliru. | Kedua unsur ada. Jika salah satunya hilang, lengkapi sebelum memakai P-L02. |
++
++Target latihan K-L02 adalah 4/4 dan dua unsur kritik lengkap, dinilai terpisah. Jika sudah tepat, balik syarat menjadi “tidak ditandai” lalu jelaskan pembilang dan penyebut tanpa tabel. Bila masih macet setelah satu percobaan ulang, tandai bagian itu untuk tutor. Catat bantuan dan simpan jawaban awal. Semua peserta tetap mengikuti tes sesuai jadwal.
++
++**Sesi 3 · Periksa transfer.** Tutup catatan dan kumpulkan seluruh tes sebelum membahas jawaban. Cocokkan dugaan awal dengan S1–S2 (syarat dan tabel), S3 (prevalensi), S4 (kritik) dan S5 (konteks baru). S5 harus 2/2 untuk menyatakan transfer pada tes ini. Jika S5 kurang, periksa apakah masalahnya tetap pada kelompok acuan atau hanya hitungan. Jika S5 penuh tetapi S4 kurang, lanjutkan latihan kritik.
++
++**Tiket keluar dalam 10 menit terakhir.** Gunakan empat menit untuk menjawab sendiri, tiga menit untuk saling memeriksa dan tiga menit untuk menulis keputusan. Dari 200 kiriman, 40 terlambat. Sistem memberi peringatan untuk 75% kiriman terlambat dan 10% kiriman tepat waktu. Di antara kiriman dengan peringatan, berapa bagian yang terlambat? Jelaskan mengapa jawabannya berbeda dari 75%.
++
++<details>
++<summary>Buka setelah jawaban dikumpulkan</summary>
++
++Ada 30 peringatan benar dan 16 peringatan keliru. Peluangnya 30/46 atau sekitar 65,22%. Angka 75% memakai 40 kiriman terlambat sebagai kelompok acuan. Beri satu tanda untuk pecahan benar dan satu untuk penjelasan kedua kelompok beserta arah 75%. Dua tanda menunjukkan keberhasilan pada contoh ini. Jika kurang, kembali ke baris diagnosis yang sesuai dan coba konteks baru pada pertemuan berikutnya. Hasil ini tidak mengubah skor C-L01.
++
++</details>
+ 
+-Jika semua alasan sudah tepat, ubah syarat menjadi “tidak ditandai” dan selesaikan mandiri. Gunakan waktu tutor untuk menguji jawaban sendiri jika tidak macet. Tutup catatan sebelum tes. Simpan pembahasan hasil hingga semua jawaban dikumpulkan.
++Catatan akhir memuat jawaban awal → latihan terpilih → bantuan → S4 dan S5 → tiket keluar → langkah berikutnya. Contoh sintetis, “8/100 karena semua dihitung → coret yang tidak ditandai → tanpa tutor → S4 1/2 dan S5 2/2 → dua tanda → ulangi kritik”. Simpan catatan tanpa nama.
+ 
+-**Versi ringkas untuk sesi uji C-L01 (±40 menit):** S-L01 (tabel 2×2) → P-L01 saat macet → satu latihan, lalu P-L02 untuk memeriksa miskonsepsi.
++**Rancangan versi ringkas C-L01 (±40 menit):** S-L01 (tabel 2×2) → P-L01 saat macet → satu latihan, lalu P-L02 untuk memeriksa miskonsepsi. Data uji mencatat P-L01. Pelaksanaan P-L02 per peserta belum terverifikasi.
+ 
+ **Aturan jalan:** urutan K → S → P disengaja. Peserta selalu mencoba sendiri dulu (S-L01) sebelum meminta bantuan tutor AI (P-L01), dan pre-test serta post-test selalu dikerjakan tanpa AI. Urutan ini menjaga agar yang terukur adalah pemahaman peserta, bukan kemampuan AI.
+ 
+-> **Hasil uji versi ringkas (6 Desember 2026, 4 peserta):** rata-rata skor naik dari 3 menjadi 7,5 dari 10, tetapi indikator 4 (menemukan kesalahan pada jawaban chatbot) paling lambat berkembang. Karena itu, pada putaran berikutnya waktu untuk soal deteksi kesalahan AI ditambah, dan langkah memeriksa jawaban AI di S-L01 diberi latihan tambahan sebelum post-test.
++> **Hasil uji versi ringkas (6 Desember 2026, 4 peserta):** rata-rata skor naik dari 3 menjadi 7,5 dari 10, tetapi indikator 4 (menemukan kesalahan pada jawaban chatbot) memiliki rata-rata akhir terendah. Karena itu, rancangan ini menyisihkan lima menit untuk S4 dan menambahkan kritik simulasi sebelum tes. Dampaknya belum diukur.
+ 
+ ## Asesmen dan umpan balik
+ 
+@@ -122,7 +140,7 @@ Gunakan Form A lalu B atau B lalu A dari C-L01. Sisihkan 5 dari 25 menit post-te
+ 
+ **Kriteria tercapai:** skor post-test ≥ 8, soal transfer bernilai 2, dan *normalized gain* ≥ 0,5.
+ 
+-Hitung gain per peserta dengan (post − pre)/(10 − pre). Jika pre = 10, laporkan skor dan retensi pada tes akhir secara terpisah karena gain tidak terdefinisi. Skor latihan K-L02 (4 poin) dan uji khusus modul (6 poin, [rancangan #76](https://github.com/azral1962/kipp-triune-academic-commons/pull/76)) tidak digabung dengan skor C-L01.
++Hitung gain per peserta dengan (post − pre)/(10 − pre). Jika pre = 10, laporkan skor dan retensi pada tes akhir secara terpisah karena gain tidak terdefinisi. Skor latihan K-L02 (4 poin) dan uji khusus modul (6 poin, [protokol K-L02](../docs/k-l02-bukti.md)) tidak digabung dengan skor C-L01.
+ 
+ ### Umpan balik
+ 
+@@ -180,6 +198,6 @@ Sumber di bawah ini dipakai untuk konsep, rancangan alur, dan pengukuran di Lear
+ 
+ Disusun oleh **Rosianna Maria Aviv Silalahi** (Leader Tim 01) dan **Winda Naila Nur Aisyah** (Leader Tim 02), berdasarkan artefak Tim 01 (Farrel, Agastya, Banu, Tirta, Athaillah) dan Tim 02 (Orkhan, Cecilia, Daffa, Virdhi).
+ 
+-**Revisi integrasi K-L02 untuk Muhammad Orkhan (Tim 02).** Kontribusi pada revisi ini meliputi pengantar notasi, pemetaan diagnosis ke latihan, alokasi waktu, tugas integratif dan pemisahan skor. Codex membantu menyusun revisi berdasarkan data C-L01. Peninjauan penulis dan uji tiga sesi masih diperlukan.
++**Usulan Muhammad Orkhan (18225091, Tim 02).** [PR #77](https://github.com/azral1962/kipp-triune-academic-commons/pull/77) yang memuat [versi awal](https://github.com/ambreluee/kipp-triune-academic-commons/blob/7fdfbc673265f6a88ee1779b81fe0fb7f86c5bf0/learning-paths/01-ai-learning.qmd) ditutup tanpa digabung. Draf lokal 13 Desember memisahkan jalur remediasi dan menambahkan tiket keluar. Kontribusi pada revisi ini meliputi pengantar notasi, pemetaan diagnosis ke latihan, alokasi waktu, tugas integratif dan pemisahan skor. Codex membantu menyusun revisi dan contoh sintetis berdasarkan data C-L01. Peninjauan penulis dan uji tiga sesi masih diperlukan.
+ 
+-**Catatan penggunaan AI:** Claude (Anthropic) dipakai untuk membantu menyusun struktur alur, tabel PUDAL, dan rubrik, serta memperbarui bagian bukti penggunaan dengan hasil sesi uji C-L01. Daftar sumber disusun dari referensi terverifikasi di K-L01, K-L02, S-L01, dan C-L01, bukan dari ingatan AI. Konsep, urutan artefak, data uji, dan keputusan akhir berasal dari tim. Diperiksa oleh Rosianna pada 7 Desember 2026: angka hasil dicocokkan dengan tabel data di C-L01, tautan dicek, dan bagian keterbatasan diperbarui sesuai hasil sesi uji.
+\ No newline at end of file
++**Catatan penggunaan AI:** Claude (Anthropic) dipakai untuk membantu menyusun struktur alur, tabel PUDAL, dan rubrik, serta memperbarui bagian bukti penggunaan dengan hasil sesi uji C-L01. Daftar sumber disusun dari referensi terverifikasi di K-L01, K-L02, S-L01, dan C-L01, bukan dari ingatan AI. Konsep, urutan artefak, data uji, dan keputusan akhir berasal dari tim. Diperiksa oleh Rosianna pada 7 Desember 2026: angka hasil dicocokkan dengan tabel data di C-L01, tautan dicek, dan bagian keterbatasan diperbarui sesuai hasil sesi uji.
